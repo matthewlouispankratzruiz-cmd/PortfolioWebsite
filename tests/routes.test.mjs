@@ -1,0 +1,6 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {readFile} from 'node:fs/promises'
+import {projects} from '../src/projects.js'
+const read=f=>readFile('dist/'+f,'utf8')
+for(const p of projects)test('home card and detail page for '+p.slug,async()=>{assert.ok((await read('index.html')).includes('href="/projects/'+p.slug+'/"'));const html=await read('projects/'+p.slug+'/index.html');for(const value of [p.title,p.summary,p.text,p.alt])assert.ok(html.includes(value));assert.match(await read('images/'+p.slug+'.svg'),/<svg/);assert.match(await read('styles.css'),/grid-template-columns/);assert.match(await read('404.html'),/Page not found/)})

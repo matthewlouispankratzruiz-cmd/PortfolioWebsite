@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { body { background: #faf8f1; color: #242c28; } a:focus-visible { outline: 3px solid #985027; outline-offset: 4px; } }

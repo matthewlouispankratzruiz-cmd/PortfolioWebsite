@@ -1,0 +1,4 @@
+export const projects = [
+ {slug:'contour-atlas', title:'Kenergy', kind:'Combat Robotics', summary:'Champion Ant Weight Combat Robot', alt:'Nested rust-colored contours on a cream survey grid, crossed by a dashed trail.', caption:'Plate 01 · Elevation study', text:'Trace the dashed path across the ridge. Closely spaced rings mark a steeper slope, while wider gaps suggest a gentler approach. The warm palette separates the terrain from the survey grid.'},
+ {slug:'phase-index', title:'Phase Index', kind:'Information design', summary:'An illustrated sequence of light moving across the Moon.', alt:'Five lunar discs showing changing amounts of warm yellow light on a dark green background.', caption:'Plate 02 · Lunar sequence', text:'Read the discs from left to right, from a slim crescent through full illumination and back. A fixed disc size makes the changing area of light the focus of the sequence.'}
+]
