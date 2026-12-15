@@ -3,6 +3,28 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { projects } from "../src/projects.js";
 const read = (f) => readFile("dist/" + f, "utf8");
+test("Only external links open new tabs and suppress the referrer", async () => {
+  const pages = [
+    "index.html",
+    "404.html",
+    "donate/index.html",
+    ...projects.map((p) => `projects/${p.slug}/index.html`),
+  ];
+  const site = new URL("https://pinkrobotics.tech");
+  for (const page of pages) {
+    const html = await read(page);
+    for (const [tag, href] of html.matchAll(
+      /<a\b[^>]*\bhref="([^"]+)"[^>]*>/g,
+    )) {
+      if (new URL(href, site).origin === site.origin) {
+        assert.doesNotMatch(tag, /target="_blank"/, page);
+      } else {
+        assert.match(tag, /target="_blank"/, page);
+        assert.match(tag, /rel="noopener noreferrer"/, page);
+      }
+    }
+  }
+});
 test("Donate links to the Pink Robotics creator page", async () => {
   assert.ok((await read("index.html")).includes('href="/donate/"'));
   const html = await read("donate/index.html");

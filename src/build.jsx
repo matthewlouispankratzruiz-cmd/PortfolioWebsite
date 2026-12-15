@@ -9,6 +9,15 @@ const artwork = (project) =>
 const github = "https://github.com/matthewlouispankratzruiz-cmd";
 const shell = "mx-auto w-full max-w-7xl px-5 sm:px-9 lg:px-14";
 
+function ExternalLink({ children, ...props }) {
+  return (
+    <a {...props} target="_blank" rel="noopener noreferrer">
+      {children}
+      <span className="sr-only"> (opens in a new tab)</span>
+    </a>
+  );
+}
+
 function Wordmark() {
   return (
     <a href="/" className="wordmark" aria-label="Pink Robotics home">
@@ -37,7 +46,7 @@ function Header({ home }) {
       <div className="utility">
         <div className={shell + " flex items-center justify-between"}>
           <span>Independent project portfolio</span>
-          <a href={github}>GitHub profile ↗</a>
+          <ExternalLink href={github}>GitHub profile ↗</ExternalLink>
         </div>
       </div>
       <div className={shell + " nav-row"}>
@@ -92,7 +101,7 @@ function Layout({ children, title, home = false }) {
             </div>
             <nav aria-label="Footer" className="flex flex-wrap gap-6 text-sm">
               <a href="/#work">Project highlights</a>
-              <a href={github}>GitHub ↗</a>
+              <ExternalLink href={github}>GitHub ↗</ExternalLink>
               <a href="#content">Back to top ↑</a>
             </nav>
           </div>
@@ -267,9 +276,12 @@ await emit(
         Thanks for supporting Pink Robotics. Visit our Buy Me a Coffee page to
         follow our projects or contribute when payments are available.
       </p>
-      <a className="cta" href="https://buymeacoffee.com/pinkrobotics">
+      <ExternalLink
+        className="cta"
+        href="https://buymeacoffee.com/pinkrobotics"
+      >
         Visit Buy Me a Coffee <span aria-hidden="true">↗</span>
-      </a>
+      </ExternalLink>
       <p className="mt-4 max-w-xl text-sm text-stone-300">
         Look for Matthew Pankratz-Ruiz (@pinkrobotics). If you only see Follow,
         payments aren’t enabled yet.
