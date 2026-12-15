@@ -45,7 +45,7 @@ function Header({ home }) {
     <header className={home ? "masthead masthead-home" : "masthead"}>
       <div className="utility">
         <div className={shell + " flex items-center justify-between"}>
-          <span>Independent project portfolio</span>
+          <span>Our team portfolio</span>
           <ExternalLink href={github}>GitHub profile ↗</ExternalLink>
         </div>
       </div>
@@ -138,7 +138,7 @@ function Home() {
   const robot = projects[0];
 
   return (
-    <Layout title="Home" home>
+    <Layout title={`Home of Robot Rumble Champion ${robot.title}`} home>
       <section
         className="feature arena"
         style={{ "--feature-image": "url(" + artwork(robot) + ")" }}
@@ -150,12 +150,13 @@ function Home() {
             <h1 id="hero-title" className="display arena-title">
               Home of
               <br />
+              Robot Rumble
+              <br />
+              champion
+              <br />
               <span>{robot.title}.</span>
             </h1>
-            <p className="lead">
-              Meet Pink Robotics’ one-pound flipper and 2026 Robot Rumble
-              champion.
-            </p>
+            <p className="lead">Our one-pound competitive flipper robot.</p>
             <a className="cta" href={url(robot)}>
               Explore {robot.title} <span aria-hidden="true">→</span>
             </a>
@@ -329,8 +330,8 @@ await emit(
       <p className="eyebrow marker">Donations</p>
       <h1 className="display band-title">Support Pink Robotics</h1>
       <p className="lead max-w-xl">
-        Thanks for supporting Pink Robotics. Visit our Buy Me a Coffee page to
-        follow our projects or contribute when payments are available.
+        Thanks for supporting our team. Visit our Buy Me a Coffee page to follow
+        our projects or contribute when payments are available.
       </p>
       <ExternalLink
         className="cta"
@@ -346,7 +347,7 @@ await emit(
         className="mt-8 inline-block underline underline-offset-4"
         href="/#work"
       >
-        Browse the projects
+        Browse our projects
       </a>
     </section>
   </Layout>,
@@ -360,7 +361,7 @@ await writeFile(
       <Layout title="Page missing">
         <h1 className="mt-12 display text-5xl">Page not found</h1>
         <a className="mt-5 inline-block underline" href="/">
-          Return to the portfolio
+          Return to our portfolio
         </a>
       </Layout>,
     ),

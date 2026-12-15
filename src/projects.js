@@ -11,7 +11,7 @@ export const projects = [
         year: 2024,
         title: "SLCR debut",
         description:
-          "I wanted to see how far a simple flipper could go in SLCR’s one-pound antweight class. I didn’t think every combat robot had to look intimidating or spend the whole match on the attack. The Barbie movie gave me the name and the look. The first design was rough around the edges, but it was bright pink and had Ken in sunglasses right up front.",
+          "We wanted to see how far a simple flipper could go in SLCR’s one-pound antweight class. We didn’t think every combat robot had to look intimidating or spend the whole match on the attack. The Barbie movie gave us the name and the look. Our first design was rough around the edges, but it was bright pink and had Ken in sunglasses right up front.",
         image: "kenergy-2024.webp",
         alt: "The original pink Kenergy robot held up in front of the competition field.",
         framing: { transform: "scale(1.74)", transformOrigin: "left 62%" },
@@ -20,7 +20,7 @@ export const projects = [
         year: 2025,
         title: "District award and regional podium",
         description:
-          "For Kenergy’s second season, I focused on how it felt to drive. The updated drivetrain made Kenergy faster and gave me finer control over its speed. In May, Kenergy won the CJUHSD District Award at Plastic Pandemonium. We also made the regional podium that year, placing third at the DOD6 Regional.",
+          "For Kenergy’s second season, we focused on how it felt to drive. Our updated drivetrain made Kenergy faster and gave us finer control over its speed. In May, we won the CJUHSD District Award at Plastic Pandemonium. We also made the regional podium that year, placing third at the DOD6 Regional.",
         image: "kenergy-2025.webp",
         alt: "Matthew and two fellow competitors holding their trophies in the gym.",
       },
@@ -28,7 +28,7 @@ export const projects = [
         year: 2026,
         title: "Robot Rumble champion",
         description:
-          "In year three, I designed a Formula-style rear bumper that helped Kenergy earn the Control Award. I also improved the wheels and gave Kenergy a stronger drive. The flipper had more lifting force, and I had finer control over it. On April 25, 2026, Kenergy won Robot Rumble. I got to hold the gold trophy in one hand and the little pink champion in the other.",
+          "In year three, we designed a Formula-style rear bumper that helped us earn the Control Award. We also improved Kenergy’s wheels and drive strength. The flipper had more lifting force, and we had finer control over it. On April 25, 2026, we won Robot Rumble and brought home the gold trophy alongside our little pink champion.",
         image: "kenergy-award.webp",
         alt: "Matthew holding Kenergy and the gold Robot Rumble trophy.",
         framing: { objectPosition: "center 20%" },
@@ -37,7 +37,7 @@ export const projects = [
         year: 2027,
         title: "Final season",
         description:
-          "Kenergy is heading back to SLCR for its fourth and final season. I’m aiming to reclaim the district title and win the regional championship. In three seasons, that rough first design has grown into a serious contender in Southern California and a crowd favorite. I want to give everyone who remembers the pink robot with Ken on the front one last reason to cheer.",
+          "We’re bringing Kenergy back to SLCR for its fourth and final season. Our goals are to reclaim the district title and win the regional championship. In three seasons, our little pink robot has become a serious contender in Southern California and a crowd favorite. We want to give everyone who remembers Ken in his sunglasses one last reason to cheer.",
         image: "kenergy-2027.webp",
         alt: "Trophies from past seasons on display beside Kenergy’s boxed Ken doll.",
         framing: { objectPosition: "center 28%" },
@@ -48,10 +48,10 @@ export const projects = [
     slug: "ftc",
     title: "FTC",
     kind: "FIRST Tech Challenge",
-    summary: "From the workbench to the FIRST Tech Challenge field.",
+    summary: "From our workbench to the FIRST Tech Challenge field.",
     alt: "Team members gathered around a robot and laptop at a competition.",
     caption: "FTC competition day",
-    text: "The team checks the robot together before heading to the field. These photos follow the work from the pit table to the edge of the arena.",
+    text: "We check our robot together at the pit table before heading to the field. These photos follow us from the pit to the edge of the arena.",
     image: "ftc-team.webp",
     photos: [
       {
@@ -68,10 +68,10 @@ export const projects = [
     slug: "curiosity-crew",
     title: "Curiosity Crew",
     kind: "Team projects",
-    summary: "Hands-on science and robotics activities in the community.",
+    summary: "Hands-on science and robotics activities in our community.",
     alt: "Participants working together at an outdoor activity table.",
     caption: "Community activity day",
-    text: "The outdoor activity table gives visitors a place to try a project together. The display booth brings robots, trophies, and examples of the crew’s work into the same space.",
+    text: "At our outdoor activity table, we invite visitors to try a project together. At the booth, we share our robots, trophies, and examples of our work.",
     image: "crew-outdoors.webp",
     photos: [
       {
@@ -84,10 +84,10 @@ export const projects = [
     slug: "miscellaneous",
     title: "Miscellaneous",
     kind: "Project notebook",
-    summary: "Costumes, workshops, and side projects.",
+    summary: "Our costumes, workshops, and side projects.",
     alt: "A person in a red space suit with a visor and an orange chest panel, standing with two others in costume.",
     caption: "Space suit costume",
-    text: "A red space suit with an orange control panel takes the spotlight alongside a group workshop.",
+    text: "We make time for projects outside the arena, too. Here we’re sharing a red space suit with an orange control panel and a look inside one of our group workshops.",
     image: "misc-costume.webp",
     photos: [
       {

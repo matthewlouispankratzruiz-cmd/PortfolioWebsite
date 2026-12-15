@@ -218,6 +218,7 @@
     width: min(42%, 32rem);
   }
   .hero-copy {
+    container-type: inline-size;
     text-align: right;
   }
   .marker {
@@ -234,7 +235,10 @@
   }
   .arena-title {
     margin: 0.8rem 0 1rem;
-    font-size: clamp(3.9rem, 6.8vw, 7rem);
+    font-size: 11cqw;
+  }
+  .arena-title span {
+    font-size: 18cqw;
   }
   .band-title {
     margin: 1rem 0;
@@ -443,18 +447,17 @@
     mask-image: linear-gradient(black 42%, transparent 96%);
   }
   .feature.arena::before {
-    inset: 4rem 0 34%;
-    background-position: center 94%;
-    mask-image: linear-gradient(black 61%, transparent 81%);
+    inset: 5rem 0 auto;
+    height: 19rem;
+    background-position: center 84%;
+    mask-image: linear-gradient(transparent, black 18%, black 74%, transparent);
   }
   .arena-inner {
     min-height: 43rem;
+    padding-top: 24rem;
   }
   .study-inner {
     min-height: 34rem;
-  }
-  .arena-title {
-    font-size: clamp(2.8rem, 13vw, 3.9rem);
   }
 }
 
