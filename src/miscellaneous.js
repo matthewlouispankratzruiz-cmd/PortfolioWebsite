@@ -7,12 +7,12 @@ export const entries = [
     position: "center 6%",
     alt: "My red Discovery suit with a wraparound visor and orange chest panel.",
     intro:
-      "“Can you just pick something from Amazon?” My parents knew that when I picked a Halloween costume from one of my favorite movies, another project was about to take over the house.",
+      "For Halloween, I built a wearable replica of the red Discovery spacesuit from Stanley Kubrick’s 1968 film 2001: A Space Odyssey.",
     notes: [
-      "I grew up watching classic films. When I started looking into how people made the costumes, I came across Adam Savage’s work. He inspired me to try building the red Discovery spacesuit from Stanley Kubrick’s 1968 film 2001: A Space Odyssey. I loved its intricate, retro design, but I had no idea how I was going to pull it off.",
-      "I found very little documentation on the suit, so I used film stills and photographs as my blueprints. I kept going back and forth between those images and my 3D models, checking everything from the curve of the helmet to the layout of the orange chest panel. Once I’d 3D printed the helmet pieces, I used blue tape to check how the dome, visor opening and neck ring fit together.",
-      "Even when I got the shape right, I could still see every layer the printer had laid down. To get the smooth finish I saw in the movie, I taught myself automotive bodywork techniques. I spent hours filling, sanding and priming the plastic before I could paint the helmet red.",
-      "I won my school’s costume contest that Halloween. After all those hours looking at the helmet in film stills, I finally got to look out through the visor.",
+      "I grew up watching classic films, and Adam Savage’s work as a prop maker inspired me to use my 3D modeling skills to recreate one of my favorite costumes. I especially wanted to get the wraparound visor and the bright orange control panel right.",
+      "I found very little documentation on the original costume, so I worked out the proportions from film stills and photographs. I compared my models with the suit from different angles, adjusting the curve of the helmet and the placement of each control on the chest panel.",
+      "Once I printed the helmet in sections, I taped the pieces together to check the fit. The shape was there, but the ridges from the 3D printer showed up all over the dome. I taught myself automotive bodywork techniques to get that smooth, glossy finish. I filled the seams, sanded the plastic and applied primer until I could no longer see where one piece ended and the next began.",
+      "I painted the helmet red, fitted the visor and put the whole suit together. That year, I won my school’s costume contest with the finished replica.",
     ],
     galleryTitle: "Building the helmet",
     photos: [
@@ -87,11 +87,11 @@ export const entries = [
     video: "/videos/shelbytron.mp4",
     captions: "/videos/shelbytron.vtt",
     intro:
-      "In 2024, I debuted two one-pound antweight robots. Kenergy became a crowd favorite. Shelbytron, the little red robot in this video, had a much shorter run.",
+      "I built Shelbytron and Kenergy for the same one-pound antweight class. Both robots made their competition debut in 2024.",
     notes: [
-      "Watching robots like Tombstone on BattleBots gave me some of the inspiration for Shelbytron. I’d already explored the idea of a flipper with Kenergy, and I wanted to try a vertical spinner in the same weight class.",
-      "I still have this short video from a drive test. I start by turning Shelbytron in place. About halfway through, I send it across the floor, swing it around and bring it back toward the camera.",
-      "I enjoyed the engineering challenge, even when Shelbytron gave me trouble with overheating. In competition, it never quite matched Kenergy’s results. What stood out to me was how differently the crowd reacted to two robots I’d built in the same year. People remembered Kenergy, while Shelbytron got a lukewarm reception. I retired Shelbytron after that first season and kept competing with Kenergy.",
+      "I drew some of my inspiration for Shelbytron from watching Tombstone on BattleBots. I’d designed Kenergy as a flipper, and I wanted to see what I could do with a vertical spinner under the same weight limit.",
+      "I enjoyed the engineering challenge, but Shelbytron had recurring overheating issues and never matched Kenergy’s results in competition.",
+      "The crowd helped me decide which robot to bring back for a second season. Kenergy had become a fan favorite, while Shelbytron got a lukewarm reception. I retired Shelbytron at the end of 2024 and focused on Kenergy.",
     ],
   },
   {
