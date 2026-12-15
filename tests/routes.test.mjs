@@ -33,9 +33,12 @@ test("Donate links to the Pink Robotics creator page", async () => {
 });
 test("Kenergy pairs each season with its photo and results in order", async () => {
   const html = await read("projects/contour-atlas/index.html");
-  const seasons = html.split('id="seasons"')[1].match(/<li>.*?<\/li>/gs);
+  const content = html.split('id="seasons"')[1];
+  assert.match(content, /<h1[^>]*>Season history<\/h1>/);
+  assert.doesNotMatch(html, /kenergy-0437\.webp/);
+  const seasons = content.match(/<li\b[^>]*>.*?<\/li>/gs);
   const expected = [
-    [2024, "kenergy-2024.webp", "SLCR debut"],
+    [2024, "kenergy-2024.webp", "SLCR debut", "antweight", "Barbie"],
     [
       2025,
       "kenergy-2025.webp",
@@ -48,20 +51,28 @@ test("Kenergy pairs each season with its photo and results in order", async () =
   assert.equal(seasons.length, expected.length);
   expected.forEach(([year, image, ...highlights], index) => {
     const season = seasons[index];
+    assert.match(season, /<img\b.*<h2>.*<p\b/s);
     for (const value of [`>${year}<`, `src="/images/${image}"`, ...highlights])
       assert.ok(season.includes(value), `Missing ${value} for ${year}`);
   });
 });
 for (const p of projects)
   test("home card and detail page for " + p.slug, async () => {
-    assert.ok(
-      (await read("index.html")).includes('href="/projects/' + p.slug + '/"'),
-    );
+    const home = await read("index.html");
+    assert.ok(home.includes('href="/projects/' + p.slug + '/"'));
+    for (const value of [p.title, p.summary, p.image, p.alt])
+      assert.ok(home.includes(value));
     const html = await read("projects/" + p.slug + "/index.html");
-    for (const value of [p.title, p.summary, p.text, p.alt])
-      assert.ok(html.includes(value));
-    for (const photo of [p, ...p.photos]) {
+    assert.ok(html.includes(p.title));
+    if (p.text) {
+      for (const value of [p.summary, p.text, p.alt, p.image])
+        assert.ok(html.includes(value));
+    }
+    for (const photo of p.photos) {
       assert.ok(html.includes(photo.image));
+      assert.ok(html.includes(photo.alt));
+    }
+    for (const photo of [p, ...p.photos]) {
       const data = await readFile("dist/images/" + photo.image);
       assert.equal(data.toString("ascii", 8, 12), "WEBP");
     }

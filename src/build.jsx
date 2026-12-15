@@ -211,58 +211,46 @@ function Home() {
 }
 function Kenergy({ project }) {
   return (
-    <>
-      <div className="my-8 grid items-center gap-7 md:grid-cols-2 lg:gap-12">
-        <div>
-          <p className="eyebrow accent">{project.kind}</p>
-          <h1 className="display mt-3 text-[clamp(2.75rem,8vw,6rem)]">
-            {project.title}
-          </h1>
-          <p className="mt-4 text-xl font-semibold">{project.summary}</p>
-          <p className="mt-4 max-w-prose leading-relaxed text-stone-300 lg:text-lg">
-            {project.text}
-          </p>
-        </div>
-        <a href={artwork(project)}>
-          <img
-            className="aspect-[3/2] w-full object-cover object-[center_62%]"
-            src={artwork(project)}
-            alt={project.alt}
-          />
-        </a>
-      </div>
-      <section
-        id="seasons"
-        aria-labelledby="season-title"
-        className="mt-12 border-t border-white/25 pt-8"
+    <section id="seasons" aria-labelledby="season-title" className="mt-8">
+      <p className="eyebrow accent">{project.title} / SLCR</p>
+      <h1
+        id="season-title"
+        className="display mt-3 text-[clamp(1.875rem,9vw,5rem)]"
       >
-        <h2 id="season-title" className="display text-4xl md:text-5xl">
-          Season history
-        </h2>
-        <ol className="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2">
-          {project.photos.map((season) => (
-            <li key={season.year}>
-              <a href={artwork(season)} className="block">
-                <img
-                  className="aspect-[4/3] w-full object-cover"
-                  style={{ objectPosition: season.position }}
-                  loading="lazy"
-                  src={artwork(season)}
-                  alt={season.alt}
-                />
-              </a>
-              <h3 className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
-                <span className="display accent text-4xl">{season.year}</span>
-                <span className="text-xl font-bold">{season.title}</span>
-              </h3>
-              <p className="mt-3 leading-relaxed text-stone-300">
+        Season history
+      </h1>
+      <ol className="mt-8 divide-y divide-white/20 border-t border-white/20">
+        {project.photos.map((season, index) => (
+          <li
+            key={season.year}
+            className="grid items-center gap-6 py-8 last:pb-0 md:grid-cols-[42%_1fr] md:gap-10 lg:gap-16 lg:py-12"
+          >
+            <a href={artwork(season)} className="block">
+              <img
+                className="aspect-[4/3] w-full object-cover"
+                style={{ objectPosition: season.position }}
+                loading={index === 0 ? "eager" : "lazy"}
+                src={artwork(season)}
+                alt={season.alt}
+              />
+            </a>
+            <div>
+              <h2>
+                <span className="display accent block text-5xl lg:text-7xl">
+                  {season.year}
+                </span>
+                <span className="mt-2 block text-2xl font-bold lg:text-3xl">
+                  {season.title}
+                </span>
+              </h2>
+              <p className="mt-4 max-w-prose text-base leading-relaxed text-stone-300 lg:text-lg lg:leading-relaxed">
                 {season.description}
               </p>
-            </li>
-          ))}
-        </ol>
-      </section>
-    </>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
 
