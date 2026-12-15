@@ -1,1 +1,5 @@
-module.exports = { content: ['./src/**/*.jsx'], theme: { extend: {} }, plugins: [] }
+module.exports = {
+  content: ["./src/**/*.jsx"],
+  theme: { extend: {} },
+  plugins: [],
+};

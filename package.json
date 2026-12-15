@@ -1,1 +1,24 @@
-{"name":"portfolio-website","version":"1.0.0","private":true,"type":"module","scripts":{"build":"tsx src/build.jsx && tailwindcss -i src/styles.css -o dist/styles.css --minify","dev":"pnpm run build && node serve.mjs","preview":"node serve.mjs","test":"node --test tests/routes.test.mjs"},"dependencies":{"react":"18.3.1","react-dom":"18.3.1"},"devDependencies":{"tailwindcss":"3.4.17","tsx":"4.20.6"}}
+{
+  "name": "pink-robotics",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsx src/build.jsx && tailwindcss -i src/styles.css -o dist/styles.css --minify",
+    "dev": "pnpm run build && node serve.mjs",
+    "preview": "node serve.mjs",
+    "test": "node --test tests/routes.test.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "tailwindcss": "3.4.17",
+    "tsx": "4.20.6"
+  }
+}

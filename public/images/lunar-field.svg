@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 704">
+<title>Phase Index lunar field</title>
+<desc>An original engraved lunar study, with craters, bright ejecta rays and a fine rose-colored orbital arc against a charcoal sky.</desc>
+<defs>
+  <radialGradient id="sky" cx=".27" cy=".48" r=".7"><stop stop-color="#202036"/><stop offset=".48" stop-color="#121521"/><stop offset="1" stop-color="#090b11"/></radialGradient>
+  <radialGradient id="rock" cx=".30" cy=".32" r=".77"><stop stop-color="#e1dfda"/><stop offset=".39" stop-color="#c8c7c7"/><stop offset=".74" stop-color="#aaa9b0"/><stop offset="1" stop-color="#696a79"/></radialGradient>
+  <linearGradient id="dusk" x1="0" y1="0" x2="1" y2=".23"><stop offset=".2" stop-color="#17182a" stop-opacity="0"/><stop offset=".60" stop-color="#17182a" stop-opacity=".04"/><stop offset=".76" stop-color="#141629" stop-opacity=".29"/><stop offset=".87" stop-color="#111525" stop-opacity=".78"/><stop offset=".98" stop-color="#0d1020" stop-opacity=".91"/></linearGradient>
+  <linearGradient id="shade" x2="1" y2="1"><stop stop-color="#777882"/><stop offset=".52" stop-color="#9b9aa1"/><stop offset="1" stop-color="#cbc8c9"/></linearGradient>
+  <clipPath id="disc"><circle r="252"/></clipPath>
+  <g id="pit"><ellipse rx="10" ry="9.6" fill="#d9d7d5"/><ellipse cy="-1" rx="9.1" ry="8" fill="url(#shade)"/><path d="M-8-2q2-9 12-5" fill="none" stroke="#74757e" stroke-width="1.25"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1600v704H0z"/>
+<g fill="#f2e4ee"><circle cx="598.61" cy="589.04" r="0.87" opacity="0.49"/>
+<circle cx="480.05" cy="351.75" r="0.78" opacity="0.45"/><circle cx="512.06" cy="330.65" r="0.85" opacity="0.43"/><circle cx="1244.82" cy="371.45" r="1.1" opacity="0.18"/><circle cx="92.8" cy="72.51" r="0.46" opacity="0.37"/><circle cx="1293.23" cy="689.56" r="0.92" opacity="0.4"/><circle cx="1155.88" cy="419.2" r="0.6" opacity="0.53"/><circle cx="11.08" cy="232" r="0.52" opacity="0.2"/><circle cx="612.88" cy="290.31" r="0.64" opacity="0.23"/><circle cx="1504.21" cy="249.83" r="0.56" opacity="0.31"/>
+<circle cx="480.89" cy="23.76" r="0.95" opacity="0.53"/><circle cx="281.34" cy="580.69" r="0.61" opacity="0.19"/><circle cx="1219" cy="299.21" r="0.66" opacity="0.48"/><circle cx="184.19" cy="178.12" r="0.41" opacity="0.26"/><circle cx="232.3" cy="401.42" r="0.68" opacity="0.27"/><circle cx="1045.3" cy="500.94" r="1.09" opacity="0.43"/><circle cx="223.32" cy="47.65" r="0.47" opacity="0.22"/><circle cx="1433.23" cy="498.67" r="0.98" opacity="0.19"/><circle cx="871.07" cy="554.99" r="0.71" opacity="0.41"/>
+<circle cx="325.28" cy="88.84" r="1.04" opacity="0.31"/><circle cx="357.48" cy="419.77" r="0.61" opacity="0.17"/><circle cx="827.77" cy="158.41" r="1.05" opacity="0.26"/><circle cx="501.41" cy="92.93" r="0.99" opacity="0.44"/><circle cx="343.72" cy="497.15" r="1.07" opacity="0.44"/><circle cx="1460.12" cy="463.39" r="0.57" opacity="0.22"/><circle cx="1508.12" cy="590.97" r="0.41" opacity="0.58"/><circle cx="38.25" cy="681.41" r="1.07" opacity="0.3"/><circle cx="210.66" cy="459.34" r="0.92" opacity="0.18"/>
+<circle cx="964.35" cy="250.02" r="0.9" opacity="0.18"/><circle cx="625.95" cy="128.65" r="0.54" opacity="0.15"/><circle cx="574.79" cy="456.3" r="0.75" opacity="0.58"/><circle cx="1091.27" cy="557.57" r="0.79" opacity="0.59"/><circle cx="625.3" cy="214.86" r="0.79" opacity="0.4"/><circle cx="751.79" cy="382.44" r="0.72" opacity="0.24"/><circle cx="749.94" cy="403.13" r="0.67" opacity="0.15"/><circle cx="453.33" cy="450.67" r="0.46" opacity="0.18"/><circle cx="767.59" cy="496.8" r="0.96" opacity="0.31"/>
+<circle cx="1002.56" cy="654.04" r="0.85" opacity="0.16"/><circle cx="355.89" cy="177.13" r="0.65" opacity="0.39"/><circle cx="354.76" cy="326.17" r="0.68" opacity="0.59"/><circle cx="772.8" cy="278.4" r="0.52" opacity="0.42"/><circle cx="649.03" cy="91.81" r="0.59" opacity="0.23"/><circle cx="825.54" cy="259.22" r="0.36" opacity="0.54"/><circle cx="131.06" cy="240.28" r="0.75" opacity="0.51"/><circle cx="1127.05" cy="645.94" r="0.56" opacity="0.33"/><circle cx="1163.33" cy="550.8" r="0.72" opacity="0.17"/>
+<circle cx="1040.04" cy="592.01" r="0.59" opacity="0.19"/><circle cx="2.87" cy="161.9" r="0.62" opacity="0.47"/><circle cx="788.42" cy="409.36" r="1.02" opacity="0.34"/><circle cx="466.48" cy="300.77" r="0.72" opacity="0.34"/><circle cx="936.3" cy="623.78" r="0.96" opacity="0.43"/><circle cx="3.46" cy="16.63" r="0.79" opacity="0.34"/><circle cx="794.48" cy="370.29" r="0.56" opacity="0.37"/><circle cx="1215.85" cy="406.14" r="0.92" opacity="0.56"/><circle cx="434.44" cy="56.51" r="0.44" opacity="0.49"/>
+<circle cx="466.18" cy="434.74" r="0.63" opacity="0.54"/><circle cx="69.81" cy="550.06" r="0.89" opacity="0.18"/><circle cx="372.68" cy="546.04" r="0.84" opacity="0.42"/><circle cx="1485.36" cy="297.88" r="1.01" opacity="0.29"/><circle cx="952.03" cy="683.2" r="0.49" opacity="0.45"/><circle cx="593.48" cy="233.67" r="0.66" opacity="0.54"/><circle cx="609.58" cy="466.27" r="0.52" opacity="0.41"/><circle cx="758.17" cy="281.23" r="0.77" opacity="0.18"/><circle cx="737.11" cy="117.64" r="0.86" opacity="0.5"/>
+<circle cx="86.53" cy="125.83" r="0.55" opacity="0.35"/><circle cx="1438.03" cy="23.33" r="0.43" opacity="0.37"/><circle cx="1047.74" cy="29.61" r="0.51" opacity="0.34"/><circle cx="860.15" cy="338.42" r="0.65" opacity="0.58"/><circle cx="299.53" cy="282.93" r="0.89" opacity="0.45"/><circle cx="1255.88" cy="636.41" r="0.57" opacity="0.22"/><circle cx="842.18" cy="699.75" r="0.63" opacity="0.55"/><circle cx="1489.98" cy="306.57" r="0.88" opacity="0.33"/><circle cx="1260.01" cy="157.02" r="0.77" opacity="0.31"/>
+<circle cx="954.82" cy="403.36" r="1.04" opacity="0.18"/><circle cx="1050.34" cy="402.06" r="0.94" opacity="0.49"/><circle cx="853.07" cy="611.78" r="0.73" opacity="0.28"/><circle cx="200" cy="47.89" r="0.89" opacity="0.54"/><circle cx="1287.95" cy="480.75" r="0.45" opacity="0.57"/><circle cx="809.3" cy="580.65" r="0.54" opacity="0.4"/><circle cx="400.98" cy="700.47" r="0.43" opacity="0.3"/><circle cx="1403.52" cy="442.97" r="0.43" opacity="0.39"/><circle cx="237.2" cy="199.82" r="0.97" opacity="0.32"/>
+<circle cx="1091.9" cy="425.32" r="0.71" opacity="0.42"/><circle cx="617.9" cy="327.72" r="1.09" opacity="0.31"/><circle cx="1094.11" cy="653.4" r="0.63" opacity="0.32"/><circle cx="1300.88" cy="630.51" r="0.77" opacity="0.29"/><circle cx="514.22" cy="435.53" r="0.97" opacity="0.47"/><circle cx="1508.15" cy="305.32" r="0.86" opacity="0.53"/><circle cx="402.25" cy="266" r="0.96" opacity="0.41"/><circle cx="1501.19" cy="401.44" r="0.56" opacity="0.45"/><circle cx="503.08" cy="352.46" r="0.47" opacity="0.41"/>
+<circle cx="1523.66" cy="433.72" r="0.75" opacity="0.38"/><circle cx="1172.97" cy="595.29" r="0.42" opacity="0.16"/><circle cx="1231.66" cy="671.91" r="0.46" opacity="0.52"/><circle cx="1103.54" cy="610.96" r="0.85" opacity="0.36"/><circle cx="1171.45" cy="250.07" r="0.72" opacity="0.52"/><circle cx="213.25" cy="503.46" r="0.41" opacity="0.57"/><circle cx="64.71" cy="247.92" r="0.66" opacity="0.27"/><circle cx="1466.39" cy="271.58" r="0.84" opacity="0.46"/><circle cx="381.21" cy="480.22" r="0.35" opacity="0.45"/>
+<circle cx="699.57" cy="668.39" r="0.89" opacity="0.34"/><circle cx="359.11" cy="554.16" r="0.45" opacity="0.21"/><circle cx="335.69" cy="584.54" r="0.61" opacity="0.26"/><circle cx="552.69" cy="266.69" r="0.92" opacity="0.51"/><circle cx="185.42" cy="107.67" r="0.92" opacity="0.16"/><circle cx="1507.53" cy="45.98" r="0.41" opacity="0.48"/><circle cx="1216.22" cy="105.77" r="0.89" opacity="0.31"/><circle cx="363.3" cy="28.7" r="0.73" opacity="0.36"/><circle cx="448.77" cy="446.55" r="0.8" opacity="0.24"/>
+<circle cx="423.97" cy="589.45" r="0.7" opacity="0.2"/><circle cx="381.01" cy="372.85" r="0.6" opacity="0.58"/><circle cx="935.54" cy="98.14" r="1.04" opacity="0.57"/><circle cx="179.58" cy="329.98" r="0.45" opacity="0.18"/><circle cx="1391.31" cy="465.32" r="0.98" opacity="0.45"/><circle cx="1398.83" cy="317.1" r="0.41" opacity="0.32"/><circle cx="84.56" cy="59.61" r="0.61" opacity="0.2"/><circle cx="147.3" cy="394.6" r="0.72" opacity="0.51"/><circle cx="948.81" cy="45.02" r="0.96" opacity="0.45"/>
+<circle cx="21.69" cy="531.48" r="0.41" opacity="0.52"/><circle cx="605.58" cy="202.38" r="0.83" opacity="0.17"/><circle cx="568.38" cy="496.72" r="1.05" opacity="0.27"/><circle cx="859.58" cy="426.66" r="1.06" opacity="0.53"/><circle cx="272.36" cy="498.66" r="0.66" opacity="0.58"/><circle cx="1401.48" cy="156.41" r="1.1" opacity="0.38"/><circle cx="33.76" cy="460.37" r="0.82" opacity="0.41"/><circle cx="798.11" cy="663.06" r="0.74" opacity="0.57"/><circle cx="891.83" cy="43.01" r="1.09" opacity="0.36"/>
+<circle cx="1090.23" cy="344.36" r="0.91" opacity="0.42"/><circle cx="676.38" cy="121.23" r="0.65" opacity="0.44"/><circle cx="397.75" cy="621.71" r="0.62" opacity="0.26"/><circle cx="506.83" cy="78.55" r="0.6" opacity="0.44"/><circle cx="52.44" cy="617.56" r="0.48" opacity="0.24"/><circle cx="858.65" cy="74.7" r="0.85" opacity="0.49"/><circle cx="1298.21" cy="324.79" r="0.84" opacity="0.23"/><circle cx="1237.36" cy="541.02" r="0.65" opacity="0.57"/><circle cx="918.82" cy="300.05" r="0.58" opacity="0.44"/>
+<circle cx="339.99" cy="311.84" r="0.47" opacity="0.22"/><circle cx="1393.09" cy="697.18" r="0.91" opacity="0.54"/><circle cx="1384.13" cy="431.84" r="0.67" opacity="0.36"/><circle cx="1257.69" cy="344.54" r="0.92" opacity="0.28"/><circle cx="764.32" cy="263.43" r="0.92" opacity="0.38"/><circle cx="1557.33" cy="90.42" r="1.09" opacity="0.48"/><circle cx="596.11" cy="678.11" r="0.84" opacity="0.44"/><circle cx="302.52" cy="560.42" r="0.76" opacity="0.59"/><circle cx="1467.52" cy="251.9" r="0.59" opacity="0.42"/>
+<circle cx="1454.76" cy="662.77" r="0.71" opacity="0.59"/><circle cx="358.01" cy="656.63" r="0.52" opacity="0.48"/><circle cx="999.36" cy="361.78" r="1.01" opacity="0.44"/><circle cx="1525" cy="127.39" r="0.71" opacity="0.52"/><circle cx="25.57" cy="679.16" r="1.08" opacity="0.22"/><circle cx="1357.79" cy="349.86" r="1.08" opacity="0.33"/><circle cx="1134.39" cy="219.41" r="1.07" opacity="0.56"/><circle cx="239.13" cy="15.72" r="0.68" opacity="0.48"/><circle cx="653.8" cy="187.21" r="0.82" opacity="0.54"/>
+<circle cx="854.13" cy="389.99" r="0.51" opacity="0.26"/><circle cx="61.43" cy="296.77" r="0.97" opacity="0.45"/><circle cx="746.8" cy="362.41" r="0.99" opacity="0.43"/><circle cx="734.88" cy="357.22" r="0.95" opacity="0.21"/><circle cx="963.97" cy="694.86" r="0.79" opacity="0.33"/><circle cx="749.38" cy="494" r="0.48" opacity="0.38"/><circle cx="1146.87" cy="568.66" r="0.77" opacity="0.21"/><circle cx="1523.1" cy="6.2" r="1.06" opacity="0.18"/><circle cx="1350" cy="512.01" r="0.98" opacity="0.2"/>
+<circle cx="909.79" cy="491.95" r="0.45" opacity="0.35"/><circle cx="1227.7" cy="443.34" r="0.65" opacity="0.47"/><circle cx="819.11" cy="569.81" r="0.6" opacity="0.35"/><circle cx="1268.11" cy="574.68" r="0.85" opacity="0.26"/><circle cx="1284.3" cy="500.14" r="0.4" opacity="0.33"/><circle cx="1394.65" cy="247.04" r="0.43" opacity="0.29"/><circle cx="1257.44" cy="514.45" r="1.04" opacity="0.23"/><circle cx="54.99" cy="329.79" r="0.72" opacity="0.55"/><circle cx="1452.19" cy="596.79" r="0.71" opacity="0.48"/>
+<circle cx="37.57" cy="32.02" r="0.38" opacity="0.52"/><circle cx="1433.98" cy="309.15" r="0.46" opacity="0.16"/><circle cx="735.54" cy="93.93" r="0.59" opacity="0.56"/></g>
+<g fill="none" transform="rotate(-19 407 350)"><ellipse cx="407" cy="350" rx="493" ry="171" stroke="#a3597b" stroke-opacity=".50" stroke-width="1"/><ellipse cx="407" cy="350" rx="507" ry="180" stroke="#b58199" stroke-opacity=".18" stroke-dasharray="2 8"/></g>
+<g transform="translate(436 361)">
+<circle r="253" fill="#9c99b2" opacity=".4"/>
+<g clip-path="url(#disc)"><circle r="252" fill="url(#rock)"/>
+<g fill="#777987" opacity=".57">
+<path d="M-174-80q4-33 36-64t66-5q26-4 41 8t15 35q-4 25-28 30t-33 28q-6 24-38 25t-48 21q-18 17-41 0t-9-36q21-15 39-42z"/>
+<path d="M-31-120q11-42 47-35 31-12 52 15 15 4 16 31t-14 40q-10 15-35 11l-24-8q-13 2-27-13t-15-41z"/>
+<path d="M47-44q4-28 31-26t38 17q28 7 27 31l-6 19q-5 22-27 23-31 1-38-18t-31-22z"/>
+<path d="M91-119q11-27 30-28 32-4 38 18t-18 39q-29 9-43-8z"/>
+<path d="M-236-21q20-18 42-7t18 43q5 17-18 27t-37 33q-25-6-26-31z"/>
+</g>
+<g stroke="#efede4" opacity=".46" fill="none" stroke-width=".85"><path d="M68.34 -76.19l2.78 -.5 M154.91 73.42l3.64 -.5 M75.64 -219.44l1.6 -.5 M68.75 -23.27l3.13 -.5 M-16.45 79l2.44 -.5 M214.26 100.75l1.77 -.5 M-27.05 -56.58l3.34 -.5 M-227.2 -12.65l0.92 -.5 M195.18 -0.21l3.55 -.5 M-167.71 -99.32l3.09 -.5 M-111.18 30.21l1.92 -.5 M168.24 -142.8l2.25 -.5 M161.42 187.88l2.06 -.5 M53.74 -120.24l3.26 -.5 M-39.9 -198.25l1.35 -.5 M-163.43 124.51l2.4 -.5 M92.83 -121.14l2.01 -.5 M29.71 -134.8l1.81 -.5 M95.38 105.58l2.51 -.5 M101.24 186.97l3.5 -.5 M-143.95 -155.43l1.47 -.5 M-131.1 -39.93l2.34 -.5 M94.54 228.5l3.67 -.5 M45.7 -180.76l1.77 -.5 M-178.85 136.51l3 -.5 M-161.62 23.95l2.41 -.5 M87.94 -147.59l3.4 -.5 M-233.02 33.08l3.56 -.5 M-134.02 151.51l1.11 -.5 M51.31 114.62l1.55 -.5 M-87.36 -107.14l3.03 -.5 M-197.85 48.66l2.75 -.5 M71.73 132.02l1.34 -.5 M104.44 -2.72l1.95 -.5 M-55.2 -106.54l0.9 -.5 M42.2 123.94l1.46 -.5 M158.17 16.11l2.89 -.5 M87.85 80.8l1.09 -.5 M-139.08 128.78l0.83 -.5 M-26.36 58.2l2.19 -.5 M-111.83 94.16l1.84 -.5 M101.18 158.5l3.17 -.5 M167.45 189.53l2.77 -.5 M-117.81 -38.81l2.34 -.5 M8.65 100.24l2.75 -.5 M167.56 -155.36l0.94 -.5 M-169.77 -154.89l1.29 -.5 M61.03 -230.9l3.66 -.5 M130.19 55.35l2.7 -.5 M21.57 -161.17l2.59 -.5 M18.23 -72.19l1.62 -.5 M66.7 -236.76l1.64 -.5 M3.55 28.72l3.26 -.5 M-189.36 -140.76l2.32 -.5 M-126.56 -16.1l1.21 -.5 M-207.03 118.46l0.9 -.5 M-79.83 -30.84l2.68 -.5 M34.6 48.91l2.34 -.5 M110.17 -40.25l1.59 -.5 M-24.45 -71.14l1.28 -.5 M244.5 -64.19l1.24 -.5 M-217.46 97.2l2.2 -.5 M240.24 48.98l1.79 -.5 M57.64 159.44l2.3 -.5 M-188.14 -13.04l2.61 -.5 M-33.84 34.16l1.61 -.5 M66.91 -72.47l3.29 -.5 M-38.24 180.9l3.09 -.5 M90.35 83.35l3.62 -.5 M9.48 47.34l2.68 -.5 M121.1 87.89l2.3 -.5 M54.2 -198.41l2.94 -.5 M36.31 -227.02l1.22 -.5 M-156 121.11l1.84 -.5 M-245.23 19.4l3.54 -.5 M51.87 -216.87l1.44 -.5 M-158.75 -128.52l3.09 -.5 M-4.2 -109.37l1.37 -.5 M-212.59 -133.12l2.58 -.5 M-155.79 93.8l1.74 -.5 M186.68 -99.08l1.17 -.5 M-46.77 28.87l2 -.5 M-28.07 -246.47l3.08 -.5 M144.98 133.93l1.99 -.5 M-143.24 118.79l3.58 -.5 M30.79 43.16l0.97 -.5 M116.87 -207.75l0.84 -.5 M19.69 -227.39l2.82 -.5 M-65.07 110.37l2.46 -.5 M-151.62 136.06l3.45 -.5 M193.53 -79.96l1.84 -.5 M-191.72 54.4l2.65 -.5 M198.61 -103.3l1.78 -.5 M113.7 145.51l1.55 -.5 M-65.66 -91.13l3.51 -.5 M16 -117.89l1.39 -.5 M-107.59 221.58l1.05 -.5 M-40.34 32.88l1.93 -.5 M-116.3 -164.24l1.11 -.5 M-27.27 61.28l2.03 -.5 M19.28 48.37l2.87 -.5 M40.34 180.17l0.81 -.5 M14.15 -79.34l3.64 -.5 M-13.61 40.83l0.84 -.5 M-21.74 -64.11l2.97 -.5 M87.01 -140.9l2.9 -.5 M240.07 51.33l2.06 -.5 M107.7 -187.05l1.02 -.5 M96.83 197.67l2.92 -.5 M-142.84 164.92l2.43 -.5 M-74.74 228.34l3.16 -.5 M178.98 -174.33l1.54 -.5 M32.97 149.1l3.51 -.5 M18.28 -27.27l2.63 -.5 M180.39 13.07l3.13 -.5 M125.07 -125.63l2.39 -.5 M79.41 -213.91l1.77 -.5 M87.58 -179l2.03 -.5 M-178.38 -2.77l1.8 -.5 M-145.1 -181.82l0.85 -.5 M181.6 -52.2l1.03 -.5 M59.39 -88.44l1.37 -.5 M-11.84 165.36l3 -.5 M216.74 -127.97l0.9 -.5 M-92.55 151.71l2.81 -.5 M68.46 68.87l2.72 -.5 M-207.85 103.32l1.7 -.5 M-49.84 1.83l2.32 -.5 M239.35 -65.18l1.07 -.5 M-10.24 -57.84l1.82 -.5 M-195.85 107.9l3.21 -.5 M-48.29 -103.04l2.48 -.5 M-145.59 190.01l1.35 -.5 M-190.7 71.22l2.77 -.5 M-83.94 -145.46l2.27 -.5 M-9.56 222.64l2.34 -.5 M-241.85 -3.75l3.49 -.5 M-28.84 -58.44l2.18 -.5 M137.47 -208.93l0.85 -.5 M-120.34 88.48l3.66 -.5 M-124.36 -81.16l1.19 -.5 M181.75 136.42l1.7 -.5 M161.41 184.47l2.16 -.5 M-226.47 97.61l3.46 -.5 M-2.8 160.92l2.89 -.5 M91.8 -53.33l2.99 -.5 M143.56 -49.42l1.04 -.5 M144.7 -86.44l2.96 -.5 M194.73 -120.64l3.39 -.5 M-39.48 -23l1.33 -.5 M-83.88 103.83l2.22 -.5 M58.61 240.69l1.44 -.5 M-124.2 -90.78l3.22 -.5 M164 -97.67l3.59 -.5 M-187.99 -87.95l3.16 -.5 M-148.42 -48.28l1.54 -.5 M46.58 -193.51l2.21 -.5 M73.75 -172.07l1.89 -.5 M72.32 -1.47l1.02 -.5 M73.74 158.37l1.71 -.5 M61.57 -78.93l1.82 -.5 M220.2 59.84l3.36 -.5 M161.6 -91.57l3.03 -.5 M-86.86 -236.55l0.98 -.5 M71.77 130.5l1.36 -.5 M-29.25 130.48l1.53 -.5 M84.96 -141.45l2.55 -.5 M132.63 -15.45l1 -.5 M-144.73 197.66l1.01 -.5 M2.28 -136.26l1.46 -.5 M-61.55 180.82l1.97 -.5 M204.84 -127.81l1.03 -.5 M232.37 -55.65l3.11 -.5 M-148.89 184.21l1.39 -.5 M-24.33 -155.97l1.89 -.5 M-13.44 -17.74l2.64 -.5 M48.51 -68.19l2.04 -.5 M72.76 135.35l2.74 -.5 M214.93 -57.85l3.53 -.5 M64.85 -105.76l1.41 -.5 M-9.57 -31.53l2.08 -.5 M-237.55 -28.65l3.01 -.5 M-70.87 -182.61l2.4 -.5 M-151.29 -201.21l2.19 -.5 M101.3 -92.8l1.83 -.5 M209.75 91.93l3.09 -.5 M36.83 106.84l1.03 -.5 M47.67 -150.85l3.08 -.5 M70.37 -185.17l2.78 -.5 M-57.44 -218.61l1.33 -.5 M212.32 -98.86l2.43 -.5 M-81.07 169.7l1.32 -.5 M-222.13 120.37l1.77 -.5 M65.83 6.33l2.73 -.5 M-151.1 40.43l3.42 -.5 M-95.41 178.81l2.82 -.5 M-33.18 -119.36l2.33 -.5 M-229.97 82l2.59 -.5 M128 -81.46l2.28 -.5 M100.42 -100.44l2.11 -.5 M-39.66 -154.65l1.33 -.5 M-5.7 63.82l2.97 -.5 M-56.44 -76.32l3.64 -.5 M145.82 -81.84l1.48 -.5 M-213.77 97.71l1.82 -.5 M80.35 231.87l1.96 -.5 M221.33 10.43l0.92 -.5 M58.21 -180.12l3.48 -.5 M92.4 211.8l2.6 -.5 M65.23 -69.63l2.56 -.5 M104.47 187.42l1.07 -.5 M-126.64 -44.56l0.82 -.5 M-18.13 241.44l1.34 -.5 M156.03 -105.09l1.37 -.5 M-142.35 -157.46l3.5 -.5 M37.05 -55.41l3.64 -.5 M29.87 10.33l1.79 -.5 M63.59 -140.08l1.21 -.5 M-200.19 13.27l0.93 -.5 M63.8 90.15l1.68 -.5 M-17.21 -112.35l3.15 -.5 M-175.09 24.99l3.64 -.5 M21.23 -28.71l2.67 -.5 M-40.72 -188.51l3.01 -.5 M128.73 -107.4l0.76 -.5 M-5.29 177.55l1.89 -.5 M53.35 28.61l0.93 -.5 M186.98 134.94l1.87 -.5 M-55.69 174.41l1.32 -.5 M180.17 -18.96l2.61 -.5 M136.18 161.74l2.25 -.5 M92.46 144.7l2.72 -.5 M169.9 -41.88l2.65 -.5 M239.27 -28.8l2.05 -.5 M-135.76 -163.46l1.92 -.5 M-40.88 -101.83l2.97 -.5 M-120.76 194.71l3.3 -.5 M216.22 1.58l2.37 -.5 M5.14 -18.42l2.42 -.5 M-172.2 -19.26l2.69 -.5 M145.85 -80.98l2.15 -.5 M-189.8 -72.4l3.18 -.5 M113.84 179.84l2.18 -.5 M-213.34 -114.37l2.44 -.5 M24.98 246.11l2.6 -.5 M84.02 -37.94l2.52 -.5 M91.58 -32.39l2.1 -.5 M141.54 129.36l3.25 -.5 M-248.72 1.55l1.01 -.5 M-50.35 167.2l0.77 -.5 M-123.23 19.54l2.49 -.5 M-210.97 12.14l1.22 -.5 M107.68 -40.47l1.95 -.5 M-138.86 -181.89l2.21 -.5 M223.29 -117.58l3.37 -.5 M135.13 -212.24l3.62 -.5 M226.33 27.09l2.86 -.5 M-13.95 -252.27l2.65 -.5 M-118.99 -178.24l1.13 -.5 M-236.67 -13.12l0.78 -.5 M18.76 -145.6l2.43 -.5 M195.25 -93.89l3.33 -.5 M-175.02 64.28l2.73 -.5 M214.61 -104.59l2.39 -.5 M80.41 221.62l2.54 -.5 M-165.41 181.28l2.72 -.5 M124.95 -129.67l0.96 -.5 M-141.14 199.53l3.6 -.5 M-168.9 -34.4l3.39 -.5 M-149.59 -146.87l1.86 -.5 M-193.47 145.76l3.19 -.5 M30.7 214.91l1.49 -.5 M-82.06 130.48l2.71 -.5 M133.79 -103.93l1.28 -.5 M-158.51 43l2.96 -.5 M-20.02 -151.21l3.25 -.5 M180.1 138.62l2.39 -.5 M65.75 -198.22l3.3 -.5 M166.58 180.04l1.51 -.5 M201.42 85.1l1.18 -.5 M-68.92 232.49l2.17 -.5 M-104.67 -205.53l3.25 -.5 M-74.51 213.9l1.06 -.5 M-61.48 -80.76l3.08 -.5 M0.7 88.91l1.98 -.5 M-31.01 37.26l2.9 -.5 M11.94 -244.11l1.29 -.5 M-119.7 47.29l2.83 -.5 M105.89 209.97l2.89 -.5 M-135.5 -86.34l1.15 -.5 M-198.89 -27.96l1.47 -.5 M-118.71 -136.78l2.07 -.5 M-11.55 -187.76l3.02 -.5 M-33.49 -244.17l2.16 -.5 M-122.68 193.72l3.65 -.5 M213.4 -98.75l2.23 -.5 M94.45 138.56l3.04 -.5 M-10.25 -135.11l1.27 -.5 M35.09 -247.24l2.38 -.5 M-38.84 120.71l2.41 -.5 M-232.21 -0.56l3.64 -.5 M-72.46 -88.22l3.56 -.5 M-56.6 -70.21l1.37 -.5 M-40.25 -1.67l1.67 -.5 M45.82 82.5l2.82 -.5 M208.74 -59.67l2.96 -.5 M-147.76 159.93l0.92 -.5 M-120.69 -161.76l2.82 -.5 M149.37 -13.94l1.37 -.5 M-121.55 176.91l3.7 -.5 M-68.43 100.35l2.23 -.5 M-61.63 -196.73l2.33 -.5 M-141.3 -29.25l1.69 -.5 M46.5 37.15l2.4 -.5 M-195.47 120.73l2.22 -.5 M-132.36 96.05l3.18 -.5 M-33.51 209.55l1.66 -.5 M94.56 -46.23l2.63 -.5 M196.1 19.62l2.32 -.5 M-226.39 76.84l3.4 -.5 M141.52 91.97l2.77 -.5 M-97.65 -157.21l3.1 -.5 M-115.76 83.3l2.48 -.5 M-180.23 72.21l0.91 -.5 M227.43 -8.06l1.92 -.5 M-51.24 127.07l1.44 -.5 M42.8 162.51l3.4 -.5 M29.36 129.11l1.52 -.5 M-16.05 29.76l3.06 -.5 M81.99 -123.14l1.11 -.5 M82.3 -81.37l2.74 -.5 M81.02 -205.96l2.79 -.5 M-107.48 207.23l2.83 -.5 M-5.91 136.43l2.37 -.5 M-241.34 20.82l2.54 -.5 M126.29 41.62l3.1 -.5 M142.37 42.01l3.05 -.5 M-168.32 -123.91l3.36 -.5 M135.82 107.38l1.04 -.5 M170.71 -109.01l3.54 -.5 M-90.2 -51.44l2.34 -.5 M-93.28 36.48l2.05 -.5 M39.77 178.5l1.05 -.5 M75.33 167.3l1.91 -.5 M42.64 18.51l2.1 -.5 M214.49 -69.84l2.41 -.5 M14.47 -154.88l0.86 -.5 M-195.77 147.58l1.61 -.5 M-151.53 -170.01l2.98 -.5 M-85.02 -86.18l3.43 -.5 M-51.1 169.06l1.56 -.5 M-3.7 210.86l0.79 -.5 M-118.3 -79l2.85 -.5 M3.14 231.27l2.1 -.5 M-7.36 204.23l1.37 -.5 M76.96 20.82l3.52 -.5 M-155.46 -130.89l2.21 -.5 M-190.09 157.38l0.91 -.5 M101.99 -190.69l3.18 -.5 M81.92 -182.72l2.24 -.5 M121.1 -98.12l2.11 -.5 M-1.73 187.76l1.64 -.5 M199.53 20.68l0.82 -.5 M185.27 40.15l2.05 -.5 M-152.88 27.73l1 -.5 M-107.61 -30.34l3.26 -.5 M-138.37 -126.52l2.11 -.5 M-173.07 -85.13l1.06 -.5 M233.49 -33.45l2.68 -.5 M-221.1 116.84l3.06 -.5 M45.64 -19.03l3 -.5 M-166.49 167.62l1.64 -.5 M119.62 -150.68l2.04 -.5 M-68.53 130.89l2.65 -.5 M80.85 18.45l2.98 -.5 M172.65 -42.13l1.23 -.5 M-73.38 -51.49l2.03 -.5 M-28.53 151.23l2.88 -.5 M83.91 125.11l2.17 -.5 M-134.15 175.77l2.13 -.5 M23.16 110.48l1.8 -.5 M-122.63 -53.21l3.4 -.5 M-170.26 153.33l0.71 -.5 M20.15 -89.73l1.81 -.5 M44.62 239.49l1.76 -.5 M151.89 128.65l3.68 -.5 M31.59 67.78l0.76 -.5 M160.86 -61.43l2.47 -.5 M43.38 141.14l2.14 -.5 M-70.35 171.5l3.33 -.5 M-134.11 -172.41l1 -.5 M-33.36 -151.59l2.49 -.5 M11.16 90.41l3.11 -.5 M125.92 -89.67l1.47 -.5 M-181.49 55.43l1.81 -.5 M-86.6 74.37l1.54 -.5 M-142.76 -16.47l2.22 -.5 M168.85 -58.83l2.53 -.5 M-52.38 -163.74l3.17 -.5 M99.52 220.91l3.32 -.5 M239.2 74.91l1.2 -.5 M-11.58 21.92l1.52 -.5 M30.29 -88.13l0.72 -.5 M-16.27 51.31l3.41 -.5 M-171.91 -18.48l2.85 -.5 M28.98 -208.54l2.07 -.5 M61.36 -109.63l2.86 -.5 M-37.37 204.37l3.55 -.5 M-181.95 -81.25l3.35 -.5 M-118.81 -101.68l1.87 -.5 M139.82 45.73l2.25 -.5 M-202.42 -121.93l2.13 -.5 M169.36 -6.09l2.45 -.5 M-64.84 -215.76l2.8 -.5 M97.08 111.83l0.82 -.5 M-103.98 -212.37l2.8 -.5 M119.37 19.48l0.8 -.5 M-105.7 66.22l0.95 -.5 M-88.7 -158.19l2.58 -.5 M-48.45 -226.37l2.84 -.5 M-211.53 -97.99l1.18 -.5 M-200.29 154.5l0.73 -.5 M-81.03 167.2l2.98 -.5 M-41.7 -115.66l3.15 -.5 M222.26 98.98l1.04 -.5 M11.48 156.06l2.13 -.5 M-16.23 53.44l2.25 -.5 M-183.36 49.97l1.56 -.5 M32.91 -136.38l2.65 -.5 M-101.29 -139.36l2.78 -.5 M-115.49 -131.69l2.39 -.5 M-36.48 -238.61l2.17 -.5 M-17.57 -138.79l0.84 -.5 M122.85 200.69l1.26 -.5 M-161.13 -21.23l2.63 -.5 M19.34 75.12l1.54 -.5 M15.51 60.5l2.45 -.5 M92.98 -33.04l2.94 -.5 M-236.18 -55.15l1.07 -.5 M-119.6 107.8l2.79 -.5 M-100.06 157.32l3.08 -.5 M223.84 108.71l1 -.5 M-117.96 -197.27l1.82 -.5 M157.96 -2.13l2.2 -.5 M-128.25 148.1l1.7 -.5 M171.28 -180.42l1.57 -.5 M-94.97 110.8l0.84 -.5 M233.84 72.52l1.17 -.5 M-142.66 106.41l0.79 -.5 M19.78 140.15l3.11 -.5 M70.77 -51.16l2.35 -.5 M105.51 62.98l2.94 -.5 M-14.26 17.89l0.95 -.5 M186.03 132.97l1.33 -.5 M-50.81 161.62l2.67 -.5 M55.82 -136.3l0.97 -.5 M8.74 -92.3l2.83 -.5 "/></g>
+<g stroke="#f6f0e9" fill="none"><path d="M-51 132 L153.97 135.79" stroke-width="1.17" opacity="0.13"/>
+<path d="M-51 132 L61.06 153.19" stroke-width="1.21" opacity="0.24"/>
+<path d="M-51 132 L62.54 174.55" stroke-width="1.27" opacity="0.1"/>
+<path d="M-51 132 L115.28 234.39" stroke-width="0.83" opacity="0.16"/>
+<path d="M-51 132 L59.22 228.62" stroke-width="0.68" opacity="0.21"/>
+<path d="M-51 132 L86.88 284.1" stroke-width="1.14" opacity="0.24"/>
+<path d="M-51 132 L30.14 272.78" stroke-width="1.08" opacity="0.24"/>
+<path d="M-51 132 L-19.05 205.14" stroke-width="1.39" opacity="0.24"/>
+<path d="M-51 132 L-26.7 231.9" stroke-width="0.89" opacity="0.18"/>
+<path d="M-51 132 L-45.23 296.3" stroke-width="0.67" opacity="0.1"/>
+<path d="M-51 132 L-60.57 228.91" stroke-width="0.62" opacity="0.19"/>
+<path d="M-51 132 L-79.66 228.58" stroke-width="1.87" opacity="0.11"/>
+<path d="M-51 132 L-118.15 284.24" stroke-width="1.22" opacity="0.13"/>
+<path d="M-51 132 L-146.56 273.16" stroke-width="2.04" opacity="0.26"/>
+<path d="M-51 132 L-103.78 188.39" stroke-width="0.53" opacity="0.25"/>
+<path d="M-51 132 L-210.42 253.65" stroke-width="0.64" opacity="0.24"/>
+<path d="M-51 132 L-164.84 192.52" stroke-width="0.95" opacity="0.22"/>
+<path d="M-51 132 L-205.8 177.1" stroke-width="0.9" opacity="0.23"/>
+<path d="M-51 132 L-160.3 145.23" stroke-width="1.96" opacity="0.16"/>
+<path d="M-51 132 L-212.49 125.04" stroke-width="0.87" opacity="0.15"/>
+<path d="M-51 132 L-151.44 111.44" stroke-width="0.58" opacity="0.26"/>
+<path d="M-51 132 L-191.19 82.29" stroke-width="0.83" opacity="0.21"/>
+<path d="M-51 132 L-112.6 98.21" stroke-width="1.38" opacity="0.23"/>
+<path d="M-51 132 L-107.79 82.91" stroke-width="1.95" opacity="0.15"/>
+<path d="M-51 132 L-96.59 78.46" stroke-width="1.5" opacity="0.17"/>
+<path d="M-51 132 L-91.81 68.06" stroke-width="1.49" opacity="0.15"/>
+<path d="M-51 132 L-115.14 -22.06" stroke-width="1.72" opacity="0.22"/>
+<path d="M-51 132 L-91.64 -60.65" stroke-width="0.82" opacity="0.11"/>
+<path d="M-51 132 L-59.56 -69.92" stroke-width="0.73" opacity="0.23"/>
+<path d="M-51 132 L-33.72 1.34" stroke-width="1.6" opacity="0.2"/>
+<path d="M-51 132 L5.97 -47.68" stroke-width="0.61" opacity="0.14"/>
+<path d="M-51 132 L27.95 -44.01" stroke-width="1.63" opacity="0.22"/>
+<path d="M-51 132 L6.63 51.72" stroke-width="0.53" opacity="0.15"/>
+<path d="M-51 132 L54.5 25.73" stroke-width="1.96" opacity="0.13"/>
+<path d="M-51 132 L49.3 58.04" stroke-width="1.58" opacity="0.15"/>
+<path d="M-51 132 L7.96 102.17" stroke-width="0.49" opacity="0.1"/>
+<path d="M-51 132 L121.01 81.77" stroke-width="1.48" opacity="0.21"/>
+<path d="M-51 132 L23.4 119.76" stroke-width="1.78" opacity="0.25"/>
+</g>
+<use href="#pit" transform="translate(106.53 196.46) rotate(61.53) scale(0.08 0.16) rotate(-61.53)" opacity="0.6"/>
+<use href="#pit" transform="translate(94.07 4.03) rotate(2.45) scale(0.74 0.8) rotate(-2.45)" opacity="0.31"/>
+<use href="#pit" transform="translate(118.72 29.4) rotate(13.91) scale(0.29 0.34) rotate(-13.91)" opacity="0.59"/>
+<use href="#pit" transform="translate(159.69 -57) rotate(-19.64) scale(0.78 1.05) rotate(19.64)" opacity="0.79"/>
+<use href="#pit" transform="translate(69.91 23.62) rotate(18.67) scale(0.16 0.16) rotate(-18.67)" opacity="0.58"/>
+<use href="#pit" transform="translate(236.25 -9.63) rotate(-2.33) scale(0.13 0.36) rotate(2.33)" opacity="0.31"/>
+<use href="#pit" transform="translate(-30.95 176.26) rotate(99.96) scale(0.36 0.51) rotate(-99.96)" opacity="0.74"/>
+<use href="#pit" transform="translate(-176.11 69.55) rotate(158.45) scale(0.14 0.21) rotate(-158.45)" opacity="0.8"/>
+<use href="#pit" transform="translate(-43.13 42.97) rotate(135.11) scale(0.62 0.64) rotate(-135.11)" opacity="0.59"/>
+<use href="#pit" transform="translate(-108 -37.87) rotate(-160.68) scale(0.27 0.3) rotate(160.68)" opacity="0.6"/>
+<use href="#pit" transform="translate(-149.47 -101.89) rotate(-145.72) scale(0.11 0.16) rotate(145.72)" opacity="0.77"/>
+<use href="#pit" transform="translate(-125.14 192.03) rotate(123.09) scale(0.1 0.24) rotate(-123.09)" opacity="0.4"/>
+<use href="#pit" transform="translate(77.86 -129.33) rotate(-58.95) scale(0.35 0.43) rotate(58.95)" opacity="0.59"/>
+<use href="#pit" transform="translate(-13.87 49.17) rotate(105.76) scale(0.22 0.22) rotate(-105.76)" opacity="0.66"/>
+<use href="#pit" transform="translate(50.86 57) rotate(48.26) scale(0.17 0.18) rotate(-48.26)" opacity="0.37"/>
+<use href="#pit" transform="translate(1.06 -236.33) rotate(-89.74) scale(0.38 1.1) rotate(89.74)" opacity="0.78"/>
+<use href="#pit" transform="translate(59.84 -193.98) rotate(-72.86) scale(0.1 0.16) rotate(72.86)" opacity="0.57"/>
+<use href="#pit" transform="translate(50.26 120.36) rotate(67.33) scale(0.86 1.01) rotate(-67.33)" opacity="0.81"/>
+<use href="#pit" transform="translate(28.59 139.82) rotate(78.45) scale(0.13 0.16) rotate(-78.45)" opacity="0.52"/>
+<use href="#pit" transform="translate(-26.39 -110.92) rotate(-103.38) scale(0.82 0.92) rotate(103.38)" opacity="0.52"/>
+<use href="#pit" transform="translate(-138.54 107.05) rotate(142.31) scale(0.4 0.55) rotate(-142.31)" opacity="0.38"/>
+<use href="#pit" transform="translate(-134.41 20.71) rotate(171.24) scale(0.14 0.17) rotate(-171.24)" opacity="0.5"/>
+<use href="#pit" transform="translate(149.52 -12.24) rotate(-4.68) scale(1.28 1.59) rotate(4.68)" opacity="0.37"/>
+<use href="#pit" transform="translate(-190.22 84.72) rotate(155.99) scale(0.23 0.42) rotate(-155.99)" opacity="0.51"/>
+<use href="#pit" transform="translate(-118.67 -138.42) rotate(-130.61) scale(0.25 0.36) rotate(130.61)" opacity="0.58"/>
+<use href="#pit" transform="translate(-114.51 124.26) rotate(132.66) scale(1.07 1.44) rotate(-132.66)" opacity="0.69"/>
+<use href="#pit" transform="translate(-160.43 -47) rotate(-163.67) scale(0.14 0.19) rotate(163.67)" opacity="0.43"/>
+<use href="#pit" transform="translate(224.31 76.09) rotate(18.74) scale(0.09 0.27) rotate(-18.74)" opacity="0.41"/>
+<use href="#pit" transform="translate(-27.82 -188.52) rotate(-98.39) scale(0.63 0.96) rotate(98.39)" opacity="0.4"/>
+<use href="#pit" transform="translate(39.36 -92.03) rotate(-66.84) scale(0.44 0.48) rotate(66.84)" opacity="0.8"/>
+<use href="#pit" transform="translate(36.36 121.81) rotate(73.38) scale(0.4 0.46) rotate(-73.38)" opacity="0.55"/>
+<use href="#pit" transform="translate(-20.22 168.26) rotate(96.85) scale(0.28 0.38) rotate(-96.85)" opacity="0.6"/>
+<use href="#pit" transform="translate(-122.71 -83.09) rotate(-145.9) scale(0.18 0.23) rotate(145.9)" opacity="0.72"/>
+<use href="#pit" transform="translate(-64.86 -41.39) rotate(-147.46) scale(0.26 0.27) rotate(147.46)" opacity="0.8"/>
+<use href="#pit" transform="translate(-54.71 -2.59) rotate(-177.29) scale(1.74 1.78) rotate(177.29)" opacity="0.51"/>
+<use href="#pit" transform="translate(-121.92 164.72) rotate(126.51) scale(0.09 0.16) rotate(-126.51)" opacity="0.46"/>
+<use href="#pit" transform="translate(157.03 -48.71) rotate(-17.23) scale(0.34 0.45) rotate(17.23)" opacity="0.53"/>
+<use href="#pit" transform="translate(217.38 77.09) rotate(19.53) scale(0.06 0.16) rotate(-19.53)" opacity="0.41"/>
+<use href="#pit" transform="translate(67.78 -184.32) rotate(-69.81) scale(0.19 0.3) rotate(69.81)" opacity="0.36"/>
+<use href="#pit" transform="translate(-194.45 -37.36) rotate(-169.12) scale(0.76 1.23) rotate(169.12)" opacity="0.55"/>
+<use href="#pit" transform="translate(129.2 202.11) rotate(57.41) scale(0.05 0.16) rotate(-57.41)" opacity="0.58"/>
+<use href="#pit" transform="translate(-43.72 -215.92) rotate(-101.45) scale(0.08 0.16) rotate(101.45)" opacity="0.51"/>
+<use href="#pit" transform="translate(-149.82 196.98) rotate(127.26) scale(0.05 0.27) rotate(-127.26)" opacity="0.61"/>
+<use href="#pit" transform="translate(4.38 72.77) rotate(86.56) scale(0.96 1) rotate(-86.56)" opacity="0.69"/>
+<use href="#pit" transform="translate(49.51 37.83) rotate(37.38) scale(1.37 1.42) rotate(-37.38)" opacity="0.38"/>
+<use href="#pit" transform="translate(34.7 79.85) rotate(66.51) scale(0.97 1.03) rotate(-66.51)" opacity="0.77"/>
+<use href="#pit" transform="translate(59.8 126.31) rotate(64.66) scale(0.16 0.2) rotate(-64.66)" opacity="0.83"/>
+<use href="#pit" transform="translate(160.09 154.58) rotate(44) scale(0.27 0.58) rotate(-44)" opacity="0.75"/>
+<use href="#pit" transform="translate(-214.58 -8.55) rotate(-177.72) scale(0.1 0.2) rotate(177.72)" opacity="0.45"/>
+<use href="#pit" transform="translate(223.43 10.3) rotate(2.64) scale(0.08 0.17) rotate(-2.64)" opacity="0.47"/>
+<use href="#pit" transform="translate(-126.2 -155.4) rotate(-129.08) scale(0.37 0.61) rotate(129.08)" opacity="0.37"/>
+<use href="#pit" transform="translate(54.28 -57.32) rotate(-46.56) scale(0.15 0.16) rotate(46.56)" opacity="0.34"/>
+<use href="#pit" transform="translate(-4.74 162.32) rotate(91.67) scale(0.13 0.18) rotate(-91.67)" opacity="0.39"/>
+<use href="#pit" transform="translate(-127.9 -143.23) rotate(-131.76) scale(0.16 0.24) rotate(131.76)" opacity="0.74"/>
+<use href="#pit" transform="translate(-75.03 -48.48) rotate(-147.13) scale(0.55 0.58) rotate(147.13)" opacity="0.69"/>
+<use href="#pit" transform="translate(-190.51 21.71) rotate(173.5) scale(0.1 0.16) rotate(-173.5)" opacity="0.39"/>
+<use href="#pit" transform="translate(21.58 -207.19) rotate(-84.06) scale(1 1.77) rotate(84.06)" opacity="0.8"/>
+<use href="#pit" transform="translate(-43.68 159.88) rotate(105.28) scale(0.12 0.16) rotate(-105.28)" opacity="0.32"/>
+<use href="#pit" transform="translate(-32.54 -113.15) rotate(-106.04) scale(1.37 1.54) rotate(106.04)" opacity="0.63"/>
+<use href="#pit" transform="translate(159.9 -133.51) rotate(-39.86) scale(0.16 0.28) rotate(39.86)" opacity="0.6"/>
+<use href="#pit" transform="translate(127.64 -12.27) rotate(-5.49) scale(1.06 1.24) rotate(5.49)" opacity="0.54"/>
+<use href="#pit" transform="translate(39.59 -135.81) rotate(-73.75) scale(1.12 1.36) rotate(73.75)" opacity="0.7"/>
+<use href="#pit" transform="translate(-70.37 222.12) rotate(107.58) scale(0.12 0.33) rotate(-107.58)" opacity="0.57"/>
+<use href="#pit" transform="translate(132.87 -81) rotate(-31.37) scale(0.9 1.14) rotate(31.37)" opacity="0.75"/>
+<use href="#pit" transform="translate(-9.68 161.26) rotate(93.44) scale(0.13 0.16) rotate(-93.44)" opacity="0.85"/>
+<use href="#pit" transform="translate(-40.56 203.72) rotate(101.26) scale(0.48 0.84) rotate(-101.26)" opacity="0.45"/>
+<use href="#pit" transform="translate(-86.27 -61.46) rotate(-144.53) scale(1.34 1.48) rotate(144.53)" opacity="0.58"/>
+<use href="#pit" transform="translate(-130.47 -130.5) rotate(-134.99) scale(0.12 0.17) rotate(134.99)" opacity="0.32"/>
+<use href="#pit" transform="translate(-16.52 -180.37) rotate(-95.23) scale(0.57 0.82) rotate(95.23)" opacity="0.63"/>
+<use href="#pit" transform="translate(29.43 -68.29) rotate(-66.68) scale(0.44 0.46) rotate(66.68)" opacity="0.81"/>
+<use href="#pit" transform="translate(-85.78 141.22) rotate(121.28) scale(0.13 0.17) rotate(-121.28)" opacity="0.71"/>
+<use href="#pit" transform="translate(-16.68 125.47) rotate(97.57) scale(0.22 0.26) rotate(-97.57)" opacity="0.44"/>
+<use href="#pit" transform="translate(-105.14 112.35) rotate(133.1) scale(0.13 0.16) rotate(-133.1)" opacity="0.65"/>
+<use href="#pit" transform="translate(206.52 97.84) rotate(25.35) scale(0.25 0.59) rotate(-25.35)" opacity="0.43"/>
+<use href="#pit" transform="translate(-167.86 -93.91) rotate(-150.78) scale(0.1 0.16) rotate(150.78)" opacity="0.5"/>
+<use href="#pit" transform="translate(-112.65 -69.75) rotate(-148.24) scale(0.91 1.07) rotate(148.24)" opacity="0.74"/>
+<use href="#pit" transform="translate(52.12 86.43) rotate(58.91) scale(0.15 0.17) rotate(-58.91)" opacity="0.36"/>
+<use href="#pit" transform="translate(-193.99 -18.58) rotate(-174.53) scale(0.99 1.57) rotate(174.53)" opacity="0.54"/>
+<use href="#pit" transform="translate(-123.19 104.44) rotate(139.71) scale(0.66 0.86) rotate(-139.71)" opacity="0.33"/>
+<use href="#pit" transform="translate(4.15 -137.03) rotate(-88.27) scale(0.14 0.17) rotate(88.27)" opacity="0.62"/>
+<use href="#pit" transform="translate(-82.8 177.75) rotate(114.98) scale(0.71 1.14) rotate(-114.98)" opacity="0.38"/>
+<use href="#pit" transform="translate(-26.31 8.73) rotate(161.64) scale(0.21 0.21) rotate(-161.64)" opacity="0.41"/>
+<use href="#pit" transform="translate(82.64 -115.7) rotate(-54.46) scale(0.13 0.16) rotate(54.46)" opacity="0.61"/>
+<use href="#pit" transform="translate(-57.47 126.45) rotate(114.44) scale(0.13 0.16) rotate(-114.44)" opacity="0.5"/>
+<use href="#pit" transform="translate(101.31 -60.95) rotate(-31.03) scale(0.15 0.17) rotate(31.03)" opacity="0.59"/>
+<use href="#pit" transform="translate(25.25 243.89) rotate(84.09) scale(0.05 0.2) rotate(-84.09)" opacity="0.44"/>
+<use href="#pit" transform="translate(-153.98 99.73) rotate(147.07) scale(0.11 0.16) rotate(-147.07)" opacity="0.41"/>
+<use href="#pit" transform="translate(-115.5 24.21) rotate(168.16) scale(0.19 0.21) rotate(-168.16)" opacity="0.57"/>
+<use href="#pit" transform="translate(149.73 89.29) rotate(30.81) scale(0.12 0.16) rotate(-30.81)" opacity="0.81"/>
+<use href="#pit" transform="translate(19.96 134.48) rotate(81.56) scale(0.2 0.23) rotate(-81.56)" opacity="0.8"/>
+<use href="#pit" transform="translate(207.4 -82.05) rotate(-21.58) scale(0.09 0.19) rotate(21.58)" opacity="0.58"/>
+<use href="#pit" transform="translate(-235.61 -13.86) rotate(-176.63) scale(0.06 0.16) rotate(176.63)" opacity="0.34"/>
+<use href="#pit" transform="translate(-99.97 -68.76) rotate(-145.48) scale(1.52 1.73) rotate(145.48)" opacity="0.65"/>
+<use href="#pit" transform="translate(50.08 -22.62) rotate(-24.3) scale(0.23 0.24) rotate(24.3)" opacity="0.4"/>
+<use href="#pit" transform="translate(-186.38 22.66) rotate(173.07) scale(0.59 0.88) rotate(-173.07)" opacity="0.46"/>
+<use href="#pit" transform="translate(74.28 -145.96) rotate(-63.03) scale(0.13 0.17) rotate(63.03)" opacity="0.36"/>
+<use href="#pit" transform="translate(-67.73 -127.26) rotate(-118.02) scale(0.18 0.21) rotate(118.02)" opacity="0.54"/>
+<use href="#pit" transform="translate(83.04 203.05) rotate(67.76) scale(0.12 0.24) rotate(-67.76)" opacity="0.7"/>
+<use href="#pit" transform="translate(180.25 25.08) rotate(7.92) scale(0.13 0.19) rotate(-7.92)" opacity="0.43"/>
+<use href="#pit" transform="translate(-6.59 48.12) rotate(97.8) scale(0.16 0.16) rotate(-97.8)" opacity="0.75"/>
+<use href="#pit" transform="translate(-204.86 -119.92) rotate(-149.66) scale(0.26 0.78) rotate(149.66)" opacity="0.47"/>
+<use href="#pit" transform="translate(-175.34 -90.84) rotate(-152.61) scale(0.21 0.34) rotate(152.61)" opacity="0.75"/>
+<use href="#pit" transform="translate(51.77 1.6) rotate(1.77) scale(0.16 0.16) rotate(-1.77)" opacity="0.33"/>
+<use href="#pit" transform="translate(-4.81 -46.93) rotate(-95.85) scale(0.17 0.17) rotate(95.85)" opacity="0.32"/>
+<use href="#pit" transform="translate(74.14 -90.31) rotate(-50.62) scale(0.16 0.18) rotate(50.62)" opacity="0.41"/>
+<use href="#pit" transform="translate(17.32 86.26) rotate(78.64) scale(1.02 1.09) rotate(-78.64)" opacity="0.59"/>
+<use href="#pit" transform="translate(188.83 125.97) rotate(33.71) scale(0.07 0.16) rotate(-33.71)" opacity="0.48"/>
+<use href="#pit" transform="translate(15.55 -67.28) rotate(-76.99) scale(0.6 0.63) rotate(76.99)" opacity="0.53"/>
+<use href="#pit" transform="translate(-136.23 -198.46) rotate(-124.47) scale(0.33 1.13) rotate(124.47)" opacity="0.61"/>
+<use href="#pit" transform="translate(-179.52 -103.88) rotate(-149.94) scale(0.19 0.33) rotate(149.94)" opacity="0.41"/>
+<use href="#pit" transform="translate(-99.16 78.79) rotate(141.53) scale(0.14 0.16) rotate(-141.53)" opacity="0.39"/>
+<use href="#pit" transform="translate(-167.68 128.1) rotate(142.62) scale(0.67 1.23) rotate(-142.62)" opacity="0.65"/>
+<use href="#pit" transform="translate(-143.57 -145.85) rotate(-134.55) scale(0.23 0.39) rotate(134.55)" opacity="0.49"/>
+<use href="#pit" transform="translate(-110.16 60.52) rotate(151.21) scale(0.4 0.47) rotate(-151.21)" opacity="0.61"/>
+<use href="#pit" transform="translate(125.16 97.44) rotate(37.9) scale(1.2 1.54) rotate(-37.9)" opacity="0.65"/>
+<use href="#pit" transform="translate(-32.93 126.39) rotate(104.6) scale(1.43 1.68) rotate(-104.6)" opacity="0.56"/>
+<use href="#pit" transform="translate(-28.84 -87.87) rotate(-108.17) scale(0.19 0.2) rotate(108.17)" opacity="0.65"/>
+<use href="#pit" transform="translate(45.89 -187.57) rotate(-76.25) scale(0.73 1.14) rotate(76.25)" opacity="0.46"/>
+<use href="#pit" transform="translate(-111.87 -17.01) rotate(-171.36) scale(0.18 0.2) rotate(171.36)" opacity="0.46"/>
+<use href="#pit" transform="translate(95.62 -184.95) rotate(-62.66) scale(0.15 0.27) rotate(62.66)" opacity="0.61"/>
+<use href="#pit" transform="translate(50.76 198.22) rotate(75.64) scale(0.16 0.27) rotate(-75.64)" opacity="0.78"/>
+<use href="#pit" transform="translate(84.6 -94.5) rotate(-48.17) scale(0.45 0.53) rotate(48.17)" opacity="0.63"/>
+<use href="#pit" transform="translate(-96.48 186.27) rotate(117.38) scale(0.87 1.56) rotate(-117.38)" opacity="0.68"/>
+<use href="#pit" transform="translate(-101.5 -196.08) rotate(-117.37) scale(0.32 0.66) rotate(117.37)" opacity="0.83"/>
+<use href="#pit" transform="translate(-8.94 66.32) rotate(97.67) scale(0.17 0.18) rotate(-97.67)" opacity="0.81"/>
+<use href="#pit" transform="translate(-189.8 110.09) rotate(149.89) scale(0.9 1.83) rotate(-149.89)" opacity="0.49"/>
+<use href="#pit" transform="translate(117.77 165.72) rotate(54.6) scale(0.1 0.16) rotate(-54.6)" opacity="0.45"/>
+<use href="#pit" transform="translate(146.6 -63.47) rotate(-23.41) scale(0.16 0.2) rotate(23.41)" opacity="0.61"/>
+<use href="#pit" transform="translate(140.15 -150.82) rotate(-47.1) scale(0.14 0.24) rotate(47.1)" opacity="0.84"/>
+<use href="#pit" transform="translate(7.95 58.61) rotate(82.27) scale(0.74 0.76) rotate(-82.27)" opacity="0.48"/>
+<use href="#pit" transform="translate(23.11 -158.43) rotate(-81.7) scale(0.27 0.35) rotate(81.7)" opacity="0.71"/>
+<use href="#pit" transform="translate(79.77 -218.47) rotate(-69.94) scale(0.11 0.28) rotate(69.94)" opacity="0.66"/>
+<use href="#pit" transform="translate(123.9 -52.51) rotate(-22.97) scale(0.21 0.25) rotate(22.97)" opacity="0.75"/>
+<use href="#pit" transform="translate(-216.68 -33.52) rotate(-171.21) scale(0.08 0.16) rotate(171.21)" opacity="0.8"/>
+<use href="#pit" transform="translate(144.95 198.27) rotate(53.83) scale(0.04 0.17) rotate(-53.83)" opacity="0.37"/>
+<use href="#pit" transform="translate(-33.88 -157.89) rotate(-102.11) scale(0.21 0.28) rotate(102.11)" opacity="0.46"/>
+<use href="#pit" transform="translate(-221.02 -96.68) rotate(-156.37) scale(0.08 0.29) rotate(156.37)" opacity="0.52"/>
+<use href="#pit" transform="translate(87.7 -30.58) rotate(-19.23) scale(0.59 0.63) rotate(19.23)" opacity="0.32"/>
+<use href="#pit" transform="translate(6.84 -122.3) rotate(-86.8) scale(0.16 0.18) rotate(86.8)" opacity="0.64"/>
+<use href="#pit" transform="translate(-170.32 -92.03) rotate(-151.62) scale(0.73 1.14) rotate(151.62)" opacity="0.6"/>
+<use href="#pit" transform="translate(15.97 97.88) rotate(80.73) scale(0.77 0.83) rotate(-80.73)" opacity="0.35"/>
+<use href="#pit" transform="translate(-106.57 -131.44) rotate(-129.04) scale(1.29 1.74) rotate(129.04)" opacity="0.4"/>
+<use href="#pit" transform="translate(85.5 183.47) rotate(65.01) scale(0.1 0.17) rotate(-65.01)" opacity="0.56"/>
+<use href="#pit" transform="translate(-47.07 -185) rotate(-104.27) scale(0.11 0.16) rotate(104.27)" opacity="0.44"/>
+<use href="#pit" transform="translate(90.98 133.71) rotate(55.77) scale(0.35 0.45) rotate(-55.77)" opacity="0.4"/>
+<use href="#pit" transform="translate(205 -18.86) rotate(-5.26) scale(0.37 0.65) rotate(5.26)" opacity="0.49"/>
+<use href="#pit" transform="translate(89.23 7.04) rotate(4.51) scale(0.15 0.16) rotate(-4.51)" opacity="0.31"/>
+<use href="#pit" transform="translate(-78.69 -139.97) rotate(-119.34) scale(0.78 1.01) rotate(119.34)" opacity="0.84"/>
+<use href="#pit" transform="translate(-49.82 -10.37) rotate(-168.24) scale(0.21 0.22) rotate(168.24)" opacity="0.62"/>
+<use href="#pit" transform="translate(202.05 -66.82) rotate(-18.3) scale(0.09 0.17) rotate(18.3)" opacity="0.61"/>
+<use href="#pit" transform="translate(165.62 153.34) rotate(42.79) scale(0.62 1.4) rotate(-42.79)" opacity="0.41"/>
+<use href="#pit" transform="translate(-171.11 95.01) rotate(150.96) scale(0.13 0.21) rotate(-150.96)" opacity="0.46"/>
+<use href="#pit" transform="translate(31.65 23.57) rotate(36.68) scale(0.19 0.2) rotate(-36.68)" opacity="0.54"/>
+<use href="#pit" transform="translate(-146.41 -78.82) rotate(-151.7) scale(0.13 0.17) rotate(151.7)" opacity="0.8"/>
+<use href="#pit" transform="translate(-162.36 29.65) rotate(169.65) scale(0.69 0.91) rotate(-169.65)" opacity="0.57"/>
+<use href="#pit" transform="translate(-52.52 171.51) rotate(107.03) scale(0.11 0.16) rotate(-107.03)" opacity="0.57"/>
+<use href="#pit" transform="translate(-46.09 163.34) rotate(105.76) scale(0.12 0.16) rotate(-105.76)" opacity="0.48"/>
+<use href="#pit" transform="translate(-122.76 -143.61) rotate(-130.52) scale(0.11 0.17) rotate(130.52)" opacity="0.38"/>
+<use href="#pit" transform="translate(-156.84 117.61) rotate(143.13) scale(0.1 0.16) rotate(-143.13)" opacity="0.62"/>
+<use href="#pit" transform="translate(-82.9 -8.49) rotate(-174.15) scale(0.25 0.27) rotate(174.15)" opacity="0.6"/>
+<use href="#pit" transform="translate(-16.4 129.8) rotate(97.2) scale(0.19 0.22) rotate(-97.2)" opacity="0.34"/>
+<use href="#pit" transform="translate(107.48 -174.37) rotate(-58.35) scale(0.22 0.38) rotate(58.35)" opacity="0.66"/>
+<use href="#pit" transform="translate(-64.62 232.19) rotate(105.55) scale(0.05 0.16) rotate(-105.55)" opacity="0.79"/>
+<use href="#pit" transform="translate(39.37 3.9) rotate(5.66) scale(0.16 0.16) rotate(-5.66)" opacity="0.64"/>
+<use href="#pit" transform="translate(-38.74 -72.83) rotate(-118.01) scale(1.82 1.93) rotate(118.01)" opacity="0.41"/>
+<use href="#pit" transform="translate(75.09 136.49) rotate(61.18) scale(1.26 1.61) rotate(-61.18)" opacity="0.74"/>
+<use href="#pit" transform="translate(9.55 -71.6) rotate(-82.4) scale(0.57 0.59) rotate(82.4)" opacity="0.31"/>
+<use href="#pit" transform="translate(-168.68 172.86) rotate(134.3) scale(0.05 0.16) rotate(-134.3)" opacity="0.49"/>
+<use href="#pit" transform="translate(-48.45 217.29) rotate(102.57) scale(0.71 1.52) rotate(-102.57)" opacity="0.31"/>
+<use href="#pit" transform="translate(36.45 -45.39) rotate(-51.24) scale(0.23 0.23) rotate(51.24)" opacity="0.79"/>
+<use href="#pit" transform="translate(-217.15 44.35) rotate(168.46) scale(0.08 0.16) rotate(-168.46)" opacity="0.83"/>
+<use href="#pit" transform="translate(-200.3 7.15) rotate(177.95) scale(0.4 0.66) rotate(-177.95)" opacity="0.53"/>
+<use href="#pit" transform="translate(-93.73 -212.66) rotate(-113.79) scale(0.64 1.66) rotate(113.79)" opacity="0.62"/>
+<use href="#pit" transform="translate(147.52 -5.69) rotate(-2.21) scale(0.14 0.17) rotate(2.21)" opacity="0.67"/>
+<use href="#pit" transform="translate(165.28 -60.14) rotate(-20) scale(0.35 0.49) rotate(20)" opacity="0.75"/>
+<use href="#pit" transform="translate(-49.14 92.98) rotate(117.86) scale(0.18 0.19) rotate(-117.86)" opacity="0.65"/>
+<use href="#pit" transform="translate(-213.9 23.72) rotate(173.67) scale(0.97 1.86) rotate(-173.67)" opacity="0.54"/>
+<use href="#pit" transform="translate(-120.2 205.17) rotate(120.36) scale(0.33 1) rotate(-120.36)" opacity="0.33"/>
+<use href="#pit" transform="translate(94.13 90.86) rotate(43.99) scale(0.16 0.18) rotate(-43.99)" opacity="0.64"/>
+<use href="#pit" transform="translate(40.3 -53.95) rotate(-53.24) scale(0.31 0.32) rotate(53.24)" opacity="0.38"/>
+<use href="#pit" transform="translate(-3.52 -136.83) rotate(-91.47) scale(0.16 0.19) rotate(91.47)" opacity="0.77"/>
+<use href="#pit" transform="translate(100.8 -115.22) rotate(-48.82) scale(0.3 0.38) rotate(48.82)" opacity="0.52"/>
+<use href="#pit" transform="translate(50.26 188.51) rotate(75.07) scale(0.29 0.46) rotate(-75.07)" opacity="0.43"/>
+<use href="#pit" transform="translate(-133.51 -6.26) rotate(-177.31) scale(1.08 1.27) rotate(177.31)" opacity="0.69"/>
+<use href="#pit" transform="translate(-218.42 82.51) rotate(159.31) scale(0.53 1.4) rotate(-159.31)" opacity="0.61"/>
+<use href="#pit" transform="translate(48.98 201.26) rotate(76.32) scale(0.09 0.16) rotate(-76.32)" opacity="0.6"/>
+<use href="#pit" transform="translate(-8.74 -208.97) rotate(-92.4) scale(0.6 1.07) rotate(92.4)" opacity="0.42"/>
+<use href="#pit" transform="translate(176.89 163.29) rotate(42.71) scale(0.06 0.2) rotate(-42.71)" opacity="0.56"/>
+<use href="#pit" transform="translate(-117.33 -33.76) rotate(-163.95) scale(0.39 0.45) rotate(163.95)" opacity="0.47"/>
+<use href="#pit" transform="translate(62.91 -220.85) rotate(-74.1) scale(0.07 0.16) rotate(74.1)" opacity="0.63"/>
+<use href="#pit" transform="translate(-85.08 -72.01) rotate(-139.76) scale(0.59 0.65) rotate(139.76)" opacity="0.53"/>
+<use href="#pit" transform="translate(-150.17 -153.65) rotate(-134.34) scale(0.08 0.16) rotate(134.34)" opacity="0.74"/>
+<use href="#pit" transform="translate(138.16 71.38) rotate(27.32) scale(1.22 1.56) rotate(-27.32)" opacity="0.69"/>
+<use href="#pit" transform="translate(-11.13 62.27) rotate(100.14) scale(0.15 0.16) rotate(-100.14)" opacity="0.54"/>
+<use href="#pit" transform="translate(-30.92 -226.07) rotate(-97.79) scale(0.4 0.95) rotate(97.79)" opacity="0.66"/>
+<use href="#pit" transform="translate(-63.72 75.92) rotate(130.01) scale(0.82 0.89) rotate(-130.01)" opacity="0.64"/>
+<use href="#pit" transform="translate(144.23 -11.95) rotate(-4.74) scale(0.38 0.47) rotate(4.74)" opacity="0.67"/>
+<use href="#pit" transform="translate(54.34 -161.58) rotate(-71.41) scale(0.48 0.65) rotate(71.41)" opacity="0.68"/>
+<use href="#pit" transform="translate(-170.71 39.03) rotate(167.12) scale(0.68 0.94) rotate(-167.12)" opacity="0.34"/>
+<use href="#pit" transform="translate(110.24 -200.53) rotate(-61.2) scale(0.1 0.23) rotate(61.2)" opacity="0.85"/>
+<use href="#pit" transform="translate(56.45 -229.25) rotate(-76.17) scale(0.62 1.77) rotate(76.17)" opacity="0.42"/>
+<use href="#pit" transform="translate(-91.81 -106.14) rotate(-130.86) scale(0.68 0.82) rotate(130.86)" opacity="0.47"/>
+<use href="#pit" transform="translate(85.85 70.81) rotate(39.52) scale(0.37 0.41) rotate(-39.52)" opacity="0.43"/>
+<use href="#pit" transform="translate(-63.15 158.93) rotate(111.67) scale(0.16 0.22) rotate(-111.67)" opacity="0.73"/>
+<use href="#pit" transform="translate(-173.16 -37.78) rotate(-167.69) scale(0.12 0.17) rotate(167.69)" opacity="0.69"/>
+<use href="#pit" transform="translate(-52.57 216.85) rotate(103.63) scale(0.12 0.25) rotate(-103.63)" opacity="0.39"/>
+<use href="#pit" transform="translate(216.29 26.16) rotate(6.9) scale(0.08 0.16) rotate(-6.9)" opacity="0.44"/>
+<use href="#pit" transform="translate(-66.49 -121.69) rotate(-118.65) scale(0.61 0.73) rotate(118.65)" opacity="0.5"/>
+<use href="#pit" transform="translate(-16.54 4.24) rotate(165.64) scale(0.3 0.3) rotate(-165.64)" opacity="0.64"/>
+<use href="#pit" transform="translate(-3.98 -41.32) rotate(-95.5) scale(0.16 0.16) rotate(95.5)" opacity="0.72"/>
+<use href="#pit" transform="translate(6.45 -67.7) rotate(-84.56) scale(0.16 0.17) rotate(84.56)" opacity="0.83"/>
+<use href="#pit" transform="translate(-222.23 -72.59) rotate(-161.91) scale(0.06 0.16) rotate(161.91)" opacity="0.73"/>
+<use href="#pit" transform="translate(74.87 55.43) rotate(36.52) scale(0.37 0.4) rotate(-36.52)" opacity="0.35"/>
+<use href="#pit" transform="translate(-64.89 -26.21) rotate(-158.01) scale(0.47 0.49) rotate(158.01)" opacity="0.6"/>
+<use href="#pit" transform="translate(130.66 148.85) rotate(48.72) scale(1.07 1.73) rotate(-48.72)" opacity="0.62"/>
+
+<use href="#pit" transform="translate(-51 132) scale(1.45 1.24)"/><use href="#pit" transform="translate(-119 12) scale(1.6 1.36)"/><use href="#pit" transform="translate(-104 48) scale(.8 .83)"/>
+<circle r="252" fill="url(#dusk)"/></g></g>
+<g fill="#d991b1"><circle cx="805" cy="166" r="3"/><circle cx="805" cy="166" r="7" fill="none" stroke="#d991b1" stroke-opacity=".5" stroke-width="1"/></g>
+</svg>

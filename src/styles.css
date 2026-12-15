@@ -1,4 +1,469 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@layer base { body { background: #faf8f1; color: #242c28; } a:focus-visible { outline: 3px solid #985027; outline-offset: 4px; } }
+
+.project-menu {
+  position: relative;
+}
+.project-menu summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 650;
+  font-size: 0.92rem;
+  padding: 0.55rem 0;
+}
+.project-menu summary::-webkit-details-marker {
+  display: none;
+}
+.project-menu summary::after {
+  content: "";
+  display: inline-block;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin: 0 0.2rem 0.18rem 0.55rem;
+  border: solid var(--pink);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.project-menu[open] summary::after {
+  transform: rotate(225deg);
+  vertical-align: -0.16rem;
+}
+.project-menu summary:hover {
+  color: var(--pink);
+}
+.project-menu summary:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 3px;
+}
+.project-menu ul {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 12rem;
+  background: #201a22;
+  border: 1px solid #634055;
+  border-top: 3px solid var(--pink);
+  padding: 0.35rem;
+  box-shadow: 0 0.75rem 2rem #0006;
+}
+.project-menu li a {
+  display: block;
+  padding: 0.65rem 0.8rem;
+}
+.project-menu li a:hover,
+.project-menu li a:focus-visible {
+  background: #352630;
+  color: var(--pink);
+}
+@media (max-width: 700px) {
+  .project-menu ul {
+    right: auto;
+    left: 0;
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --pink: #ff65ae;
+    --ink: #111014;
+  }
+  body {
+    background: var(--ink);
+    color: #fff;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  a:focus-visible {
+    outline: 3px solid #ff9ed0;
+    outline-offset: 4px;
+  }
+  a:hover {
+    text-decoration: none;
+  }
+  footer {
+    background: #19171c;
+  }
+  footer nav a:hover {
+    color: var(--pink);
+  }
+}
+
+@layer components {
+  .skip-link {
+    position: absolute;
+    transform: translateY(-160%);
+    z-index: 30;
+    background: white;
+    color: black;
+    padding: 0.65rem 1rem;
+  }
+  .skip-link:focus {
+    transform: none;
+  }
+  .masthead {
+    position: relative;
+    z-index: 3;
+    background: #19161d;
+  }
+  .masthead-home {
+    position: absolute;
+    inset: 0 0 auto;
+    background: linear-gradient(180deg, #130f18e6, transparent);
+  }
+  .utility {
+    padding: 0.48rem 0;
+    border-bottom: 1px solid #ffffff26;
+    font-size: 0.72rem;
+    color: #e1d7de;
+  }
+  .utility a:hover,
+  .nav-links a:hover {
+    color: var(--pink);
+  }
+  .nav-row,
+  .footer-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+  .nav-row {
+    min-height: 5rem;
+  }
+  .wordmark {
+    display: inline-flex;
+    gap: 0.45rem;
+    align-items: center;
+    color: var(--pink);
+    white-space: nowrap;
+  }
+  .wordmark span {
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -0.055em;
+  }
+  .wordmark b {
+    color: var(--pink);
+  }
+  .nav-links {
+    display: flex;
+    gap: clamp(0.9rem, 3vw, 2.75rem);
+    align-items: center;
+  }
+  .nav-links a {
+    padding: 0.55rem 0;
+    font-weight: 650;
+    font-size: 0.92rem;
+    border-bottom: 2px solid transparent;
+  }
+  .nav-links [aria-current] {
+    border-color: var(--pink);
+  }
+  .display {
+    font-family: "Arial Black", "Segoe UI", Arial, sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.045em;
+    line-height: 0.96;
+  }
+  .eyebrow {
+    font:
+      700 0.72rem/1.5 ui-monospace,
+      Consolas,
+      monospace;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+  .accent,
+  .arena-title span {
+    color: var(--pink);
+  }
+  .feature {
+    position: relative;
+    isolation: isolate;
+    background-color: #19151a;
+    background-size: cover;
+    background-position: center;
+  }
+  .arena {
+    background-image:
+      linear-gradient(90deg, #100b16a8, #100b1660 42%, transparent 70%),
+      url("/images/arena.svg");
+  }
+  .project-band {
+    background-image:
+      linear-gradient(90deg, transparent 35%, #0d0b1210 56%, #0d0b1280),
+      var(--feature-image);
+  }
+  .feature-inner {
+    display: flex;
+    align-items: center;
+  }
+  .arena-inner {
+    min-height: clamp(36rem, 78svh, 52rem);
+    padding-top: 9rem;
+    padding-bottom: 4rem;
+  }
+  .study-inner {
+    min-height: clamp(26rem, 55svh, 39rem);
+    justify-content: flex-end;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+  .feature-copy {
+    width: min(42%, 32rem);
+  }
+  .hero-copy {
+    text-align: right;
+  }
+  .marker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: #ffb0d6;
+  }
+  .marker::before {
+    content: "";
+    width: 1.8rem;
+    height: 2px;
+    background: var(--pink);
+  }
+  .arena-title {
+    margin: 0.8rem 0 1rem;
+    font-size: clamp(3.9rem, 6.8vw, 7rem);
+  }
+  .band-title {
+    margin: 1rem 0;
+    font-size: clamp(3.3rem, 5.5vw, 5.7rem);
+  }
+  .lead {
+    font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+    line-height: 1.5;
+    text-wrap: pretty;
+    color: #f1eaf0;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.4rem;
+    margin-top: 1.65rem;
+    background: var(--pink);
+    color: #210c18;
+    padding: 0.82rem 1.2rem;
+    font-size: 0.9rem;
+    font-weight: 750;
+  }
+  .cta:hover {
+    background: #ffa5d1;
+  }
+  .highlight-band {
+    background: var(--pink);
+    color: var(--ink);
+    padding: 2.3rem 0;
+  }
+  .gallery-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    display: block;
+    aspect-ratio: 2/1;
+    min-height: 15rem;
+    background: #252329;
+  }
+  .gallery-card:focus-visible {
+    outline-offset: -5px;
+  }
+  .gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  .gallery-card:hover img,
+  .gallery-card:focus-visible img {
+    transform: scale(1.025);
+  }
+  .gallery-label {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 3.5rem clamp(1.25rem, 3vw, 3rem) 1.5rem;
+    background: linear-gradient(transparent, #121016ed 57%, #121016);
+  }
+  .gallery-arrow {
+    color: var(--pink);
+    font-size: 1.8rem;
+  }
+  .footer-row {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 960px) and (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .project-band {
+    background-attachment: fixed;
+  }
+}
+@media (max-width: 700px) {
+  .feature-copy {
+    width: min(100%, 26rem);
+  }
+  .hero-copy {
+    text-align: left;
+  }
+  .arena {
+    background-position: 77% center;
+    background-image:
+      linear-gradient(90deg, #140c19dd, #140c195e), url("/images/arena.svg");
+  }
+  .arena-inner {
+    min-height: 37rem;
+    align-items: flex-end;
+    padding-top: 11rem;
+    padding-bottom: 3.5rem;
+  }
+  .project-band {
+    background-position: 25% center;
+    background-image:
+      linear-gradient(0deg, #0e0c12f2, #0e0c1290 65%, transparent),
+      var(--feature-image);
+  }
+  .study-inner {
+    justify-content: flex-start;
+    align-items: flex-end;
+    min-height: 27rem;
+    padding-bottom: 2.75rem;
+  }
+}
+@media (max-width: 520px) {
+  .nav-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding-top: 0.7rem;
+    padding-bottom: 0.5rem;
+  }
+  .wordmark {
+    gap: 0.35rem;
+  }
+  .wordmark svg {
+    width: 2.15rem;
+  }
+  .nav-links {
+    gap: 1.45rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-card img {
+    transition: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    padding-block: 0.65rem;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    column-gap: 1rem;
+    row-gap: 0;
+  }
+  .nav-links a {
+    font-size: 0.84rem;
+  }
+}
+.project-band {
+  border-top: 1px solid #ffffff1f;
+}
+.project-band .band-title {
+  font-size: clamp(1.9rem, 4.25vw, 4.2rem);
+  overflow-wrap: anywhere;
+}
+@media (min-width: 701px) {
+  .project-band {
+    background-size:
+      cover,
+      70% 100%;
+    background-position:
+      center,
+      left center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+  }
+  .project-band:nth-of-type(odd) {
+    background-position:
+      center,
+      right center;
+  }
+  .project-band:nth-of-type(odd) .study-inner {
+    justify-content: flex-start;
+  }
+}
+
+/* Keep the photographs proportional and fade the edge behind the text. */
+.feature.arena,
+.feature.project-band {
+  background: #141117;
+  overflow: hidden;
+}
+.feature::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 36%;
+  z-index: -1;
+  background: var(--feature-image) center / cover no-repeat;
+  mask-image: linear-gradient(to right, transparent, black 43%);
+}
+.feature.arena::before {
+  background-position: center 69%;
+}
+.feature:nth-of-type(even)::before {
+  inset: 0 36% 0 0;
+  mask-image: linear-gradient(to left, transparent, black 43%);
+}
+.masthead-home {
+  background: linear-gradient(#100c15ef, #100c15a6 70%, transparent);
+}
+.gallery-card:first-child img {
+  object-position: center 89%;
+}
+@media (max-width: 700px) {
+  .feature::before,
+  .feature:nth-of-type(even)::before {
+    inset: 0 0 30%;
+    mask-image: linear-gradient(black 42%, transparent 96%);
+  }
+  .feature.arena::before {
+    inset: 4rem 0 34%;
+    background-position: center 94%;
+    mask-image: linear-gradient(black 61%, transparent 81%);
+  }
+  .arena-inner {
+    min-height: 43rem;
+  }
+  .study-inner {
+    min-height: 34rem;
+  }
+  .arena-title {
+    font-size: clamp(2.8rem, 13vw, 3.9rem);
+  }
+}
+
+/* Keep the helmet in view when the portrait fills a landscape frame. */
+.feature:has(#miscellaneous-title)::before {
+  background-position: center 14%;
+}
+.gallery-card[href="/projects/miscellaneous/"] img {
+  object-position: center 9%;
+}

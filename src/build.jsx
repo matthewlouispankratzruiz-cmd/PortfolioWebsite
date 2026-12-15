@@ -1,17 +1,290 @@
-import React from 'react'
-import {renderToStaticMarkup} from 'react-dom/server'
-import {mkdir,writeFile,cp} from 'node:fs/promises'
-import {projects} from './projects.js'
-const label='font-mono text-xs uppercase tracking-widest'
-const frame='mx-auto max-w-6xl px-6 md:px-12'
-const url=p=>'/projects/'+p.slug+'/'
-function Layout({children,title}) {return <html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{title + " · MPR Portfolio"}</title><link href="/styles.css" rel="stylesheet"/></head><body><a className="sr-only focus:not-sr-only" href="#content">Skip to content</a><header className={frame}><nav aria-label="Main" className="flex items-center justify-between border-b border-stone-300 py-6"><a className="flex items-center gap-3 font-semibold" href="/"><span className="grid h-9 w-9 place-items-center bg-[#294638] text-sm text-white">M</span> Portfolio</a><a className={label+' underline underline-offset-4'} href="/#work">Project index</a></nav></header><main id="content" className={frame}>{children}</main><footer className={frame}><div className={'mt-16 border-t border-stone-300 py-7 '+label}>MPR &nbsp; / &nbsp; Portfolio archive</div></footer></body></html>}
-function Card({p,i}) {return <article><a className="group block" href={url(p)}><img className="aspect-[2/1] w-full object-cover" src={'/images/'+p.slug+'.svg'} alt={p.alt}/><div className={'mt-5 text-stone-600 '+label}>0{i+1} &nbsp; / &nbsp; {p.kind}</div><h3 className="mt-2 flex justify-between font-serif text-3xl group-hover:underline">{p.title}<span aria-hidden="true">↗</span></h3><p className="mt-2 leading-relaxed text-stone-700">{p.summary}</p></a></article>}
-function Home(){return <Layout title="Project index"><section className="py-14 md:py-20"><p className={label}>Independent portfolio &nbsp; / &nbsp; Sample collection</p><h1 className="my-5 font-serif text-6xl leading-none tracking-tight md:text-8xl">Selected work<span className="text-[#ae4d2a]">.</span></h1><p className="max-w-xl text-lg leading-relaxed text-stone-700">Two visual studies explore how a landscape and a lunar cycle can be read at a glance. Open a project to see its illustration and design notes.</p></section><section id="work"><div className="mb-6 flex items-center justify-between border-t border-stone-400 pt-4"><h2 className={label}>Project index</h2><span className={label}>{String(projects.length).padStart(2,'0')} entries</span></div><div className="grid gap-10 md:grid-cols-2">{projects.map((p,i)=><Card key={p.slug} p={p} i={i}/>)}</div></section></Layout>}
-function Detail({p}){return <Layout title={p.title}><article className="pt-10"><a className="underline underline-offset-4" href="/#work">← Project index</a><p className={'mt-12 '+label}>{p.kind} &nbsp; / &nbsp; Sample project</p><h1 className="my-4 font-serif text-5xl md:text-7xl">{p.title}</h1><p className="mb-9 text-xl">{p.summary}</p><figure><img className="w-full" src={'/images/'+p.slug+'.svg'} alt={p.alt}/><figcaption className={'mt-3 '+label}>{p.caption}</figcaption></figure><section className="mt-10 grid gap-4 border-t border-stone-300 pt-6 md:grid-cols-3"><h2 className="font-serif text-3xl">Design notes</h2><p className="max-w-prose text-lg leading-relaxed md:col-span-2">{p.text}</p></section></article></Layout>}
-async function emit(folder,element){await mkdir('dist/'+folder,{recursive:true}); await writeFile('dist/'+folder+'index.html','<!doctype html>'+renderToStaticMarkup(element))}
-await emit('',<Home/>)
-for(const p of projects) await emit('projects/'+p.slug+'/',<Detail p={p}/>)
-await writeFile('dist/404.html','<!doctype html>'+renderToStaticMarkup(<Layout title="Page missing"><h1 className="mt-12 font-serif text-5xl">Page not found</h1><a className="mt-5 inline-block underline" href="/">Return to the portfolio</a></Layout>))
-await cp('public','dist',{recursive:true})
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { mkdir, writeFile, cp } from "node:fs/promises";
+import { projects } from "./projects.js";
 
+const url = (project) => "/projects/" + project.slug + "/";
+const artwork = (project) =>
+  "/images/" + (project.image ?? project.slug + ".svg");
+const github = "https://github.com/matthewlouispankratzruiz-cmd";
+const shell = "mx-auto w-full max-w-7xl px-5 sm:px-9 lg:px-14";
+
+function Wordmark() {
+  return (
+    <a href="/" className="wordmark" aria-label="Pink Robotics home">
+      <svg
+        aria-hidden="true"
+        width="43"
+        height="34"
+        viewBox="0 0 52 40"
+        fill="currentColor"
+      >
+        <path
+          d="M12 4h36l-6 16H25l-3 8H10l8-20H5l2-4zm18 6-2 5h7l2-5zM7 31h15l-2 5H5z"
+          fillRule="evenodd"
+        />
+      </svg>
+      <span>
+        PINK <b>ROBOTICS</b>
+      </span>
+    </a>
+  );
+}
+
+function Header({ home }) {
+  return (
+    <header className={home ? "masthead masthead-home" : "masthead"}>
+      <div className="utility">
+        <div className={shell + " flex items-center justify-between"}>
+          <span>Independent project portfolio</span>
+          <a href={github}>GitHub profile ↗</a>
+        </div>
+      </div>
+      <div className={shell + " nav-row"}>
+        <Wordmark />
+        <nav className="nav-links" aria-label="Main">
+          <a href="/" aria-current={home ? "page" : undefined}>
+            Home
+          </a>
+          <details className="project-menu">
+            <summary>Projects</summary>
+            <ul>
+              {projects.map((p) => (
+                <li key={p.slug}>
+                  <a href={url(p)}>
+                    {p.slug === "contour-atlas" ? "Robot" : p.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+          <a href="/donate/">Donate</a>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+function Layout({ children, title, home = false }) {
+  return (
+    <html lang="en">
+      <head>
+        <meta charSet="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#141216" />
+        <title>{title + " · Pink Robotics"}</title>
+        <link rel="stylesheet" href="/styles.css" />
+        <script src="/navigation.js" defer />
+      </head>
+      <body>
+        <a className="skip-link" href="#content">
+          Skip to content
+        </a>
+        <Header home={home} />
+        <main id="content">{children}</main>
+        <footer>
+          <div className={shell + " footer-row"}>
+            <div>
+              <Wordmark />
+              <p className="mt-3 text-sm text-stone-400">
+                Combat robotics and visual design.
+              </p>
+            </div>
+            <nav aria-label="Footer" className="flex flex-wrap gap-6 text-sm">
+              <a href="/#work">Project highlights</a>
+              <a href={github}>GitHub ↗</a>
+              <a href="#content">Back to top ↑</a>
+            </nav>
+          </div>
+        </footer>
+      </body>
+    </html>
+  );
+}
+
+function ProjectCard({ p, i }) {
+  return (
+    <a className="gallery-card group" href={url(p)}>
+      <img
+        loading="lazy"
+        width="960"
+        height="480"
+        src={artwork(p)}
+        alt={p.alt}
+      />
+      <div className="gallery-label">
+        <div>
+          <p className="eyebrow">
+            {String(i + 1).padStart(2, "0")} / {p.kind}
+          </p>
+          <h3 className="display mt-2 text-3xl sm:text-4xl">{p.title}</h3>
+          <p className="mt-2 text-sm text-stone-200">{p.summary}</p>
+        </div>
+        <span aria-hidden="true" className="gallery-arrow">
+          ↗
+        </span>
+      </div>
+    </a>
+  );
+}
+function Home() {
+  const robot = projects[0];
+
+  return (
+    <Layout title="Home" home>
+      <section
+        className="feature arena"
+        style={{ "--feature-image": "url(" + artwork(robot) + ")" }}
+        aria-labelledby="hero-title"
+      >
+        <div className={shell + " feature-inner arena-inner"}>
+          <div className="feature-copy hero-copy">
+            <p className="eyebrow marker">01 / Combat robotics</p>
+            <h1 id="hero-title" className="display arena-title">
+              Home of
+              <br />
+              <span>{robot.title}.</span>
+            </h1>
+            <p className="lead">
+              Meet the champion antweight combat robot from Pink Robotics.
+            </p>
+            <a className="cta" href={url(robot)}>
+              Explore {robot.title} <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      {projects.slice(1).map((project, i) => (
+        <section
+          key={project.slug}
+          className="feature project-band"
+          style={{ "--feature-image": "url(" + artwork(project) + ")" }}
+          aria-labelledby={project.slug + "-title"}
+        >
+          <div className={shell + " feature-inner study-inner"}>
+            <div className="feature-copy">
+              <p className="eyebrow marker">
+                {String(i + 2).padStart(2, "0")} / {project.kind}
+              </p>
+              <h2 id={project.slug + "-title"} className="display band-title">
+                {project.title}.
+              </h2>
+              <p className="lead">{project.summary}</p>
+              <a className="cta" href={url(project)}>
+                Explore {project.title} <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      ))}
+      <section id="work" aria-labelledby="gallery-title">
+        <div className="highlight-band">
+          <div
+            className={
+              shell + " flex flex-wrap items-center justify-between gap-4"
+            }
+          >
+            <h2 id="gallery-title" className="display text-4xl sm:text-6xl">
+              Highlights
+            </h2>
+            <span className="eyebrow">
+              {String(projects.length).padStart(2, "0")} projects
+            </span>
+          </div>
+        </div>
+        <div className="grid sm:grid-cols-2">
+          {projects.map((p, i) => (
+            <ProjectCard p={p} i={i} key={p.slug} />
+          ))}
+        </div>
+      </section>
+    </Layout>
+  );
+}
+function Detail({ p }) {
+  return (
+    <Layout title={p.title}>
+      <article className={shell + " py-10 md:py-16"}>
+        <a href="/#work" className="eyebrow underline underline-offset-4">
+          ← Project index
+        </a>
+        <div className="my-8">
+          <p className="eyebrow accent">{p.kind}</p>
+          <h1 className="display mt-3 text-6xl md:text-8xl">{p.title}</h1>
+          <p className="mt-3 text-xl text-stone-300">{p.summary}</p>
+        </div>
+        <figure>
+          <img
+            className="w-full max-h-[75vh] object-contain bg-black/40"
+            src={artwork(p)}
+            alt={p.alt}
+          />
+          <figcaption className="mt-3 eyebrow text-stone-400">
+            {p.caption}
+          </figcaption>
+        </figure>
+        <section className="mt-9 grid gap-5 border-t border-white/25 pt-6 md:grid-cols-3">
+          <h2 className="display text-3xl">Project notes</h2>
+          <p className="max-w-prose leading-relaxed text-stone-300 md:col-span-2">
+            {p.text}
+          </p>
+        </section>
+        <div className="mt-10 flex flex-wrap justify-center gap-5">
+          {p.photos.map((photo) => (
+            <a
+              className="min-w-0 max-w-full"
+              key={photo.image}
+              href={artwork(photo)}
+            >
+              <img
+                className="max-h-[34rem] max-w-full object-contain"
+                loading="lazy"
+                src={artwork(photo)}
+                alt={photo.alt}
+              />
+            </a>
+          ))}
+        </div>
+      </article>
+    </Layout>
+  );
+}
+async function emit(folder, element) {
+  await mkdir("dist/" + folder, { recursive: true });
+  await writeFile(
+    "dist/" + folder + "index.html",
+    "<!doctype html>" + renderToStaticMarkup(element),
+  );
+}
+await emit("", <Home />);
+await emit(
+  "donate/",
+  <Layout title="Donate">
+    <section className={shell + " py-16 md:py-24"}>
+      <p className="eyebrow marker">Donations</p>
+      <h1 className="display band-title">Support Pink Robotics</h1>
+      <p className="lead max-w-xl">
+        Thanks for your interest in supporting our projects. Online donations
+        are not available yet.
+      </p>
+      <a className="cta" href="/#work">
+        Browse the projects <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  </Layout>,
+);
+for (const p of projects)
+  await emit("projects/" + p.slug + "/", <Detail p={p} />);
+await writeFile(
+  "dist/404.html",
+  "<!doctype html>" +
+    renderToStaticMarkup(
+      <Layout title="Page missing">
+        <h1 className="mt-12 display text-5xl">Page not found</h1>
+        <a className="mt-5 inline-block underline" href="/">
+          Return to the portfolio
+        </a>
+      </Layout>,
+    ),
+);
+await cp("public", "dist", { recursive: true });

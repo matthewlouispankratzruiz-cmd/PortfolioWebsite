@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Original Kenergy motorsport poster">
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" opacity=".12"/></pattern>
+ <pattern id="check" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0h12v12H0zM12 12h12v12H12z" fill="#eee4d1"/></pattern>
+ <linearGradient id="pink" x2="1" y2=".8"><stop stop-color="#ff70bc"/><stop offset="1" stop-color="#ac286c"/></linearGradient>
+ <radialGradient id="rim"><stop stop-color="#b8b5a7"/><stop offset=".61" stop-color="#565752"/><stop offset=".64" stop-color="#ddd5bd"/><stop offset=".73" stop-color="#474943"/><stop offset="1" stop-color="#111413"/></radialGradient>
+</defs>
+<rect width="960" height="540" fill="url(#pink)"/><rect width="960" height="540" fill="url(#grid)"/>
+<g transform="skewX(-17)" fill="#791849"><path d="M700 0h120v540H700zM846 0h28v540h-28z"/></g>
+<g transform="translate(720 230) rotate(-22) scale(1 .92)">
+<circle r="218" fill="#171a18" stroke="#222622" stroke-width="16"/><circle r="205" fill="none" stroke="#42443c" stroke-width="26" stroke-dasharray="8 8"/><circle r="173" stroke="#65665b" stroke-width="4" fill="#242824"/><circle r="148" fill="url(#rim)"/>
+<g transform="rotate(0)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(45)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(90)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(135)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(180)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(225)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(270)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<g transform="rotate(315)"><path d="M-15-47l-14-71q18-17 45-6L14-50z" fill="#20231f" stroke="#7d8172" stroke-width="3"/><circle cy="-37" r="5" fill="#141714"/></g>
+<circle r="24" fill="#252924" stroke="#939689" stroke-width="4"/></g>
+<path d="M0 395l960-65v210H0z" fill="#191b19"/><path d="M0 397l960-65" stroke="#f4e8cb" stroke-width="3"/>
+<text x="28" y="52" font-family="monospace" font-size="18" fill="#191b19" letter-spacing="3">PINK ROBOTICS   /   COMPETITION SERIES</text>
+<text x="25" y="306" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-size="194" font-weight="900" fill="#ffe9cc">K/01</text>
+<text x="33" y="462" font-family="Arial,sans-serif" font-weight="900" font-size="50" fill="#f5ecda" letter-spacing="-2">KENERGY</text><text x="36" y="498" font-family="monospace" font-size="17" fill="#c2bdb0" letter-spacing="3">ANTWEIGHT  /  COMBAT ROBOTICS</text>
+<rect x="778" y="446" width="144" height="48" fill="url(#check)"/></svg>
