@@ -69,6 +69,21 @@ test("Kenergy pairs each season with its photo and results in order", async () =
       assert.ok(season.includes(value), `Missing ${value} for ${year}`);
   });
 });
+test("FTC distinguishes the Oaxis notebook from Team #28218’s regional award", async () => {
+  const page = await read("projects/ftc/index.html");
+  const [oaxis, award] = page.split("<aside");
+  assert.match(oaxis, /Oaxis .*#28217/);
+  assert.match(oaxis, /Chaffey High School/);
+  assert.match(oaxis, /lead engineer and programmer/);
+  assert.match(oaxis, /Engineering notebook/);
+  assert.match(oaxis, /ftc-team\.webp/);
+  assert.match(oaxis, /href="\/projects\/curiosity-crew\/"/);
+  assert.doesNotMatch(oaxis, /Outreach Award/);
+  assert.match(award, /Team #28218/);
+  assert.match(award, /second place in the Outreach Award category/);
+  assert.match(award, /lead coder and assistant engineer/);
+  assert.match(award, /regional FTC Interleague Tournament/);
+});
 for (const p of projects)
   test("home card and detail page for " + p.slug, async () => {
     const home = await read("index.html");

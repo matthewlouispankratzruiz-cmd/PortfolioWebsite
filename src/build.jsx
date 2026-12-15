@@ -249,6 +249,76 @@ function Kenergy({ project }) {
   );
 }
 
+function FTC({ project }) {
+  return (
+    <>
+      <header className="my-8 grid items-center gap-7 lg:grid-cols-2 lg:gap-12">
+        <a href={artwork(project)}>
+          <img
+            className="aspect-[3/2] w-full object-cover"
+            src={artwork(project)}
+            alt={project.alt}
+          />
+        </a>
+        <div>
+          <p className="eyebrow marker">{project.kind}</p>
+          <h1 className="display mt-3 text-[clamp(2.25rem,6vw,4.75rem)]">
+            Oaxis <span className="accent">#28217</span>
+          </h1>
+          <p className="lead mt-5">{project.intro}</p>
+          <p className="mt-4 leading-relaxed text-stone-300">{project.roles}</p>
+        </div>
+      </header>
+      <section
+        className="mt-12 border-y border-white/20 py-10"
+        aria-labelledby="notebook-title"
+      >
+        <p className="eyebrow accent">2025–26 season</p>
+        <h2 id="notebook-title" className="display mt-3 text-3xl sm:text-5xl">
+          Engineering notebook
+        </h2>
+        <div className="mt-8 grid gap-10 md:grid-cols-2">
+          {project.photos.map((entry) => (
+            <div key={entry.image}>
+              <a className="block" href={artwork(entry)}>
+                <img
+                  className="aspect-[4/3] w-full object-cover"
+                  src={artwork(entry)}
+                  alt={entry.alt}
+                  loading="lazy"
+                />
+              </a>
+              <h3 className="mt-5 text-2xl font-bold">{entry.title}</h3>
+              <p className="mt-3 leading-relaxed text-stone-300">
+                {entry.description}
+              </p>
+              <p className="mt-3 leading-relaxed text-stone-300">
+                {entry.detail}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+      <section className="py-10 md:flex md:items-center md:justify-between md:gap-12">
+        <div className="max-w-2xl">
+          <p className="eyebrow accent">Oaxis / #28217</p>
+          <h2 className="display mt-3 text-3xl">Beyond the field</h2>
+          <p className="mt-4 leading-relaxed text-stone-300">
+            {project.outreach}
+          </p>
+        </div>
+        <a className="cta shrink-0 md:mt-0" href="/projects/curiosity-crew/">
+          Explore Curiosity Crew <span aria-hidden="true">→</span>
+        </a>
+      </section>
+      <aside className="border-t border-white/20 pt-5 text-sm leading-relaxed text-stone-300">
+        <h2 className="eyebrow accent mr-3 inline">Team #28218</h2>
+        <p className="inline">{project.interleague}</p>
+      </aside>
+    </>
+  );
+}
+
 function Detail({ p }) {
   return (
     <Layout title={p.title}>
@@ -258,6 +328,8 @@ function Detail({ p }) {
         </a>
         {p.slug === "contour-atlas" ? (
           <Kenergy project={p} />
+        ) : p.slug === "ftc" ? (
+          <FTC project={p} />
         ) : (
           <ProjectGallery p={p} />
         )}
