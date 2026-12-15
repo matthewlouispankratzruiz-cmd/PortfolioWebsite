@@ -25,13 +25,23 @@ test("Only external links open new tabs and suppress the referrer", async () => 
     }
   }
 });
+test("Home features Kenergy as Battle Bot Champion", async () => {
+  const home = await read("index.html");
+  assert.ok(home.includes("<title>Home of Battle Bot Champion Kenergy"));
+  const heading = home.match(/<h1[^>]*>(.*?)<\/h1>/s)[1];
+  assert.equal(
+    heading
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim(),
+    "Home of Battle Bot Champion Kenergy.",
+  );
+});
 test("Donate links to the Pink Robotics creator page", async () => {
   assert.ok((await read("index.html")).includes('href="/donate/"'));
   const html = await read("donate/index.html");
-  assert.match(
-    html,
-    /<h1[^>]*>Home of .*Battle Bot Champion .*Kenergy\.<\/span><\/h1>/,
-  );
+  assert.match(html, /<h1[^>]*>Support <span[^>]*>Pink Robotics<\/span><\/h1>/);
+  assert.doesNotMatch(html, /Battle Bot Champion/);
   assert.ok(html.includes('src="/images/kenergy-pit.webp"'));
   const photo = await readFile("dist/images/kenergy-pit.webp");
   assert.equal(photo.toString("ascii", 8, 12), "WEBP");

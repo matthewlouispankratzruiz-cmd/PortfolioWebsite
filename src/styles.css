@@ -435,7 +435,15 @@
 }
 .feature:nth-of-type(even)::before {
   inset: 0 36% 0 0;
+}
+.feature:nth-of-type(even)::before,
+.donation-photo {
   mask-image: linear-gradient(to left, transparent, black 43%);
+}
+@media (max-width: 767px) {
+  .donation-photo {
+    mask-image: linear-gradient(black 70%, transparent);
+  }
 }
 .gallery-card:first-child img {
   object-position: center 89%;

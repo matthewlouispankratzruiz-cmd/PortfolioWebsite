@@ -138,7 +138,7 @@ function Home() {
   const robot = projects[0];
 
   return (
-    <Layout title={`Home of Robot Rumble Champion ${robot.title}`} home>
+    <Layout title={`Home of Battle Bot Champion ${robot.title}`} home>
       <section
         className="feature arena"
         style={{ "--feature-image": "url(" + artwork(robot) + ")" }}
@@ -150,9 +150,9 @@ function Home() {
             <h1 id="hero-title" className="display arena-title">
               Home of
               <br />
-              Robot Rumble
+              Battle Bot
               <br />
-              champion
+              Champion
               <br />
               <span>{robot.title}.</span>
             </h1>
@@ -326,50 +326,45 @@ await emit("", <Home />);
 await emit(
   "donate/",
   <Layout title="Donate">
-    <section
-      className={
-        shell +
-        " grid gap-y-6 py-8 md:grid-cols-[52%_1fr] md:gap-x-9 md:py-16 lg:gap-x-14"
-      }
-    >
-      <div className="[container-type:inline-size] md:col-start-2">
-        <p className="eyebrow marker">Donations</p>
-        <h1 className="display mt-4 text-[7.5cqw] leading-tight">
-          Home of <br />
-          Battle Bot Champion{" "}
-          <span className="accent block text-[18cqw] leading-none">
-            Kenergy.
-          </span>
-        </h1>
-      </div>
+    <section className="grid items-center" aria-labelledby="donate-title">
       <img
         src="/images/kenergy-pit.webp"
         alt="Two members of our team working at the competition table with Kenergy."
         width="1800"
         height="1350"
-        className="w-full self-center md:col-start-1 md:row-start-1 md:row-span-2"
+        className="donation-photo w-full md:col-start-1 md:row-start-1 md:w-3/5"
       />
-      <div className="md:col-start-2">
-        <p className="lead max-w-xl">
-          Thanks for supporting Pink Robotics. Visit our Buy Me a Coffee page to
-          follow our projects or contribute when payments are available.
-        </p>
-        <ExternalLink
-          className="cta"
-          href="https://buymeacoffee.com/pinkrobotics"
-        >
-          Visit Buy Me a Coffee <span aria-hidden="true">↗</span>
-        </ExternalLink>
-        <p className="mt-4 max-w-xl text-sm text-stone-300">
-          Look for Matthew Pankratz-Ruiz (@pinkrobotics). If you only see
-          Follow, payments aren’t enabled yet.
-        </p>
-        <a
-          className="mt-8 inline-block underline underline-offset-4"
-          href="/#work"
-        >
-          Browse our projects
-        </a>
+      <div
+        className={
+          shell + " relative pb-12 md:col-start-1 md:row-start-1 md:py-12"
+        }
+      >
+        <div className="ml-auto md:w-[43%] [container-type:inline-size]">
+          <p className="eyebrow marker">Donations</p>
+          <h1 id="donate-title" className="display my-4 text-[15cqw]">
+            Support <span className="accent">Pink Robotics</span>
+          </h1>
+          <p className="lead max-w-xl">
+            Thanks for supporting Pink Robotics. Visit our Buy Me a Coffee page
+            to follow our projects or contribute when payments are available.
+          </p>
+          <ExternalLink
+            className="cta"
+            href="https://buymeacoffee.com/pinkrobotics"
+          >
+            Visit Buy Me a Coffee <span aria-hidden="true">↗</span>
+          </ExternalLink>
+          <p className="mt-4 max-w-xl text-sm text-stone-300">
+            Look for Matthew Pankratz-Ruiz (@pinkrobotics). If you only see
+            Follow, payments aren’t enabled yet.
+          </p>
+          <a
+            className="mt-8 inline-block underline underline-offset-4"
+            href="/#work"
+          >
+            Browse our projects
+          </a>
+        </div>
       </div>
     </section>
   </Layout>,
