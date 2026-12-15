@@ -80,7 +80,7 @@ function Layout({ children, title, home = false }) {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#141216" />
+        <meta name="theme-color" content="#141117" />
         <title>{title + " · Pink Robotics"}</title>
         <link rel="stylesheet" href="/styles.css" />
         <script src="/navigation.js" defer />

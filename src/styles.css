@@ -67,7 +67,8 @@
   :root {
     color-scheme: dark;
     --pink: #ff65ae;
-    --ink: #111014;
+    --ink: #141117;
+    background-color: var(--ink);
   }
   body {
     background: var(--ink);
@@ -82,7 +83,7 @@
     text-decoration: none;
   }
   footer {
-    background: #19171c;
+    background-color: var(--ink);
   }
   footer nav a:hover {
     color: var(--pink);
@@ -104,12 +105,12 @@
   .masthead {
     position: relative;
     z-index: 3;
-    background: #19161d;
+    background-color: var(--ink);
   }
   .masthead-home {
     position: absolute;
     inset: 0 0 auto;
-    background: linear-gradient(180deg, #130f18e6, transparent);
+    background: linear-gradient(var(--ink) 2rem, #141117a6 70%, transparent);
   }
   .utility {
     padding: 0.48rem 0;
@@ -184,7 +185,7 @@
   .feature {
     position: relative;
     isolation: isolate;
-    background-color: #19151a;
+    background-color: var(--ink);
     background-size: cover;
     background-position: center;
   }
@@ -414,7 +415,7 @@
 /* Keep the photographs proportional and fade the edge behind the text. */
 .feature.arena,
 .feature.project-band {
-  background: #141117;
+  background: var(--ink);
   overflow: hidden;
 }
 .feature::before {
@@ -431,9 +432,6 @@
 .feature:nth-of-type(even)::before {
   inset: 0 36% 0 0;
   mask-image: linear-gradient(to left, transparent, black 43%);
-}
-.masthead-home {
-  background: linear-gradient(#100c15ef, #100c15a6 70%, transparent);
 }
 .gallery-card:first-child img {
   object-position: center 89%;
