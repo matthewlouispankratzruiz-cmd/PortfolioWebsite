@@ -264,11 +264,21 @@ await emit(
       <p className="eyebrow marker">Donations</p>
       <h1 className="display band-title">Support Pink Robotics</h1>
       <p className="lead max-w-xl">
-        Thanks for your interest in supporting our projects. Online donations
-        are not available yet.
+        Thanks for supporting Pink Robotics. Visit our Buy Me a Coffee page to
+        follow our projects or contribute when payments are available.
       </p>
-      <a className="cta" href="/#work">
-        Browse the projects <span aria-hidden="true">→</span>
+      <a className="cta" href="https://buymeacoffee.com/pinkrobotics">
+        Visit Buy Me a Coffee <span aria-hidden="true">↗</span>
+      </a>
+      <p className="mt-4 max-w-xl text-sm text-stone-300">
+        Look for Matthew Pankratz-Ruiz (@pinkrobotics). If you only see Follow,
+        payments aren’t enabled yet.
+      </p>
+      <a
+        className="mt-8 inline-block underline underline-offset-4"
+        href="/#work"
+      >
+        Browse the projects
       </a>
     </section>
   </Layout>,

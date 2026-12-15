@@ -3,6 +3,12 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { projects } from "../src/projects.js";
 const read = (f) => readFile("dist/" + f, "utf8");
+test("Donate links to the Pink Robotics creator page", async () => {
+  assert.ok((await read("index.html")).includes('href="/donate/"'));
+  const html = await read("donate/index.html");
+  assert.ok(html.includes('href="https://buymeacoffee.com/pinkrobotics"'));
+  assert.ok(html.includes("Matthew Pankratz-Ruiz"));
+});
 for (const p of projects)
   test("home card and detail page for " + p.slug, async () => {
     assert.ok(
