@@ -178,8 +178,7 @@
     letter-spacing: 0.13em;
     text-transform: uppercase;
   }
-  .accent,
-  .arena-title span {
+  .accent {
     color: var(--pink);
   }
   .feature {
@@ -217,10 +216,6 @@
   .feature-copy {
     width: min(42%, 32rem);
   }
-  .hero-copy {
-    container-type: inline-size;
-    text-align: right;
-  }
   .marker {
     display: inline-flex;
     align-items: center;
@@ -233,16 +228,10 @@
     height: 2px;
     background: var(--pink);
   }
-  .arena-title {
-    margin: 0.8rem 0 1rem;
-    font-size: 11cqw;
-  }
-  .arena-title span {
-    font-size: 18cqw;
-  }
   .band-title {
     margin: 1rem 0;
-    font-size: clamp(3.3rem, 5.5vw, 5.7rem);
+    font-size: clamp(1.9rem, 4.25vw, 4.2rem);
+    overflow-wrap: anywhere;
   }
   .lead {
     font-size: clamp(1.05rem, 1.6vw, 1.3rem);
@@ -321,9 +310,6 @@
   .feature-copy {
     width: min(100%, 26rem);
   }
-  .hero-copy {
-    text-align: left;
-  }
   .arena {
     background-position: 77% center;
     background-image:
@@ -390,10 +376,6 @@
 }
 .project-band {
   border-top: 1px solid #ffffff1f;
-}
-.project-band .band-title {
-  font-size: clamp(1.9rem, 4.25vw, 4.2rem);
-  overflow-wrap: anywhere;
 }
 @media (min-width: 701px) {
   .project-band {

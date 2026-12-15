@@ -138,25 +138,19 @@ function Home() {
   const robot = projects[0];
 
   return (
-    <Layout title={`Home of Battle Bot Champion ${robot.title}`} home>
+    <Layout title={robot.title} home>
       <section
         className="feature arena"
         style={{ "--feature-image": "url(" + artwork(robot) + ")" }}
         aria-labelledby="hero-title"
       >
         <div className={shell + " feature-inner arena-inner"}>
-          <div className="feature-copy hero-copy">
-            <p className="eyebrow marker">01 / Combat robotics</p>
-            <h1 id="hero-title" className="display arena-title">
-              Home of
-              <br />
-              Battle Bot
-              <br />
-              Champion
-              <br />
-              <span>{robot.title}.</span>
+          <div className="feature-copy">
+            <p className="eyebrow marker">01 / {robot.kind}</p>
+            <h1 id="hero-title" className="display band-title">
+              {robot.title}.
             </h1>
-            <p className="lead">Our one-pound competitive flipper robot.</p>
+            <p className="lead">{robot.summary}</p>
             <a className="cta" href={url(robot)}>
               Explore {robot.title} <span aria-hidden="true">→</span>
             </a>

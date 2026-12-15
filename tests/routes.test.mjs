@@ -25,16 +25,12 @@ test("Only external links open new tabs and suppress the referrer", async () => 
     }
   }
 });
-test("Home features Kenergy as Battle Bot Champion", async () => {
+test("Home uses Kenergy as the title and describes the battle bot below it", async () => {
   const home = await read("index.html");
-  assert.ok(home.includes("<title>Home of Battle Bot Champion Kenergy"));
-  const heading = home.match(/<h1[^>]*>(.*?)<\/h1>/s)[1];
-  assert.equal(
-    heading
-      .replace(/<[^>]+>/g, " ")
-      .replace(/\s+/g, " ")
-      .trim(),
-    "Home of Battle Bot Champion Kenergy.",
+  assert.ok(home.includes("<title>Kenergy · Pink Robotics</title>"));
+  assert.match(
+    home,
+    /<h1[^>]*>Kenergy\.<\/h1><p[^>]*>[^<]*one-pound[^<]*battle bot[^<]*Robot Rumble champion\.<\/p>/,
   );
 });
 test("Donate links to the Pink Robotics creator page", async () => {

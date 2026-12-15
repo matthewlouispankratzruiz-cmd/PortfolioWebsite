@@ -3,7 +3,8 @@ export const projects = [
     slug: "contour-atlas",
     title: "Kenergy",
     kind: "Combat Robotics",
-    summary: "2026 Robot Rumble champion",
+    summary:
+      "Our one-pound flipper battle bot is the 2026 Robot Rumble champion.",
     image: "kenergy-0437.webp",
     alt: "Pink Kenergy robot in front of a boxed Ken doll, with a trophy on the left.",
     photos: [
