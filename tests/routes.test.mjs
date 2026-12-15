@@ -31,6 +31,27 @@ test("Donate links to the Pink Robotics creator page", async () => {
   assert.ok(html.includes('href="https://buymeacoffee.com/pinkrobotics"'));
   assert.ok(html.includes("Matthew Pankratz-Ruiz"));
 });
+test("Kenergy pairs each season with its photo and results in order", async () => {
+  const html = await read("projects/contour-atlas/index.html");
+  const seasons = html.split('id="seasons"')[1].match(/<li>.*?<\/li>/gs);
+  const expected = [
+    [2024, "kenergy-2024.webp", "SLCR debut"],
+    [
+      2025,
+      "kenergy-2025.webp",
+      "CJUHSD District Award",
+      "third at the DOD6 Regional",
+    ],
+    [2026, "kenergy-award.webp", "Control Award", "Robot Rumble champion"],
+    [2027, "kenergy-2027.webp", "fourth and final season"],
+  ];
+  assert.equal(seasons.length, expected.length);
+  expected.forEach(([year, image, ...highlights], index) => {
+    const season = seasons[index];
+    for (const value of [`>${year}<`, `src="/images/${image}"`, ...highlights])
+      assert.ok(season.includes(value), `Missing ${value} for ${year}`);
+  });
+});
 for (const p of projects)
   test("home card and detail page for " + p.slug, async () => {
     assert.ok(

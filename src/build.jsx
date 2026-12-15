@@ -60,9 +60,7 @@ function Header({ home }) {
             <ul>
               {projects.map((p) => (
                 <li key={p.slug}>
-                  <a href={url(p)}>
-                    {p.slug === "contour-atlas" ? "Robot" : p.title}
-                  </a>
+                  <a href={url(p)}>{p.title}</a>
                 </li>
               ))}
             </ul>
@@ -155,7 +153,8 @@ function Home() {
               <span>{robot.title}.</span>
             </h1>
             <p className="lead">
-              Meet the champion antweight combat robot from Pink Robotics.
+              Meet Pink Robotics’ one-pound flipper and 2026 Robot Rumble
+              champion.
             </p>
             <a className="cta" href={url(robot)}>
               Explore {robot.title} <span aria-hidden="true">→</span>
@@ -210,6 +209,63 @@ function Home() {
     </Layout>
   );
 }
+function Kenergy({ project }) {
+  return (
+    <>
+      <div className="my-8 grid items-center gap-7 md:grid-cols-2 lg:gap-12">
+        <div>
+          <p className="eyebrow accent">{project.kind}</p>
+          <h1 className="display mt-3 text-[clamp(2.75rem,8vw,6rem)]">
+            {project.title}
+          </h1>
+          <p className="mt-4 text-xl font-semibold">{project.summary}</p>
+          <p className="mt-4 max-w-prose leading-relaxed text-stone-300 lg:text-lg">
+            {project.text}
+          </p>
+        </div>
+        <a href={artwork(project)}>
+          <img
+            className="aspect-[3/2] w-full object-cover object-[center_62%]"
+            src={artwork(project)}
+            alt={project.alt}
+          />
+        </a>
+      </div>
+      <section
+        id="seasons"
+        aria-labelledby="season-title"
+        className="mt-12 border-t border-white/25 pt-8"
+      >
+        <h2 id="season-title" className="display text-4xl md:text-5xl">
+          Season history
+        </h2>
+        <ol className="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2">
+          {project.photos.map((season) => (
+            <li key={season.year}>
+              <a href={artwork(season)} className="block">
+                <img
+                  className="aspect-[4/3] w-full object-cover"
+                  style={{ objectPosition: season.position }}
+                  loading="lazy"
+                  src={artwork(season)}
+                  alt={season.alt}
+                />
+              </a>
+              <h3 className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+                <span className="display accent text-4xl">{season.year}</span>
+                <span className="text-xl font-bold">{season.title}</span>
+              </h3>
+              <p className="mt-3 leading-relaxed text-stone-300">
+                {season.description}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </>
+  );
+}
+
 function Detail({ p }) {
   return (
     <Layout title={p.title}>
@@ -217,45 +273,57 @@ function Detail({ p }) {
         <a href="/#work" className="eyebrow underline underline-offset-4">
           ← Project index
         </a>
-        <div className="my-8">
-          <p className="eyebrow accent">{p.kind}</p>
-          <h1 className="display mt-3 text-6xl md:text-8xl">{p.title}</h1>
-          <p className="mt-3 text-xl text-stone-300">{p.summary}</p>
-        </div>
-        <figure>
-          <img
-            className="w-full max-h-[75vh] object-contain bg-black/40"
-            src={artwork(p)}
-            alt={p.alt}
-          />
-          <figcaption className="mt-3 eyebrow text-stone-400">
-            {p.caption}
-          </figcaption>
-        </figure>
-        <section className="mt-9 grid gap-5 border-t border-white/25 pt-6 md:grid-cols-3">
-          <h2 className="display text-3xl">Project notes</h2>
-          <p className="max-w-prose leading-relaxed text-stone-300 md:col-span-2">
-            {p.text}
-          </p>
-        </section>
-        <div className="mt-10 flex flex-wrap justify-center gap-5">
-          {p.photos.map((photo) => (
-            <a
-              className="min-w-0 max-w-full"
-              key={photo.image}
-              href={artwork(photo)}
-            >
-              <img
-                className="max-h-[34rem] max-w-full object-contain"
-                loading="lazy"
-                src={artwork(photo)}
-                alt={photo.alt}
-              />
-            </a>
-          ))}
-        </div>
+        {p.slug === "contour-atlas" ? (
+          <Kenergy project={p} />
+        ) : (
+          <ProjectGallery p={p} />
+        )}
       </article>
     </Layout>
+  );
+}
+
+function ProjectGallery({ p }) {
+  return (
+    <>
+      <div className="my-8">
+        <p className="eyebrow accent">{p.kind}</p>
+        <h1 className="display mt-3 text-6xl md:text-8xl">{p.title}</h1>
+        <p className="mt-3 text-xl text-stone-300">{p.summary}</p>
+      </div>
+      <figure>
+        <img
+          className="w-full max-h-[75vh] object-contain bg-black/40"
+          src={artwork(p)}
+          alt={p.alt}
+        />
+        <figcaption className="mt-3 eyebrow text-stone-400">
+          {p.caption}
+        </figcaption>
+      </figure>
+      <section className="mt-9 grid gap-5 border-t border-white/25 pt-6 md:grid-cols-3">
+        <h2 className="display text-3xl">Project notes</h2>
+        <p className="max-w-prose leading-relaxed text-stone-300 md:col-span-2">
+          {p.text}
+        </p>
+      </section>
+      <div className="mt-10 flex flex-wrap justify-center gap-5">
+        {p.photos.map((photo) => (
+          <a
+            className="min-w-0 max-w-full"
+            key={photo.image}
+            href={artwork(photo)}
+          >
+            <img
+              className="max-h-[34rem] max-w-full object-contain"
+              loading="lazy"
+              src={artwork(photo)}
+              alt={photo.alt}
+            />
+          </a>
+        ))}
+      </div>
+    </>
   );
 }
 async function emit(folder, element) {

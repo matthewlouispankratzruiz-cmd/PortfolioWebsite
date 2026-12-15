@@ -3,15 +3,45 @@ export const projects = [
     slug: "contour-atlas",
     title: "Kenergy",
     kind: "Combat Robotics",
-    summary: "Champion antweight combat robot",
+    summary: "2026 Robot Rumble champion",
     image: "kenergy-0437.webp",
     alt: "Pink Kenergy robot in front of a boxed Ken doll, with a trophy on the left.",
     caption: "Kenergy at the competition table",
-    text: "Kenergy competes in the antweight class. The pink robot shares the display table with its namesake, Ken.",
+    text: "Kenergy is a one-pound pink flipper inspired by Ken from Barbie. It has competed in SLCR’s antweight class for three seasons.",
     photos: [
       {
+        year: 2024,
+        title: "SLCR debut",
+        description:
+          "The original Kenergy wore its namesake’s portrait front and center for its first season.",
+        image: "kenergy-2024.webp",
+        alt: "The original pink Kenergy robot held up in front of the competition field.",
+      },
+      {
+        year: 2025,
+        title: "District award",
+        description:
+          "Kenergy won the CJUHSD District Award and placed third at the DOD6 Regional.",
+        image: "kenergy-2025.webp",
+        alt: "Matthew and two fellow competitors holding their trophies in the gym.",
+      },
+      {
+        year: 2026,
+        title: "Robot Rumble champion",
+        description:
+          "Kenergy earned the Control Award and won Robot Rumble in its third season.",
         image: "kenergy-award.webp",
-        alt: "A competitor holding a trophy and the pink robot.",
+        alt: "Matthew holding Kenergy and the gold Robot Rumble trophy.",
+        position: "center 20%",
+      },
+      {
+        year: 2027,
+        title: "Final season",
+        description:
+          "Kenergy will return to SLCR in 2027 for its fourth and final season.",
+        image: "kenergy-2027.webp",
+        alt: "Trophies from past seasons on display beside Kenergy’s boxed Ken doll.",
+        position: "center 28%",
       },
     ],
   },
