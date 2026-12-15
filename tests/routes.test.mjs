@@ -28,6 +28,13 @@ test("Only external links open new tabs and suppress the referrer", async () => 
 test("Donate links to the Pink Robotics creator page", async () => {
   assert.ok((await read("index.html")).includes('href="/donate/"'));
   const html = await read("donate/index.html");
+  assert.match(
+    html,
+    /<h1[^>]*>Home of .*Battle Bot Champion .*Kenergy\.<\/span><\/h1>/,
+  );
+  assert.ok(html.includes('src="/images/kenergy-pit.webp"'));
+  const photo = await readFile("dist/images/kenergy-pit.webp");
+  assert.equal(photo.toString("ascii", 8, 12), "WEBP");
   assert.ok(html.includes('href="https://buymeacoffee.com/pinkrobotics"'));
   assert.ok(html.includes("Matthew Pankratz-Ruiz"));
 });

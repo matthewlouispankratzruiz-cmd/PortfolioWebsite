@@ -326,29 +326,51 @@ await emit("", <Home />);
 await emit(
   "donate/",
   <Layout title="Donate">
-    <section className={shell + " py-16 md:py-24"}>
-      <p className="eyebrow marker">Donations</p>
-      <h1 className="display band-title">Support Pink Robotics</h1>
-      <p className="lead max-w-xl">
-        Thanks for supporting our team. Visit our Buy Me a Coffee page to follow
-        our projects or contribute when payments are available.
-      </p>
-      <ExternalLink
-        className="cta"
-        href="https://buymeacoffee.com/pinkrobotics"
-      >
-        Visit Buy Me a Coffee <span aria-hidden="true">↗</span>
-      </ExternalLink>
-      <p className="mt-4 max-w-xl text-sm text-stone-300">
-        Look for Matthew Pankratz-Ruiz (@pinkrobotics). If you only see Follow,
-        payments aren’t enabled yet.
-      </p>
-      <a
-        className="mt-8 inline-block underline underline-offset-4"
-        href="/#work"
-      >
-        Browse our projects
-      </a>
+    <section
+      className={
+        shell +
+        " grid gap-y-6 py-8 md:grid-cols-[52%_1fr] md:gap-x-9 md:py-16 lg:gap-x-14"
+      }
+    >
+      <div className="[container-type:inline-size] md:col-start-2">
+        <p className="eyebrow marker">Donations</p>
+        <h1 className="display mt-4 text-[7.5cqw] leading-tight">
+          Home of <br />
+          Battle Bot Champion{" "}
+          <span className="accent block text-[18cqw] leading-none">
+            Kenergy.
+          </span>
+        </h1>
+      </div>
+      <img
+        src="/images/kenergy-pit.webp"
+        alt="Two members of our team working at the competition table with Kenergy."
+        width="1800"
+        height="1350"
+        className="w-full self-center md:col-start-1 md:row-start-1 md:row-span-2"
+      />
+      <div className="md:col-start-2">
+        <p className="lead max-w-xl">
+          Thanks for supporting Pink Robotics. Visit our Buy Me a Coffee page to
+          follow our projects or contribute when payments are available.
+        </p>
+        <ExternalLink
+          className="cta"
+          href="https://buymeacoffee.com/pinkrobotics"
+        >
+          Visit Buy Me a Coffee <span aria-hidden="true">↗</span>
+        </ExternalLink>
+        <p className="mt-4 max-w-xl text-sm text-stone-300">
+          Look for Matthew Pankratz-Ruiz (@pinkrobotics). If you only see
+          Follow, payments aren’t enabled yet.
+        </p>
+        <a
+          className="mt-8 inline-block underline underline-offset-4"
+          href="/#work"
+        >
+          Browse our projects
+        </a>
+      </div>
     </section>
   </Layout>,
 );
