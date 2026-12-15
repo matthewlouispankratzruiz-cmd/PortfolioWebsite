@@ -250,6 +250,7 @@ function Kenergy({ project }) {
 }
 
 function FTC({ project }) {
+  const { update } = project;
   return (
     <>
       <header className="my-8 grid items-center gap-7 lg:grid-cols-2 lg:gap-12">
@@ -271,6 +272,44 @@ function FTC({ project }) {
           </p>
         </div>
       </header>
+      <section
+        id="whats-new"
+        aria-labelledby="ftc-update-title"
+        className="mt-12 border-t border-white/20 pt-10"
+      >
+        <div className="mx-auto grid max-w-4xl items-center gap-7 md:grid-cols-[1fr_auto] md:gap-14">
+          <div>
+            <p className="eyebrow marker">What’s new</p>
+            <h2
+              id="ftc-update-title"
+              className="display mt-3 text-[clamp(1.85rem,5vw,3.5rem)]"
+            >
+              {update.title}
+            </h2>
+            <p id="ftc-update-description" className="lead mt-5">
+              {update.description}
+            </p>
+            <a
+              className="eyebrow accent mt-5 inline-block underline underline-offset-4"
+              href={update.video}
+            >
+              Open video · 18 seconds
+            </a>
+          </div>
+          <video
+            className="w-full max-w-[17rem] justify-self-center"
+            aria-labelledby="ftc-update-title"
+            aria-describedby="ftc-update-description"
+            controls
+            playsInline
+            preload="none"
+            width="360"
+            height="640"
+            poster={update.poster}
+            src={update.video}
+          />
+        </div>
+      </section>
       <section
         className="mt-12 border-y border-white/20 py-10"
         aria-labelledby="ftc-work-title"

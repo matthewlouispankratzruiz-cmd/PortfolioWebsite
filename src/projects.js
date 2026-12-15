@@ -55,6 +55,13 @@ export const projects = [
       "Pink Robotics has provided the robot code for all three seasons we’ve competed as Oaxis, Chaffey High School’s FIRST Tech Challenge team.",
     seasons:
       "We started with INTO THE DEEP in 2024–25, returned for DECODE in 2025–26, and are now competing in BIOBUZZ for the 2026–27 season.",
+    update: {
+      title: "Entity identification",
+      description:
+        "We’re working on entity identification for the 2026–27 BIOBUZZ FTC season. In this test, our code draws a green box around each yellow ball it detects as the balls roll and bounce across the camera’s view.",
+      video: "/videos/biobuzz-entity-identification.mp4",
+      poster: "/images/ftc-biobuzz.webp",
+    },
     image: "ftc-team.webp",
     photos: [
       {
@@ -65,8 +72,8 @@ export const projects = [
           "Matthew wrote our autonomous routines so the robot could follow a path and score on its own. He built driver assists, fine-tuned the controls with our driver, and fixed bugs between matches based on what we saw on the field.",
       },
       {
-        image: "ftc-pit.webp",
-        alt: "Close-up of a team member working on the robot in the pit.",
+        image: "ftc-engineering.webp",
+        alt: "Team members working together on the FTC robot’s frame and intake at a workbench.",
         title: "Our engineering process",
         description:
           "During DECODE, Matthew worked with our 3D designer on a ramp to guide game pieces into the robot. We tested how reliably the robot picked them up, revised the design, and tested again. Matthew updated the control code as the intake changed.",
@@ -75,7 +82,7 @@ export const projects = [
     outreach:
       "Through Curiosity Crew, we shared coding, circuits, and 3D modeling with younger students at the Ovitt Family Community Library.",
     interleague:
-      "Matthew Pankratz-Ruiz was lead coder and assistant engineer for the team, which earned second place in the Outreach Award category at the regional FTC Interleague Tournament.",
+      "As lead coder and assistant engineer, Matthew Pankratz-Ruiz also wrote Team #28218’s FTC drive code. The team earned second place in the Outreach Award category at the regional FTC Interleague Tournament.",
   },
   {
     slug: "curiosity-crew",

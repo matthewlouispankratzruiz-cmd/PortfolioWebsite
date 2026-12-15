@@ -91,7 +91,27 @@ test("FTC credits three seasons of Oaxis programming separately from Team #28218
   assert.match(award, /Team #28218/);
   assert.match(award, /second place in the Outreach Award category/);
   assert.match(award, /lead coder and assistant engineer/);
+  assert.match(award, /wrote Team #28218’s FTC drive code/);
   assert.match(award, /regional FTC Interleague Tournament/);
+});
+test("FTC shows the BIOBUZZ video and updated engineering photo", async () => {
+  const page = await read("projects/ftc/index.html");
+  assert.match(
+    page,
+    /What’s new.*Entity identification.*2026–27 BIOBUZZ FTC season/,
+  );
+  assert.match(page, /ftc-engineering\.webp.*Our engineering process/);
+  const player = page.match(/<video\b[^>]*>/)[0];
+  assert.match(player, /controls=/);
+  assert.match(player, /playsinline=/i);
+  assert.doesNotMatch(player, /autoplay/i);
+  const { update } = projects.find((p) => p.slug === "ftc");
+  assert.ok(player.includes(`poster="${update.poster}"`));
+  assert.ok(player.includes(`src="${update.video}"`));
+  const clip = await readFile("dist" + update.video);
+  assert.equal(clip.toString("ascii", 4, 8), "ftyp");
+  const poster = await readFile("dist" + update.poster);
+  assert.equal(poster.toString("ascii", 8, 12), "WEBP");
 });
 for (const p of projects)
   test("home card and detail page for " + p.slug, async () => {
