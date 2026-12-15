@@ -14,6 +14,7 @@ export const projects = [
           "I wanted to see how far a simple flipper could go in SLCR’s one-pound antweight class. I didn’t think every combat robot had to look intimidating or spend the whole match on the attack. The Barbie movie gave me the name and the look. The first design was rough around the edges, but it was bright pink and had Ken in sunglasses right up front.",
         image: "kenergy-2024.webp",
         alt: "The original pink Kenergy robot held up in front of the competition field.",
+        framing: { transform: "scale(1.74)", transformOrigin: "left 62%" },
       },
       {
         year: 2025,
@@ -30,7 +31,7 @@ export const projects = [
           "In year three, I designed a Formula-style rear bumper that helped Kenergy earn the Control Award. I also improved the wheels and gave Kenergy a stronger drive. The flipper had more lifting force, and I had finer control over it. On April 25, 2026, Kenergy won Robot Rumble. I got to hold the gold trophy in one hand and the little pink champion in the other.",
         image: "kenergy-award.webp",
         alt: "Matthew holding Kenergy and the gold Robot Rumble trophy.",
-        position: "center 20%",
+        framing: { objectPosition: "center 20%" },
       },
       {
         year: 2027,
@@ -39,7 +40,7 @@ export const projects = [
           "Kenergy is heading back to SLCR for its fourth and final season. I’m aiming to reclaim the district title and win the regional championship. In three seasons, that rough first design has grown into a serious contender in Southern California and a crowd favorite. I want to give everyone who remembers the pink robot with Ken on the front one last reason to cheer.",
         image: "kenergy-2027.webp",
         alt: "Trophies from past seasons on display beside Kenergy’s boxed Ken doll.",
-        position: "center 28%",
+        framing: { objectPosition: "center 28%" },
       },
     ],
   },

@@ -225,10 +225,10 @@ function Kenergy({ project }) {
             key={season.year}
             className="grid items-center gap-6 py-8 last:pb-0 md:grid-cols-[42%_1fr] md:gap-10 lg:gap-16 lg:py-12"
           >
-            <a href={artwork(season)} className="block">
+            <a href={artwork(season)} className="block overflow-hidden">
               <img
                 className="aspect-[4/3] w-full object-cover"
-                style={{ objectPosition: season.position }}
+                style={season.framing}
                 loading={index === 0 ? "eager" : "lazy"}
                 src={artwork(season)}
                 alt={season.alt}
