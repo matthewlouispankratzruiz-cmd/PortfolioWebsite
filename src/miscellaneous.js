@@ -80,17 +80,18 @@ export const entries = [
   {
     slug: "shelbytron",
     title: "Shelbytron",
-    kind: "Robot drive test",
+    kind: "Antweight robotics · 2024",
     image: "shelbytron-drive.webp",
     position: "center 56%",
-    alt: "Shelbytron, my small red robot, turning on a dark floor.",
+    alt: "Shelbytron, my red one-pound robot, turning in place and driving across the floor.",
     video: "/videos/shelbytron.mp4",
     captions: "/videos/shelbytron.vtt",
     intro:
-      "I put “Shelby” and “Tron” together to name my little red robot. This is Shelbytron’s drive test, filmed from above.",
+      "In 2024, I debuted two one-pound antweight robots. Kenergy became a crowd favorite. Shelbytron, the little red robot in this video, had a much shorter run.",
     notes: [
-      "For the first few seconds, I keep Shelbytron on the same patch of floor while I turn it around. From this angle, I can follow the two black openings on either side of the red shell and see exactly how far the robot turns.",
-      "About halfway through the clip, I take Shelbytron across the room. The camera swings up just in time to catch the turn at the far end. On the way back, the sound rises in pitch as the robot passes right under the camera. The whole trip takes just a few seconds.",
+      "Watching robots like Tombstone on BattleBots gave me some of the inspiration for Shelbytron. I’d already explored the idea of a flipper with Kenergy, and I wanted to try a vertical spinner in the same weight class.",
+      "I still have this short video from a drive test. I start by turning Shelbytron in place. About halfway through, I send it across the floor, swing it around and bring it back toward the camera.",
+      "I enjoyed the engineering challenge, even when Shelbytron gave me trouble with overheating. In competition, it never quite matched Kenergy’s results. What stood out to me was how differently the crowd reacted to two robots I’d built in the same year. People remembered Kenergy, while Shelbytron got a lukewarm reception. I retired Shelbytron after that first season and kept competing with Kenergy.",
     ],
   },
   {
