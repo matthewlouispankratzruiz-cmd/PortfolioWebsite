@@ -253,106 +253,86 @@ function FTC({ project }) {
   const { update } = project;
   return (
     <>
-      <header className="my-8 grid items-center gap-7 lg:grid-cols-2 lg:gap-12">
-        <a href={artwork(project)}>
+      <header>
+        <p className="eyebrow marker">{project.kind}</p>
+        <h1 className="display my-5 text-[clamp(2.75rem,7vw,5.75rem)]">
+          FTC teams
+        </h1>
+        <a className="block" href={artwork(project)}>
           <img
-            className="aspect-[3/2] w-full object-cover"
+            className="aspect-[3/2] w-full object-cover object-top md:aspect-[12/5]"
             src={artwork(project)}
             alt={project.alt}
           />
         </a>
-        <div>
-          <p className="eyebrow marker">{project.kind}</p>
-          <h1 className="display mt-3 text-[clamp(2.25rem,6vw,4.75rem)]">
-            Oaxis <span className="accent">#28217</span>
-          </h1>
-          <p className="lead mt-5">{project.intro}</p>
-          <p className="mt-4 leading-relaxed text-stone-300">
-            {project.seasons}
-          </p>
+        <div className="mt-6 grid gap-y-6 md:grid-cols-2 md:divide-x md:divide-white/30">
+          {project.teams.map((team) => (
+            <section key={team.number} className="md:first:pr-8 md:last:pl-8">
+              <h2 className="display text-[clamp(1.55rem,3.8vw,3rem)]">
+                {team.name} <span className="accent">#{team.number}</span>
+              </h2>
+              <p className="lead mt-3">{team.description}</p>
+            </section>
+          ))}
         </div>
       </header>
-      <section
-        id="whats-new"
-        aria-labelledby="ftc-update-title"
-        className="mt-12 border-t border-white/20 pt-10"
-      >
-        <div className="mx-auto grid max-w-4xl items-center gap-7 md:grid-cols-[1fr_auto] md:gap-14">
-          <div>
-            <p className="eyebrow marker">What’s new</p>
-            <h2
-              id="ftc-update-title"
-              className="display mt-3 text-[clamp(1.85rem,5vw,3.5rem)]"
-            >
-              {update.title}
-            </h2>
-            <p id="ftc-update-description" className="lead mt-5">
-              {update.description}
-            </p>
-            <a
-              className="eyebrow accent mt-5 inline-block underline underline-offset-4"
-              href={update.video}
-            >
-              Open video · 18 seconds
+      <div className="mt-8 divide-y divide-white/25 border-y border-white/25">
+        {project.photos.map((entry) => (
+          <section key={entry.image} className="ftc-row">
+            <a className="block" href={artwork(entry)}>
+              <img
+                className="w-full object-cover"
+                src={artwork(entry)}
+                alt={entry.alt}
+                loading="lazy"
+              />
             </a>
-          </div>
+            <div>
+              <p className="eyebrow marker">{entry.label}</p>
+              <h2 className="display">{entry.title}</h2>
+              <p className="lead">{entry.description}</p>
+            </div>
+          </section>
+        ))}
+        <section
+          id="whats-new"
+          aria-labelledby="ftc-update-title"
+          className="ftc-row"
+        >
           <video
-            className="w-full max-w-[17rem] justify-self-center"
+            className="w-full"
             aria-labelledby="ftc-update-title"
             aria-describedby="ftc-update-description"
             controls
             playsInline
-            preload="none"
+            preload="metadata"
             width="360"
             height="640"
             poster={update.poster}
             src={update.video}
-          />
-        </div>
-      </section>
-      <section
-        className="mt-12 border-y border-white/20 py-10"
-        aria-labelledby="ftc-work-title"
-      >
-        <p className="eyebrow accent">Lead engineer and programmer</p>
-        <h2 id="ftc-work-title" className="display mt-3 text-3xl sm:text-5xl">
-          Matthew <span className="whitespace-nowrap">Pankratz-Ruiz</span>
+          >
+            <a href={update.video}>Watch the BIOBUZZ test video</a>
+          </video>
+          <div>
+            <p className="eyebrow marker">What’s new / BIOBUZZ 2026–27</p>
+            <h2 id="ftc-update-title" className="display">
+              {update.title}
+            </h2>
+            <p id="ftc-update-description" className="lead">
+              {update.description}
+            </p>
+          </div>
+        </section>
+      </div>
+      <section className="border-b border-white/25 py-12 text-center">
+        <h2 className="display text-[clamp(1.9rem,5.4vw,4.5rem)]">
+          Beyond the field
         </h2>
-        <div className="mt-8 grid gap-10 md:grid-cols-2">
-          {project.photos.map((entry) => (
-            <div key={entry.image}>
-              <a className="block" href={artwork(entry)}>
-                <img
-                  className="aspect-[4/3] w-full object-cover"
-                  src={artwork(entry)}
-                  alt={entry.alt}
-                  loading="lazy"
-                />
-              </a>
-              <h3 className="mt-5 text-2xl font-bold">{entry.title}</h3>
-              <p className="mt-3 leading-relaxed text-stone-300">
-                {entry.description}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-      <section className="py-10 md:flex md:items-center md:justify-between md:gap-12">
-        <div className="max-w-2xl">
-          <p className="eyebrow accent">Oaxis / #28217</p>
-          <h2 className="display mt-3 text-3xl">Beyond the field</h2>
-          <p className="mt-4 leading-relaxed text-stone-300">
-            {project.outreach}
-          </p>
-        </div>
-        <a className="cta shrink-0 md:mt-0" href="/projects/curiosity-crew/">
+        <p className="lead mx-auto mt-4 max-w-[46ch]">{project.outreach}</p>
+        <a className="cta" href="/projects/curiosity-crew/">
           Explore Curiosity Crew <span aria-hidden="true">→</span>
         </a>
       </section>
-      <aside className="border-t border-white/20 pt-5 text-sm leading-relaxed text-stone-300">
-        <h2 className="eyebrow accent mr-3 inline">Team #28218</h2>
-        <p className="inline">{project.interleague}</p>
-      </aside>
     </>
   );
 }
@@ -360,10 +340,14 @@ function FTC({ project }) {
 function Detail({ p }) {
   return (
     <Layout title={p.title}>
-      <article className={shell + " py-10 md:py-16"}>
-        <a href="/#work" className="eyebrow underline underline-offset-4">
-          ← Project index
-        </a>
+      <article
+        className={shell + (p.slug === "ftc" ? " pt-6" : " py-10 md:py-16")}
+      >
+        {p.slug !== "ftc" && (
+          <a href="/#work" className="eyebrow underline underline-offset-4">
+            ← Project index
+          </a>
+        )}
         {p.slug === "contour-atlas" ? (
           <Kenergy project={p} />
         ) : p.slug === "ftc" ? (

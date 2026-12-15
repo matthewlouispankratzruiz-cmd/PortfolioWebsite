@@ -50,15 +50,25 @@ export const projects = [
     title: "FTC",
     kind: "FIRST Tech Challenge",
     summary: "From our workbench to the FIRST Tech Challenge field.",
-    alt: "Team members gathered around a robot and laptop at a competition.",
-    intro:
-      "Pink Robotics has provided the robot code for all three seasons we’ve competed as Oaxis, Chaffey High School’s FIRST Tech Challenge team.",
-    seasons:
-      "We started with INTO THE DEEP in 2024–25, returned for DECODE in 2025–26, and are now competing in BIOBUZZ for the 2026–27 season.",
+    alt: "Matthew standing beside the robot and coding on a laptop with teammates at an FTC competition.",
+    teams: [
+      {
+        name: "Oaxis",
+        number: 28217,
+        description:
+          "Pink Robotics has provided our robot code for all three seasons at Chaffey High School, from INTO THE DEEP and DECODE to BIOBUZZ.",
+      },
+      {
+        name: "Tyger Byte",
+        number: 28218,
+        description:
+          "Matthew wrote Tyger Byte’s drive code as lead coder and assistant engineer. The team placed second in the Outreach Award category at the regional FTC Interleague Tournament.",
+      },
+    ],
     update: {
       title: "Entity identification",
       description:
-        "We’re working on entity identification for the 2026–27 BIOBUZZ FTC season. In this test, our code draws a green box around each yellow ball it detects as the balls roll and bounce across the camera’s view.",
+        "We’re testing code that draws a green box around each yellow ball the camera detects.",
       video: "/videos/biobuzz-entity-identification.mp4",
       poster: "/images/ftc-biobuzz.webp",
     },
@@ -66,23 +76,23 @@ export const projects = [
     photos: [
       {
         image: "ftc-field.webp",
-        alt: "Team 28217 robot beside a laptop near the playing field.",
-        title: "Programming for competition",
+        alt: "Matthew working on a laptop next to the Oaxis robot by the playing field.",
+        label: "Lead engineer and programmer",
+        title: "Matthew Pankratz-Ruiz",
         description:
-          "Matthew wrote our autonomous routines so the robot could follow a path and score on its own. He built driver assists, fine-tuned the controls with our driver, and fixed bugs between matches based on what we saw on the field.",
+          "Matthew wrote our autonomous routines, built driver assists, and worked with our driver to refine the controls between matches.",
       },
       {
         image: "ftc-engineering.webp",
         alt: "Team members working together on the FTC robot’s frame and intake at a workbench.",
-        title: "Our engineering process",
+        label: "DECODE",
+        title: "Engineering process",
         description:
-          "During DECODE, Matthew worked with our 3D designer on a ramp to guide game pieces into the robot. We tested how reliably the robot picked them up, revised the design, and tested again. Matthew updated the control code as the intake changed.",
+          "We tested how reliably the intake picked up game pieces. Matthew updated the code as we refined the ramp.",
       },
     ],
     outreach:
-      "Through Curiosity Crew, we shared coding, circuits, and 3D modeling with younger students at the Ovitt Family Community Library.",
-    interleague:
-      "As lead coder and assistant engineer, Matthew Pankratz-Ruiz also wrote Team #28218’s FTC drive code. The team earned second place in the Outreach Award category at the regional FTC Interleague Tournament.",
+      "Through Curiosity Crew, we shared coding, circuits, and 3D modeling with younger students in Ontario.",
   },
   {
     slug: "curiosity-crew",

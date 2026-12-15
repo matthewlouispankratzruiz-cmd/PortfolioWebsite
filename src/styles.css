@@ -239,6 +239,45 @@
     text-wrap: pretty;
     color: #f1eaf0;
   }
+  .ftc-row {
+    display: grid;
+    align-items: center;
+    gap: 1.25rem 4%;
+    padding-block: clamp(1.5rem, 3vw, 2.5rem);
+  }
+  @media (min-width: 768px) {
+    .ftc-row {
+      grid-template-columns: 47% 1fr;
+    }
+  }
+  .ftc-row > div {
+    container-type: inline-size;
+  }
+  .ftc-row h2 {
+    margin: 0.85rem 0;
+    font-size: 7.4cqw;
+  }
+  .ftc-row:first-child h2 {
+    font-size: 9.5cqw;
+  }
+  .ftc-row img,
+  .ftc-row video {
+    aspect-ratio: 2 / 1;
+  }
+  .ftc-row:first-child img {
+    aspect-ratio: 5 / 3;
+    object-position: center 20%;
+  }
+  /* Frame the monitor in the portrait clip and show the full recording in fullscreen. */
+  .ftc-row video {
+    height: auto;
+    object-fit: cover;
+    object-position: center 40%;
+  }
+  .ftc-row video:fullscreen {
+    object-fit: contain;
+    object-position: center;
+  }
   .cta {
     display: inline-flex;
     align-items: center;

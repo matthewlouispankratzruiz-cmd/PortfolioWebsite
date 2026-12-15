@@ -69,38 +69,48 @@ test("Kenergy pairs each season with its photo and results in order", async () =
       assert.ok(season.includes(value), `Missing ${value} for ${year}`);
   });
 });
-test("FTC credits three seasons of Oaxis programming separately from Team #28218’s award", async () => {
+test("FTC pairs both teams under one photo and keeps their credits separate", async () => {
   const page = await read("projects/ftc/index.html");
-  const [oaxis, award] = page.split("<aside");
-  assert.match(oaxis, /Oaxis .*#28217/);
-  assert.match(oaxis, /Chaffey High School/);
-  assert.match(
-    oaxis,
-    /Pink Robotics has provided the robot code for all three seasons/,
-  );
+  const teams = page.match(/<h1[^>]*>FTC teams<\/h1>(.*?)<\/header>/s)[1];
+  assert.equal(teams.match(/<img\b/g).length, 1);
+  assert.match(teams, /ftc-team\.webp.*Oaxis .*#28217.*Tyger Byte .*#28218/);
+  const [oaxis, tyger] = teams.match(/<section\b.*?<\/section>/gs);
+  assert.match(oaxis, /Pink Robotics.*all three seasons.*Chaffey High School/);
   assert.match(oaxis, /INTO THE DEEP.*DECODE.*BIOBUZZ/);
-  assert.match(
-    oaxis.replace(/<[^>]+>/g, ""),
-    /Lead engineer and programmer.*Matthew Pankratz-Ruiz/,
-  );
-  assert.match(oaxis, /Our engineering process/);
-  assert.doesNotMatch(oaxis, /Engineering notebook/);
-  assert.match(oaxis, /ftc-team\.webp/);
-  assert.match(oaxis, /href="\/projects\/curiosity-crew\/"/);
   assert.doesNotMatch(oaxis, /Outreach Award/);
-  assert.match(award, /Team #28218/);
-  assert.match(award, /second place in the Outreach Award category/);
-  assert.match(award, /lead coder and assistant engineer/);
-  assert.match(award, /wrote Team #28218’s FTC drive code/);
-  assert.match(award, /regional FTC Interleague Tournament/);
-});
-test("FTC shows the BIOBUZZ video and updated engineering photo", async () => {
-  const page = await read("projects/ftc/index.html");
+  assert.match(tyger, /drive code as lead coder and assistant engineer/);
   assert.match(
-    page,
-    /What’s new.*Entity identification.*2026–27 BIOBUZZ FTC season/,
+    tyger,
+    /second in the Outreach Award category at the regional FTC Interleague Tournament/,
   );
-  assert.match(page, /ftc-engineering\.webp.*Our engineering process/);
+});
+test("FTC features Matthew, engineering, the BIOBUZZ demo and outreach in order", async () => {
+  const page = await read("projects/ftc/index.html");
+  const sections = [
+    ...page
+      .split("</header>")
+      .at(-1)
+      .matchAll(/<section\b.*?<\/section>/gs),
+  ].map(([html]) => html);
+  assert.equal(sections.length, 4);
+  const [profile, engineering, demo, outreach] = sections;
+  assert.match(
+    profile,
+    /ftc-field\.webp.*Lead engineer and programmer.*Matthew Pankratz-Ruiz/,
+  );
+  assert.match(
+    engineering,
+    /ftc-engineering\.webp.*DECODE.*Engineering process/,
+  );
+  assert.match(
+    demo,
+    /<video.*What’s new.*BIOBUZZ 2026–27.*Entity identification/,
+  );
+  assert.match(
+    outreach,
+    /Beyond the field.*href="\/projects\/curiosity-crew\/"/,
+  );
+  assert.doesNotMatch(outreach, /<img|<video/);
   const player = page.match(/<video\b[^>]*>/)[0];
   assert.match(player, /controls=/);
   assert.match(player, /playsinline=/i);
