@@ -337,6 +337,120 @@ function FTC({ project }) {
   );
 }
 
+const entryUrl = (project, entry) => url(project) + entry.slug + "/";
+
+function Notebook({ project }) {
+  return (
+    <>
+      <header className="my-8">
+        <h1 className="display text-[clamp(1.75rem,9vw,6rem)]">
+          {project.title}
+        </h1>
+        <p className="lead mt-3">{project.summary}</p>
+      </header>
+      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {project.entries.map((entry) => (
+          <li
+            key={entry.slug}
+            className={entry.featured ? "sm:col-span-full" : ""}
+          >
+            <a
+              className={
+                "notebook-tile group" +
+                (entry.featured ? " sm:grid-cols-2 lg:grid-cols-3" : "")
+              }
+              href={entryUrl(project, entry)}
+            >
+              <div className="aspect-[16/10] overflow-hidden">
+                <img
+                  className="h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-105"
+                  style={{ objectPosition: entry.position }}
+                  src={artwork(entry)}
+                  alt=""
+                />
+              </div>
+              <div
+                className={
+                  "flex items-start justify-between gap-3 p-5" +
+                  (entry.featured
+                    ? " sm:self-center lg:col-span-2 sm:px-8"
+                    : "")
+                }
+              >
+                <div>
+                  <p className="eyebrow accent">{entry.kind}</p>
+                  <h2 className="display mt-2 text-balance text-xl leading-tight xl:text-2xl">
+                    {entry.title}
+                  </h2>
+                  {entry.featured && (
+                    <p className="mt-3 max-w-prose text-stone-300">
+                      {entry.intro}
+                    </p>
+                  )}
+                </div>
+                <span
+                  aria-hidden="true"
+                  className="accent text-2xl leading-none"
+                >
+                  ↗
+                </span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+function NotebookEntry({ project, entry, next }) {
+  return (
+    <Layout title={entry.title}>
+      <article className={shell + " py-10 md:py-16"}>
+        <a href={url(project)} className="eyebrow underline underline-offset-4">
+          ← {project.title}
+        </a>
+        <div className="my-8 grid items-center gap-7 md:grid-cols-2 md:gap-12">
+          <a href={artwork(entry)}>
+            <img
+              className="mx-auto max-h-[68vh] w-full object-contain"
+              src={artwork(entry)}
+              alt={entry.alt}
+            />
+          </a>
+          <div className="min-w-0">
+            <p className="eyebrow marker">{entry.kind}</p>
+            <h1 className="display my-5 text-balance text-[clamp(1.65rem,4vw,3.1rem)] [overflow-wrap:anywhere]">
+              {entry.title}
+            </h1>
+            <p className="lead">{entry.intro}</p>
+            {entry.notes && (
+              <p className="mt-4 leading-relaxed text-stone-300">
+                {entry.notes}
+              </p>
+            )}
+          </div>
+        </div>
+        <PhotoGrid photos={entry.photos} />
+        <nav
+          className="flex flex-wrap justify-between gap-5 border-t border-white/25 pt-6"
+          aria-label="Project navigation"
+        >
+          <a className="eyebrow hover:underline" href={url(project)}>
+            All {project.title} projects
+          </a>
+          <a
+            className="eyebrow accent hover:underline"
+            href={entryUrl(project, next)}
+          >
+            Next / {next.title} →
+          </a>
+        </nav>
+      </article>
+    </Layout>
+  );
+}
+
 function Detail({ p }) {
   return (
     <Layout title={p.title}>
@@ -352,6 +466,8 @@ function Detail({ p }) {
           <Kenergy project={p} />
         ) : p.slug === "ftc" ? (
           <FTC project={p} />
+        ) : p.entries ? (
+          <Notebook project={p} />
         ) : (
           <ProjectGallery p={p} />
         )}
@@ -384,23 +500,30 @@ function ProjectGallery({ p }) {
           {p.text}
         </p>
       </section>
-      <div className="mt-10 flex flex-wrap justify-center gap-5">
-        {p.photos.map((photo) => (
-          <a
-            className="min-w-0 max-w-full"
-            key={photo.image}
-            href={artwork(photo)}
-          >
-            <img
-              className="max-h-[34rem] max-w-full object-contain"
-              loading="lazy"
-              src={artwork(photo)}
-              alt={photo.alt}
-            />
-          </a>
-        ))}
-      </div>
+      <PhotoGrid photos={p.photos} />
     </>
+  );
+}
+
+function PhotoGrid({ photos }) {
+  if (!photos?.length) return null;
+  return (
+    <div className="my-10 flex flex-wrap justify-center gap-5">
+      {photos.map((photo) => (
+        <a
+          className="min-w-0 max-w-full"
+          key={photo.image}
+          href={artwork(photo)}
+        >
+          <img
+            className="max-h-[34rem] max-w-full object-contain"
+            loading="lazy"
+            src={artwork(photo)}
+            alt={photo.alt}
+          />
+        </a>
+      ))}
+    </div>
   );
 }
 async function emit(folder, element) {
@@ -457,8 +580,16 @@ await emit(
     </section>
   </Layout>,
 );
-for (const p of projects)
+for (const p of projects) {
   await emit("projects/" + p.slug + "/", <Detail p={p} />);
+  for (const [index, entry] of (p.entries ?? []).entries()) {
+    const next = p.entries[(index + 1) % p.entries.length];
+    await emit(
+      entryUrl(p, entry).slice(1),
+      <NotebookEntry project={p} entry={entry} next={next} />,
+    );
+  }
+}
 await writeFile(
   "dist/404.html",
   "<!doctype html>" +

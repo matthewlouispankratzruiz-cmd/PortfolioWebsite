@@ -1,3 +1,5 @@
+import { entries } from "./miscellaneous.js";
+
 export const projects = [
   {
     slug: "contour-atlas",
@@ -114,16 +116,10 @@ export const projects = [
     slug: "miscellaneous",
     title: "Miscellaneous",
     kind: "Project notebook",
-    summary: "Our costumes, workshops, and side projects.",
+    summary: "Our costumes, console mods, internship and trips to Open Sauce.",
     alt: "A person in a red space suit with a visor and an orange chest panel, standing with two others in costume.",
-    caption: "Space suit costume",
-    text: "We make time for projects outside the arena, too. Here we’re sharing a red space suit with an orange control panel and a look inside one of our group workshops.",
     image: "misc-costume.webp",
-    photos: [
-      {
-        image: "workshop.webp",
-        alt: "Workshop participants gathered around a table with craft materials.",
-      },
-    ],
+    photos: [],
+    entries,
   },
 ];

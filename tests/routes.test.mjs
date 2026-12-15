@@ -3,12 +3,15 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { projects } from "../src/projects.js";
 const read = (f) => readFile("dist/" + f, "utf8");
+const notebook = projects.find((p) => p.slug === "miscellaneous");
+const indexPath = "projects/miscellaneous/";
 test("Only external links open new tabs and suppress the referrer", async () => {
   const pages = [
     "index.html",
     "404.html",
     "donate/index.html",
     ...projects.map((p) => `projects/${p.slug}/index.html`),
+    ...notebook.entries.map((entry) => indexPath + entry.slug + "/index.html"),
   ];
   const site = new URL("https://pinkrobotics.tech");
   for (const page of pages) {
@@ -22,6 +25,29 @@ test("Only external links open new tabs and suppress the referrer", async () => 
         assert.match(tag, /target="_blank"/, page);
         assert.match(tag, /rel="noopener noreferrer"/, page);
       }
+    }
+  }
+});
+test("Miscellaneous links each illustrated tile to its own project and back", async () => {
+  const index = await read(indexPath + "index.html");
+  const tiles = index.match(/<a class="notebook-tile[^>]*>.*?<\/a>/gs);
+  assert.equal(tiles.length, 7);
+  assert.equal(new Set(notebook.entries.map((e) => e.slug)).size, 7);
+  for (const [i, entry] of notebook.entries.entries()) {
+    const path = indexPath + entry.slug + "/";
+    assert.ok(tiles[i].includes(`href="/${path}"`));
+    assert.ok(tiles[i].includes(`src="/images/${entry.image}"`));
+    assert.ok(tiles[i].includes(entry.title));
+    const detail = await read(path + "index.html");
+    assert.ok(detail.includes(`href="/${indexPath}"`));
+    assert.ok(detail.includes(`>${entry.title}</h1>`));
+    assert.ok(detail.includes(entry.intro));
+    const next = notebook.entries[(i + 1) % tiles.length];
+    assert.ok(detail.includes(`href="/${indexPath}${next.slug}/"`));
+    for (const photo of [entry, ...(entry.photos ?? [])]) {
+      assert.ok(detail.includes(`src="/images/${photo.image}"`));
+      assert.ok(detail.includes(photo.alt));
+      assert.ok((await readFile("dist/images/" + photo.image)).length);
     }
   }
 });

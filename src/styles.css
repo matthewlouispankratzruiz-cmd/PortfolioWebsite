@@ -239,6 +239,18 @@
     text-wrap: pretty;
     color: #f1eaf0;
   }
+  .notebook-tile {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    height: 100%;
+    background: #201b23;
+    border: 1px solid #ffffff24;
+  }
+  .notebook-tile:hover,
+  .notebook-tile:focus-visible {
+    border-color: var(--pink);
+    background: #2c202a;
+  }
   .ftc-row {
     display: grid;
     align-items: center;
