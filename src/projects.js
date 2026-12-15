@@ -52,32 +52,28 @@ export const projects = [
     summary: "From our workbench to the FIRST Tech Challenge field.",
     alt: "Team members gathered around a robot and laptop at a competition.",
     intro:
-      "We started Oaxis at Chaffey High School in Ontario, California, in January 2025. We joined the INTO THE DEEP season with a REV DUO starter robot. By the next season, the eight of us were designing and printing our own parts.",
-    roles:
-      "Matthew Pankratz-Ruiz served as our lead engineer and programmer, working alongside our driver to connect what we saw on the field with what we changed in the code.",
+      "Pink Robotics has provided the robot code for all three seasons we’ve competed as Oaxis, Chaffey High School’s FIRST Tech Challenge team.",
+    seasons:
+      "We started with INTO THE DEEP in 2024–25, returned for DECODE in 2025–26, and are now competing in BIOBUZZ for the 2026–27 season.",
     image: "ftc-team.webp",
     photos: [
       {
-        image: "ftc-pit.webp",
-        alt: "Close-up of a team member working on the robot in the pit.",
-        title: "Three ways to pick up a game piece",
-        description:
-          "Our first design depended on a human player to load the robot. That slowed us down, so we tried an elastic intake. It struggled to collect balls on the left side. For our third design, we added 3D-printed omni wheels to guide the balls onto a curved ramp.",
-        detail:
-          "Our 10-inch ramp was too big for our printer. We tested two pieces with a dovetail joint, then narrowed the ramp to 9 inches so we could print it in one piece.",
-      },
-      {
         image: "ftc-field.webp",
         alt: "Team 28217 robot beside a laptop near the playing field.",
-        title: "From the laptop to the field",
+        title: "Programming for competition",
         description:
-          "We programmed the robot to follow its own paths during the autonomous period. When our driver took over, we wanted the controls to feel like a familiar game controller. The left stick moved the robot across the field, and the right stick turned it.",
-        detail:
-          "One driving problem turned out to be a wheel we had installed backwards. We corrected it and calibrated each wheel individually. During matches, our driver and coach kept talking about positioning and how much time we had left.",
+          "Matthew wrote our autonomous routines so the robot could follow a path and score on its own. He built driver assists, fine-tuned the controls with our driver, and fixed bugs between matches based on what we saw on the field.",
+      },
+      {
+        image: "ftc-pit.webp",
+        alt: "Close-up of a team member working on the robot in the pit.",
+        title: "Our engineering process",
+        description:
+          "During DECODE, Matthew worked with our 3D designer on a ramp to guide game pieces into the robot. We tested how reliably the robot picked them up, revised the design, and tested again. Matthew updated the control code as the intake changed.",
       },
     ],
     outreach:
-      "At a school rally, our robot delivered the Homecoming Court results. Through Curiosity Crew, we also brought engineering workshops to the Ovitt Family Community Library in Ontario, where younger students explored 3D modeling, circuits, and coding.",
+      "Through Curiosity Crew, we shared coding, circuits, and 3D modeling with younger students at the Ovitt Family Community Library.",
     interleague:
       "Matthew Pankratz-Ruiz was lead coder and assistant engineer for the team, which earned second place in the Outreach Award category at the regional FTC Interleague Tournament.",
   },

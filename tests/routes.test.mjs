@@ -69,13 +69,22 @@ test("Kenergy pairs each season with its photo and results in order", async () =
       assert.ok(season.includes(value), `Missing ${value} for ${year}`);
   });
 });
-test("FTC distinguishes the Oaxis notebook from Team #28218’s regional award", async () => {
+test("FTC credits three seasons of Oaxis programming separately from Team #28218’s award", async () => {
   const page = await read("projects/ftc/index.html");
   const [oaxis, award] = page.split("<aside");
   assert.match(oaxis, /Oaxis .*#28217/);
   assert.match(oaxis, /Chaffey High School/);
-  assert.match(oaxis, /lead engineer and programmer/);
-  assert.match(oaxis, /Engineering notebook/);
+  assert.match(
+    oaxis,
+    /Pink Robotics has provided the robot code for all three seasons/,
+  );
+  assert.match(oaxis, /INTO THE DEEP.*DECODE.*BIOBUZZ/);
+  assert.match(
+    oaxis.replace(/<[^>]+>/g, ""),
+    /Lead engineer and programmer.*Matthew Pankratz-Ruiz/,
+  );
+  assert.match(oaxis, /Our engineering process/);
+  assert.doesNotMatch(oaxis, /Engineering notebook/);
   assert.match(oaxis, /ftc-team\.webp/);
   assert.match(oaxis, /href="\/projects\/curiosity-crew\/"/);
   assert.doesNotMatch(oaxis, /Outreach Award/);

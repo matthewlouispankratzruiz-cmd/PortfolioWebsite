@@ -266,16 +266,18 @@ function FTC({ project }) {
             Oaxis <span className="accent">#28217</span>
           </h1>
           <p className="lead mt-5">{project.intro}</p>
-          <p className="mt-4 leading-relaxed text-stone-300">{project.roles}</p>
+          <p className="mt-4 leading-relaxed text-stone-300">
+            {project.seasons}
+          </p>
         </div>
       </header>
       <section
         className="mt-12 border-y border-white/20 py-10"
-        aria-labelledby="notebook-title"
+        aria-labelledby="ftc-work-title"
       >
-        <p className="eyebrow accent">2025–26 season</p>
-        <h2 id="notebook-title" className="display mt-3 text-3xl sm:text-5xl">
-          Engineering notebook
+        <p className="eyebrow accent">Lead engineer and programmer</p>
+        <h2 id="ftc-work-title" className="display mt-3 text-3xl sm:text-5xl">
+          Matthew <span className="whitespace-nowrap">Pankratz-Ruiz</span>
         </h2>
         <div className="mt-8 grid gap-10 md:grid-cols-2">
           {project.photos.map((entry) => (
@@ -291,9 +293,6 @@ function FTC({ project }) {
               <h3 className="mt-5 text-2xl font-bold">{entry.title}</h3>
               <p className="mt-3 leading-relaxed text-stone-300">
                 {entry.description}
-              </p>
-              <p className="mt-3 leading-relaxed text-stone-300">
-                {entry.detail}
               </p>
             </div>
           ))}
