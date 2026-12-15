@@ -42,6 +42,9 @@ test("Miscellaneous links each illustrated tile to its own project and back", as
     assert.ok(detail.includes(`href="/${indexPath}"`));
     assert.ok(detail.includes(`>${entry.title}</h1>`));
     assert.ok(detail.includes(entry.intro));
+    for (const paragraph of entry.notes ?? []) {
+      assert.ok(detail.includes(">" + paragraph + "</p>"), entry.slug);
+    }
     const next = notebook.entries[(i + 1) % tiles.length];
     assert.ok(detail.includes(`href="/${indexPath}${next.slug}/"`));
     if (entry.video) {

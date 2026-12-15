@@ -116,7 +116,7 @@ export const projects = [
     slug: "miscellaneous",
     title: "Miscellaneous",
     kind: "Project notebook",
-    summary: "Our costumes, console mods, internship and trips to Open Sauce.",
+    summary: "My costumes, console mods, internship and trips to Open Sauce.",
     alt: "A person in a red space suit with a visor and an orange chest panel, standing with two others in costume.",
     image: "misc-costume.webp",
     photos: [],

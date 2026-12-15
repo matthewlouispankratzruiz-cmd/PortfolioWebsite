@@ -446,11 +446,14 @@ function NotebookEntry({ project, entry, next }) {
               {entry.title}
             </h1>
             <p className="lead">{entry.intro}</p>
-            {entry.notes && (
-              <p className="mt-4 leading-relaxed text-stone-300">
-                {entry.notes}
+            {entry.notes?.map((paragraph) => (
+              <p
+                key={paragraph}
+                className="mt-4 leading-relaxed text-stone-300"
+              >
+                {paragraph}
               </p>
-            )}
+            ))}
           </div>
         </div>
         <PhotoGrid photos={entry.photos} title={entry.galleryTitle} />

@@ -5,11 +5,15 @@ export const entries = [
     kind: "Costume",
     image: "misc-costume.webp",
     position: "center 6%",
-    alt: "Our red Discovery suit with a wraparound visor and orange chest panel.",
+    alt: "My red Discovery suit with a wraparound visor and orange chest panel.",
     intro:
-      "We built our own version of the red Discovery spacesuit from 2001: A Space Odyssey, right down to the orange control panel.",
-    notes:
-      "The helmet started as separate white pieces. We held them together with blue tape to check how the dome, visor opening and neck ring lined up. Once the shell was together, we gave it a gray base coat, then finished it in red with a wraparound visor.",
+      "“Can you just pick something from Amazon?” My parents knew that when I picked a Halloween costume from one of my favorite movies, another project was about to take over the house.",
+    notes: [
+      "I grew up watching classic films. When I started looking into how people made the costumes, I came across Adam Savage’s work. He inspired me to try building the red Discovery spacesuit from Stanley Kubrick’s 1968 film 2001: A Space Odyssey. I loved its intricate, retro design, but I had no idea how I was going to pull it off.",
+      "I found very little documentation on the suit, so I used film stills and photographs as my blueprints. I kept going back and forth between those images and my 3D models, checking everything from the curve of the helmet to the layout of the orange chest panel. Once I’d 3D printed the helmet pieces, I used blue tape to check how the dome, visor opening and neck ring fit together.",
+      "Even when I got the shape right, I could still see every layer the printer had laid down. To get the smooth finish I saw in the movie, I taught myself automotive bodywork techniques. I spent hours filling, sanding and priming the plastic before I could paint the helmet red.",
+      "I won my school’s costume contest that Halloween. After all those hours looking at the helmet in film stills, I finally got to look out through the visor.",
+    ],
     galleryTitle: "Building the helmet",
     photos: [
       {
@@ -36,9 +40,10 @@ export const entries = [
     image: "wii-remote.webp",
     position: "center 60%",
     alt: "A white Wii Remote held up against the lights at night.",
-    intro: "What if we could cast a spell with a Wii Remote?",
-    notes:
-      "A wand and a Wii Remote have a lot in common. You can point both at a target and give them a flick. That gesture is the starting point for our Harry Potter project.",
+    intro: "What if I could cast a spell with a Wii Remote?",
+    notes: [
+      "I started with a gesture that felt familiar from both Harry Potter and Wii games. I could point the remote at a target and flick my wrist just as I would with a wand.",
+    ],
   },
   {
     slug: "omuc-internship",
@@ -46,11 +51,13 @@ export const entries = [
     kind: "Internship",
     image: "omuc-engineering.webp",
     position: "center 75%",
-    alt: "Matthew presenting what we learned about engineering at Ontario Municipal Utilities Company.",
+    alt: "I’m presenting what I learned about engineering at Ontario Municipal Utilities Company.",
     intro:
-      "Our internship at Ontario Municipal Utilities Company took us from land development meetings to the cab of a backhoe.",
-    notes:
-      "We learned to estimate costs and evaluate proposals for capital improvement projects. We also sat in on meetings about how engineers prepare land for development. In planning, we worked with Excel, reviewed plans and saw how the city uses geographic information systems (GIS) to map its water and sewer needs.",
+      "In the summer of 2026, I spent six weeks working alongside engineers at Ontario Municipal Utilities Company.",
+    notes: [
+      "I worked with Excel, learned to read engineering plans and sat in on land development meetings. For capital improvement projects, I learned how to estimate costs and evaluate proposals.",
+      "One highlight was getting to work on the same sewer expansion project in the office and out in the field. I used the city’s geographic information system (GIS) to map backflow devices and grease interceptors. Later, I helped install and inspect the equipment I’d plotted on the map.",
+    ],
     galleryTitle: "Internship highlights",
     photos: [
       {
@@ -76,13 +83,15 @@ export const entries = [
     kind: "Robot drive test",
     image: "shelbytron-drive.webp",
     position: "center 56%",
-    alt: "Shelbytron, our small red robot, turning on a dark floor.",
+    alt: "Shelbytron, my small red robot, turning on a dark floor.",
     video: "/videos/shelbytron.mp4",
     captions: "/videos/shelbytron.vtt",
     intro:
-      "We filmed Shelbytron from above so you can follow each turn of the little red robot.",
-    notes:
-      "Watch the two black wheel openings as we turn in place. About halfway through the clip, Shelbytron heads across the floor, swings around and comes back toward the camera.",
+      "I put “Shelby” and “Tron” together to name my little red robot. This is Shelbytron’s drive test, filmed from above.",
+    notes: [
+      "For the first few seconds, I keep Shelbytron on the same patch of floor while I turn it around. From this angle, I can follow the two black openings on either side of the red shell and see exactly how far the robot turns.",
+      "About halfway through the clip, I take Shelbytron across the room. The camera swings up just in time to catch the turn at the far end. On the way back, the sound rises in pitch as the robot passes right under the camera. The whole trip takes just a few seconds.",
+    ],
   },
   {
     slug: "gamecube-controller-mods",
@@ -91,9 +100,10 @@ export const entries = [
     image: "gamecube.svg",
     alt: "Illustration of a purple GameCube controller with a yellow C stick.",
     intro:
-      "How much can a small change to a controller affect the way a game feels?",
-    notes:
-      "On a GameCube controller, you can feel the difference between the two sticks without looking down. The wide gray stick fits under your left thumb. The yellow C stick is much smaller. Even the shape of a stick cap changes how your thumb grips it.",
+      "How much can I change the feel of a game by changing the controller?",
+    notes: [
+      "I can tell the two sticks on a GameCube controller apart without looking down. The wide gray stick sits under my left thumb, and the little yellow C stick sits under my right. Even a small change to the shape of a stick cap changes how I grip it.",
+    ],
   },
   {
     slug: "game-boy-advance",
@@ -101,9 +111,10 @@ export const entries = [
     kind: "Handheld mods",
     image: "game-boy.svg",
     alt: "Illustration of a pink Game Boy Advance.",
-    intro: "For this handheld project, we took on the Game Boy Advance.",
-    notes:
-      "On a GameCube, the controller and the console are separate. Here the screen, controls, batteries and circuit board all share a single shell. A change to one part has to leave room for the others.",
+    intro: "For my handheld project, I took on the Game Boy Advance.",
+    notes: [
+      "When I work on a GameCube controller, I can leave the console alone. With the Game Boy Advance, I have to fit the screen, controls, batteries and circuit board inside a single shell. Every change I make has to leave room for the other parts.",
+    ],
   },
   {
     slug: "open-sauce-trips",
@@ -113,7 +124,7 @@ export const entries = [
     image: "open-sauce.svg",
     alt: "Illustration of a camera with a pink lens and a flash.",
     intro:
-      "We took our camera to Open Sauce to see what other makers were building.",
+      "I took my camera to Open Sauce to see what other makers were building.",
     photos: [],
   },
 ];
