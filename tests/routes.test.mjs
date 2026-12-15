@@ -44,9 +44,31 @@ test("Miscellaneous links each illustrated tile to its own project and back", as
     assert.ok(detail.includes(entry.intro));
     const next = notebook.entries[(i + 1) % tiles.length];
     assert.ok(detail.includes(`href="/${indexPath}${next.slug}/"`));
-    for (const photo of [entry, ...(entry.photos ?? [])]) {
+    if (entry.video) {
+      const player = detail.match(/<video\b[^>]*>/)[0];
+      assert.ok(player.includes(`poster="/images/${entry.image}"`));
+      assert.ok(player.includes(`src="${entry.video}"`));
+      assert.ok(player.includes(entry.alt));
+      assert.match(player, /controls=/);
+      assert.match(player, /playsinline=/i);
+      assert.doesNotMatch(player, /autoplay/i);
+      assert.ok(detail.includes(`src="${entry.captions}"`));
+      assert.match(await read(entry.captions.slice(1)), /^WEBVTT/);
+      assert.equal(
+        (await readFile("dist" + entry.video)).toString("ascii", 4, 8),
+        "ftyp",
+      );
+      assert.ok((await readFile("dist/images/" + entry.image)).length);
+    }
+    if (entry.galleryTitle) assert.ok(detail.includes(entry.galleryTitle));
+    const photos = entry.video ? [] : [entry];
+    for (const photo of [...photos, ...(entry.photos ?? [])]) {
       assert.ok(detail.includes(`src="/images/${photo.image}"`));
       assert.ok(detail.includes(photo.alt));
+      if (photo.caption) {
+        assert.ok(detail.includes(photo.caption));
+        assert.ok(detail.includes(`href="/images/${photo.image}"`));
+      }
       assert.ok((await readFile("dist/images/" + photo.image)).length);
     }
   }

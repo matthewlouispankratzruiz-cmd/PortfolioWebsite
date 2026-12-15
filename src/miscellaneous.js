@@ -7,9 +7,27 @@ export const entries = [
     position: "center 6%",
     alt: "Our red Discovery suit with a wraparound visor and orange chest panel.",
     intro:
-      "We brought the red spacesuit from 2001: A Space Odyssey down to Earth.",
+      "We built our own version of the red Discovery spacesuit from 2001: A Space Odyssey, right down to the orange control panel.",
     notes:
-      "The helmet and chest panel give the suit its silhouette. Look closer at the orange box and you can see two vertical controls, a square grille and a round vent. The black straps meet just below the panel.",
+      "The helmet started as separate white pieces. We held them together with blue tape to check how the dome, visor opening and neck ring lined up. Once the shell was together, we gave it a gray base coat, then finished it in red with a wraparound visor.",
+    galleryTitle: "Building the helmet",
+    photos: [
+      {
+        image: "discovery-fit.webp",
+        alt: "White helmet sections held together with strips of blue tape.",
+        caption: "Checking the fit",
+      },
+      {
+        image: "discovery-shell.webp",
+        alt: "The gray helmet shell on a stand with the visor opening exposed.",
+        caption: "Ready for red",
+      },
+      {
+        image: "discovery-costumes.webp",
+        alt: "The finished red suit in the middle of a group in costume.",
+        caption: "The suit in action",
+      },
+    ],
   },
   {
     slug: "harry-potter-wii-remote",
@@ -26,21 +44,45 @@ export const entries = [
     slug: "omuc-internship",
     title: "Ontario Municipal Utilities Company Internship",
     kind: "Internship",
-    image: "utilities.svg",
-    alt: "Illustration of a water tower against the mountains at sunset.",
+    image: "omuc-engineering.webp",
+    position: "center 75%",
+    alt: "Matthew presenting what we learned about engineering at Ontario Municipal Utilities Company.",
     intro:
-      "Our internship took us to Ontario Municipal Utilities Company in Ontario, California.",
+      "Our internship at Ontario Municipal Utilities Company took us from land development meetings to the cab of a backhoe.",
     notes:
-      "Think about the last time you filled a water bottle. The tap is the part you see. Behind it is a network of pumps, storage tanks and pipes that carries water across the city.",
+      "We learned to estimate costs and evaluate proposals for capital improvement projects. We also sat in on meetings about how engineers prepare land for development. In planning, we worked with Excel, reviewed plans and saw how the city uses geographic information systems (GIS) to map its water and sewer needs.",
+    galleryTitle: "Internship highlights",
+    photos: [
+      {
+        image: "omuc-backhoe.webp",
+        alt: "A view into the cab of a yellow backhoe from the equipment yard.",
+        caption: "Inside the backhoe",
+      },
+      {
+        image: "omuc-truck.webp",
+        alt: "A utility truck and hose set up beside an open manhole on a residential street.",
+        caption: "Utility work in the field",
+      },
+      {
+        image: "omuc-certificates.webp",
+        alt: "Two interns holding their certificates with members of the utilities team.",
+        caption: "With the OMUC team",
+      },
+    ],
   },
   {
     slug: "shelbytron",
     title: "Shelbytron",
-    kind: "Side project",
-    image: "shelbytron.svg",
-    alt: "A pink letter S drawn as a circuit trace.",
+    kind: "Robot drive test",
+    image: "shelbytron-drive.webp",
+    position: "center 56%",
+    alt: "Shelbytron, our small red robot, turning on a dark floor.",
+    video: "/videos/shelbytron.mp4",
+    captions: "/videos/shelbytron.vtt",
     intro:
-      "We put “Shelby” and “Tron” together to name this project Shelbytron.",
+      "We filmed Shelbytron from above so you can follow each turn of the little red robot.",
+    notes:
+      "Watch the two black wheel openings as we turn in place. About halfway through the clip, Shelbytron heads across the floor, swings around and comes back toward the camera.",
   },
   {
     slug: "gamecube-controller-mods",

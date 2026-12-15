@@ -411,13 +411,35 @@ function NotebookEntry({ project, entry, next }) {
           ← {project.title}
         </a>
         <div className="my-8 grid items-center gap-7 md:grid-cols-2 md:gap-12">
-          <a href={artwork(entry)}>
-            <img
-              className="mx-auto max-h-[68vh] w-full object-contain"
-              src={artwork(entry)}
-              alt={entry.alt}
-            />
-          </a>
+          {entry.video ? (
+            <video
+              className="mx-auto w-[min(100%,38.25svh,22.5rem)]"
+              width="720"
+              height="1280"
+              controls
+              playsInline
+              preload="metadata"
+              poster={artwork(entry)}
+              src={entry.video}
+              aria-label={entry.alt}
+            >
+              <track
+                kind="captions"
+                src={entry.captions}
+                srcLang="en"
+                label="English"
+              />
+              <a href={entry.video}>Watch the drive test</a>
+            </video>
+          ) : (
+            <a href={artwork(entry)}>
+              <img
+                className="mx-auto max-h-[68vh] w-full object-contain"
+                src={artwork(entry)}
+                alt={entry.alt}
+              />
+            </a>
+          )}
           <div className="min-w-0">
             <p className="eyebrow marker">{entry.kind}</p>
             <h1 className="display my-5 text-balance text-[clamp(1.65rem,4vw,3.1rem)] [overflow-wrap:anywhere]">
@@ -431,7 +453,7 @@ function NotebookEntry({ project, entry, next }) {
             )}
           </div>
         </div>
-        <PhotoGrid photos={entry.photos} />
+        <PhotoGrid photos={entry.photos} title={entry.galleryTitle} />
         <nav
           className="flex flex-wrap justify-between gap-5 border-t border-white/25 pt-6"
           aria-label="Project navigation"
@@ -505,24 +527,49 @@ function ProjectGallery({ p }) {
   );
 }
 
-function PhotoGrid({ photos }) {
+function PhotoGrid({ photos, title }) {
   if (!photos?.length) return null;
   return (
-    <div className="my-10 flex flex-wrap justify-center gap-5">
-      {photos.map((photo) => (
-        <a
-          className="min-w-0 max-w-full"
-          key={photo.image}
-          href={artwork(photo)}
-        >
-          <img
-            className="max-h-[34rem] max-w-full object-contain"
-            loading="lazy"
-            src={artwork(photo)}
-            alt={photo.alt}
-          />
-        </a>
-      ))}
+    <div className="my-10">
+      {title && (
+        <h2 className="display mb-6 border-t border-white/25 pt-8 text-3xl">
+          {title}
+        </h2>
+      )}
+      <div
+        className={
+          photos.length > 1
+            ? "grid gap-6 sm:grid-cols-3"
+            : "flex justify-center"
+        }
+      >
+        {photos.map((photo) => (
+          <a
+            className="group min-w-0 max-w-full"
+            key={photo.image}
+            href={artwork(photo)}
+          >
+            <img
+              className={
+                photos.length > 1
+                  ? "aspect-square w-full object-cover group-hover:brightness-110"
+                  : "max-h-[34rem] max-w-full object-contain"
+              }
+              loading="lazy"
+              src={artwork(photo)}
+              alt={photo.alt}
+            />
+            {photo.caption && (
+              <span className="eyebrow mt-3 flex justify-between gap-2 group-hover:text-[var(--pink)]">
+                {photo.caption}
+                <span className="accent" aria-hidden="true">
+                  ↗
+                </span>
+              </span>
+            )}
+          </a>
+        ))}
+      </div>
     </div>
   );
 }

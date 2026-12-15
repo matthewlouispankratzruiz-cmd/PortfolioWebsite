@@ -41,6 +41,7 @@ createServer(async (req, res) => {
           ".webp": "image/webp",
           ".js": "text/javascript; charset=utf-8",
           ".svg": "image/svg+xml",
+          ".vtt": "text/vtt; charset=utf-8",
           ".css": "text/css",
         }[extname(file)] || "application/octet-stream",
     });
