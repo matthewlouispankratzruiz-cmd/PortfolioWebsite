@@ -41,7 +41,18 @@ test("Miscellaneous links each illustrated tile to its own project and back", as
     const detail = await read(path + "index.html");
     assert.ok(detail.includes(`href="/${indexPath}"`));
     assert.ok(detail.includes(`>${entry.title}</h1>`));
-    assert.ok(detail.includes(entry.intro));
+    const comingSoon = [
+      "gamecube-controller-mods",
+      "game-boy-advance",
+      "open-sauce-trips",
+    ].includes(entry.slug);
+    assert.equal(tiles[i].includes("Coming soon"), comingSoon, entry.slug);
+    assert.equal(detail.includes("Coming soon"), comingSoon, entry.slug);
+    if (!comingSoon) assert.ok(detail.includes(entry.intro));
+    for (const step of entry.steps ?? []) {
+      assert.ok(detail.includes(">" + step.title + "</h2>"), entry.slug);
+      assert.ok(detail.includes(">" + step.text + "</p>"), entry.slug);
+    }
     for (const paragraph of entry.notes ?? []) {
       assert.ok(detail.includes(">" + paragraph + "</p>"), entry.slug);
     }

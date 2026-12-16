@@ -55,9 +55,21 @@ export const entries = [
     video: "/videos/wii-remote.mp4",
     poster: "wii-remote-demo.webp",
     captions: "/videos/wii-remote.vtt",
-    intro: "What if I could cast a spell with a Wii Remote?",
-    notes: [
-      "I started with a gesture that felt familiar from both Harry Potter and Wii games. I could point the remote at a target and flick my wrist just as I would with a wand.",
+    intro:
+      "The night before my trip to Universal Studios Florida, I had a Wii Remote with a broken shell and a slightly ridiculous idea. Could I use it to cast spells?",
+    steps: [
+      {
+        title: "Designing the Circuit",
+        text: "I wanted a cheaper way to try the interactive spells at The Wizarding World of Harry Potter. I designed a simple circuit around an infrared LED. The idea was to give the park’s sensors a point of infrared light to follow as I moved the remote.",
+      },
+      {
+        title: "Wiring the A Button",
+        text: "I rewired the Wii Remote so pressing the A button turned on the LED. That way, I could switch on the light with my thumb and wave the remote like a wand without changing my grip.",
+      },
+      {
+        title: "Casting a Spell",
+        text: "At the park, I pointed the remote at a shop window, pressed A and gave it a flick. The display lit up! I’d spent less than I would have on an interactive wand, and I got to cast a spell with a Wii Remote.",
+      },
     ],
   },
   {
@@ -115,11 +127,7 @@ export const entries = [
     kind: "Controller mods",
     image: "gamecube.svg",
     alt: "Illustration of a purple GameCube controller with a yellow C stick.",
-    intro:
-      "How much can I change the feel of a game by changing the controller?",
-    notes: [
-      "I can tell the two sticks on a GameCube controller apart without looking down. The wide gray stick sits under my left thumb, and the little yellow C stick sits under my right. Even a small change to the shape of a stick cap changes how I grip it.",
-    ],
+    comingSoon: true,
   },
   {
     slug: "game-boy-advance",
@@ -127,10 +135,7 @@ export const entries = [
     kind: "Handheld mods",
     image: "game-boy.svg",
     alt: "Illustration of a pink Game Boy Advance.",
-    intro: "For my handheld project, I took on the Game Boy Advance.",
-    notes: [
-      "When I work on a GameCube controller, I can leave the console alone. With the Game Boy Advance, I have to fit the screen, controls, batteries and circuit board inside a single shell. Every change I make has to leave room for the other parts.",
-    ],
+    comingSoon: true,
   },
   {
     slug: "open-sauce-trips",
@@ -139,8 +144,6 @@ export const entries = [
     featured: true,
     image: "open-sauce.svg",
     alt: "Illustration of a camera with a pink lens and a flash.",
-    intro:
-      "I took my camera to Open Sauce to see what other makers were building.",
-    photos: [],
+    comingSoon: true,
   },
 ];

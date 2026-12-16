@@ -378,11 +378,13 @@ function Notebook({ project }) {
                 }
               >
                 <div>
-                  <p className="eyebrow accent">{entry.kind}</p>
+                  <p className="eyebrow accent">
+                    {entry.comingSoon ? "Coming soon" : entry.kind}
+                  </p>
                   <h2 className="display mt-2 text-balance text-xl leading-tight xl:text-2xl">
                     {entry.title}
                   </h2>
-                  {entry.featured && (
+                  {entry.featured && entry.intro && (
                     <p className="mt-3 max-w-prose text-stone-300">
                       {entry.intro}
                     </p>
@@ -449,7 +451,11 @@ function NotebookEntry({ project, entry, next }) {
             <h1 className="display my-5 text-balance text-[clamp(1.65rem,4vw,3.1rem)] [overflow-wrap:anywhere]">
               {entry.title}
             </h1>
-            <p className="lead">{entry.intro}</p>
+            {entry.comingSoon ? (
+              <p className="accent text-xl font-bold">Coming soon</p>
+            ) : (
+              <p className="lead">{entry.intro}</p>
+            )}
             {entry.steps?.map((step) => (
               <section key={step.title} className="mt-6">
                 <h2 className="accent text-lg font-bold">{step.title}</h2>
