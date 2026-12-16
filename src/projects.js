@@ -101,9 +101,9 @@ export const projects = [
     title: "Curiosity Crew",
     kind: "Community outreach",
     summary:
-      "Matthew Pankratz-Ruiz led our three free engineering workshops for kids at Ontario City Library.",
+      "We partnered with Ontario City Library to offer three free engineering workshops for kids.",
     alt: "Children and volunteers working on tabletop catapults at an outdoor activity table.",
-    text: "We knew how hard it was to find affordable engineering programs in Ontario. In early 2026, Matthew and his robotics teacher reached out to the library. We launched Curiosity Crew in partnership with the library so kids could try the same skills we use on our robotics team.",
+    text: "We knew how hard it was to find affordable engineering programs in Ontario. In early 2026, we started Curiosity Crew so kids could try the same skills we use on our robotics team.",
     image: "crew-outdoors.webp",
     photos: [
       {
@@ -111,27 +111,27 @@ export const projects = [
         alt: "Two team members introducing the engineering design process to a classroom of children.",
         title: "Catapult lab",
         description:
-          "Matthew introduced the engineering design process with a catapult lab. Kids built their own catapults from recycled cardboard and tested their designs. We compared the results together. What worked, and what would we change before the next test?",
+          "We introduced the engineering design process with a catapult lab. Kids built their own catapults from recycled cardboard and tested their designs. We compared the results together. What worked, and what would we change before the next test?",
       },
       {
         image: "crew-model.webp",
         alt: "Matthew holding up a yellow and purple robot during a demonstration.",
         title: "3D modeling",
         description:
-          "Next, we moved from cardboard to the computer. Matthew showed the kids how to build a 3D model out of simple shapes. Turning the model around let them check how the pieces fit together and spot things they couldn’t see from the front.",
+          "Next, we moved from cardboard to the computer. We showed the kids how to build a 3D model out of simple shapes. Turning the model around let them check how the pieces fit together and spot things they couldn’t see from the front.",
       },
       {
         image: "crew-team.webp",
         alt: "Three Curiosity Crew mentors beside a wired project at a workshop table.",
         title: "Coding and circuits",
         description:
-          "Matthew led our final workshop on programming and basic circuitry. We helped the kids follow a program one instruction at a time and trace the path electricity takes through a circuit.",
+          "Our final workshop paired programming with basic circuitry. We helped the kids follow a program one instruction at a time and trace the path electricity takes through a circuit.",
       },
     ],
     fair: {
       image: "crew-booth.webp",
       alt: "Kenergy and our trophies beside the Oaxis team display at MakerCon.",
-      text: "Our catapult lab caught the attention of the City of Ontario. At the city’s invitation, Matthew led an hour-long class on the engineering process at MakerCon, the library’s STEAM fair.",
+      text: "Our catapult lab caught the attention of the City of Ontario. At the city’s invitation, we taught an hour-long class on the engineering process at MakerCon, the library’s STEAM fair.",
       video: "/videos/crew-bee.mp4",
       poster: "/images/crew-bee.webp",
       captions: "/videos/crew-bee.vtt",

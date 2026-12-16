@@ -211,10 +211,8 @@ test("Curiosity Crew covers three library workshops and the Bee at MakerCon", as
     /Ontario City Library.*Catapult lab.*3D modeling.*Coding and circuits.*MakerCon/s,
   );
   assert.equal(html.match(/Workshop 0\d/g)?.length, 3);
-  assert.match(
-    html,
-    /Matthew Pankratz-Ruiz led our three free engineering workshops/,
-  );
+  assert.match(html, /We partnered with Ontario City Library/);
+  assert.doesNotMatch(html, /Matthew(?: Pankratz-Ruiz)? led/);
   assert.match(html, /based the Bee on the Minecraft bee/);
   const { fair } = projects.find((p) => p.slug === "curiosity-crew");
   for (const path of [
