@@ -1,18 +1,30 @@
 export const entries = [
   {
     slug: "discovery-suit",
-    title: "2001: A Space Odyssey Discovery Suit",
+    title: "2001: A Space Odyssey — Discovery Suit",
     kind: "Costume",
     image: "misc-costume.webp",
     position: "center 6%",
     alt: "My red Discovery suit with a wraparound visor and orange chest panel.",
     intro:
-      "For Halloween, I built a wearable replica of the red Discovery spacesuit from Stanley Kubrick’s 1968 film 2001: A Space Odyssey.",
-    notes: [
-      "I grew up watching classic films, and Adam Savage’s work as a prop maker inspired me to use my 3D modeling skills to recreate one of my favorite costumes. I especially wanted to get the wraparound visor and the bright orange control panel right.",
-      "I found very little documentation on the original costume, so I worked out the proportions from film stills and photographs. I compared my models with the suit from different angles, adjusting the curve of the helmet and the placement of each control on the chest panel.",
-      "Once I printed the helmet in sections, I taped the pieces together to check the fit. The shape was there, but the ridges from the 3D printer showed up all over the dome. I taught myself automotive bodywork techniques to get that smooth, glossy finish. I filled the seams, sanded the plastic and applied primer until I could no longer see where one piece ended and the next began.",
-      "I painted the helmet red, fitted the visor and put the whole suit together. That year, I won my school’s costume contest with the finished replica.",
+      "Inspired by Stanley Kubrick’s 1968 film 2001: A Space Odyssey and the replica work of Adam Savage, I set out to create a screen-accurate, wearable replica of the red Discovery spacesuit.",
+    steps: [
+      {
+        title: "Research and 3D Modeling",
+        text: "I began by collecting reference photographs and film stills. With limited documentation available, I used these images to determine the proportions of each component. I then created 3D models of the helmet, chest control panel, and various accessories, repeatedly comparing them to the original design.",
+      },
+      {
+        title: "3D Printing and Assembly",
+        text: "Once the models were complete, I 3D printed the individual components. I temporarily assembled the helmet using painter’s tape to check alignment, proportions, and fit before permanently joining the pieces.",
+      },
+      {
+        title: "Surface Preparation and Painting",
+        text: "To eliminate visible print lines and seams, I taught myself automotive bodywork techniques. I applied filler, sanded the surfaces, and added multiple coats of primer, repeating the process until I achieved a smooth finish. I then painted each component to match its appearance in the film.",
+      },
+      {
+        title: "Final Assembly",
+        text: "I installed the wraparound visor, assembled the orange chest control panel, and integrated the printed components into the red suit. The completed replica was fully wearable and won my school’s Halloween costume contest.",
+      },
     ],
     galleryTitle: "Building the helmet",
     photos: [

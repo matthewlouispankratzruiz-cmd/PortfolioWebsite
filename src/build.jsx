@@ -434,7 +434,11 @@ function NotebookEntry({ project, entry, next }) {
           ) : (
             <a href={artwork(entry)}>
               <img
-                className="mx-auto max-h-[68vh] w-full object-contain"
+                className={
+                  entry.steps
+                    ? "mx-auto max-h-[68vh] w-full object-contain md:max-h-[52rem]"
+                    : "mx-auto max-h-[68vh] w-full object-contain"
+                }
                 src={artwork(entry)}
                 alt={entry.alt}
               />
@@ -446,6 +450,14 @@ function NotebookEntry({ project, entry, next }) {
               {entry.title}
             </h1>
             <p className="lead">{entry.intro}</p>
+            {entry.steps?.map((step) => (
+              <section key={step.title} className="mt-6">
+                <h2 className="accent text-lg font-bold">{step.title}</h2>
+                <p className="mt-1 leading-relaxed text-stone-300">
+                  {step.text}
+                </p>
+              </section>
+            ))}
             {entry.notes?.map((paragraph) => (
               <p
                 key={paragraph}

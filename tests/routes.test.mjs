@@ -76,6 +76,20 @@ test("Miscellaneous links each illustrated tile to its own project and back", as
     }
   }
 });
+test("Discovery suit presents the four build stages before the helmet gallery", async () => {
+  const page = await read(indexPath + "discovery-suit/index.html");
+  const headings = [...page.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(
+    (match) => match[1],
+  );
+  assert.deepEqual(headings, [
+    "Research and 3D Modeling",
+    "3D Printing and Assembly",
+    "Surface Preparation and Painting",
+    "Final Assembly",
+    "Building the helmet",
+  ]);
+  assert.ok(page.includes("won my school’s Halloween costume contest."));
+});
 test("Home uses Kenergy as the title and describes the battle bot below it", async () => {
   const home = await read("index.html");
   assert.ok(home.includes("<title>Kenergy · Pink Robotics</title>"));
