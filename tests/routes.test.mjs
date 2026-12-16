@@ -204,6 +204,34 @@ test("FTC features Matthew, engineering, the BIOBUZZ demo and outreach in order"
   const poster = await readFile("dist" + update.poster);
   assert.equal(poster.toString("ascii", 8, 12), "WEBP");
 });
+test("Curiosity Crew covers three library workshops and the Bee at MakerCon", async () => {
+  const html = await read("projects/curiosity-crew/index.html");
+  assert.match(
+    html,
+    /Ontario City Library.*Catapult lab.*3D modeling.*Coding and circuits.*MakerCon/s,
+  );
+  assert.equal(html.match(/Workshop 0\d/g)?.length, 3);
+  const { fair } = projects.find((p) => p.slug === "curiosity-crew");
+  for (const path of [
+    "/images/ontario-city-library.webp",
+    "/images/" + fair.image,
+    fair.poster,
+  ]) {
+    assert.ok(html.includes(path));
+    assert.equal(
+      (await readFile("dist" + path)).toString("ascii", 8, 12),
+      "WEBP",
+    );
+  }
+  assert.ok(html.includes(fair.alt));
+  assert.match(html, /<video[^>]*controls=[^>]*>.*?<track kind="captions"/s);
+  assert.ok(html.includes(fair.video) && html.includes(fair.captions));
+  assert.equal(
+    (await readFile("dist" + fair.video)).toString("ascii", 4, 8),
+    "ftyp",
+  );
+  assert.match(await read(fair.captions.slice(1)), /^WEBVTT/);
+});
 for (const p of projects)
   test("home card and detail page for " + p.slug, async () => {
     const home = await read("index.html");

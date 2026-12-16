@@ -512,38 +512,126 @@ function Detail({ p }) {
         ) : p.entries ? (
           <Notebook project={p} />
         ) : (
-          <ProjectGallery p={p} />
+          <CuriosityCrew project={p} />
         )}
       </article>
     </Layout>
   );
 }
 
-function ProjectGallery({ p }) {
+function CuriosityCrew({ project }) {
+  const { fair } = project;
+  const row =
+    "grid items-center gap-6 py-8 md:grid-cols-[47%_1fr] md:gap-x-[5%] lg:py-10";
+  const heading = "display my-4 text-[clamp(1.9rem,3.6vw,3rem)]";
   return (
     <>
-      <div className="my-8">
-        <p className="eyebrow accent">{p.kind}</p>
-        <h1 className="display mt-3 text-6xl md:text-8xl">{p.title}</h1>
-        <p className="mt-3 text-xl text-stone-300">{p.summary}</p>
+      <header className="mt-8">
+        <p className="eyebrow marker">{project.kind}</p>
+        <h1 className="display mt-4 text-[clamp(2.75rem,8vw,6rem)]">
+          {project.title}
+        </h1>
+        <div className={row}>
+          <a href={artwork(project)}>
+            <img
+              className="aspect-[4/3] w-full object-cover"
+              src={artwork(project)}
+              alt={project.alt}
+            />
+          </a>
+          <div>
+            <div className="flex items-center gap-4 lg:gap-6">
+              <ExternalLink
+                className="w-20 shrink-0 lg:w-24"
+                href="https://www.ontarioca.gov/CommunityLife/library"
+              >
+                <img
+                  width="496"
+                  height="456"
+                  src="/images/ontario-city-library.webp"
+                  alt="Ontario City Library"
+                />
+              </ExternalLink>
+              <p className="text-lg font-bold leading-snug lg:text-2xl">
+                {project.summary}
+              </p>
+            </div>
+            <p className="lead mt-5">{project.text}</p>
+          </div>
+        </div>
+      </header>
+      <div className="divide-y divide-white/25 border-y border-white/25">
+        {project.photos.map((workshop, index) => (
+          <section className={row} key={workshop.image}>
+            <a href={artwork(workshop)}>
+              <img
+                className="aspect-[3/2] w-full object-cover object-[center_30%] md:aspect-[16/10]"
+                src={artwork(workshop)}
+                alt={workshop.alt}
+                loading="lazy"
+              />
+            </a>
+            <div>
+              <p className="eyebrow marker">Workshop 0{index + 1}</p>
+              <h2 className={heading}>{workshop.title}</h2>
+              <p className="lead">{workshop.description}</p>
+            </div>
+          </section>
+        ))}
       </div>
-      <figure>
-        <img
-          className="w-full max-h-[75vh] object-contain bg-black/40"
-          src={artwork(p)}
-          alt={p.alt}
-        />
-        <figcaption className="mt-3 eyebrow text-stone-400">
-          {p.caption}
-        </figcaption>
-      </figure>
-      <section className="mt-9 grid gap-5 border-t border-white/25 pt-6 md:grid-cols-3">
-        <h2 className="display text-3xl">Project notes</h2>
-        <p className="max-w-prose leading-relaxed text-stone-300 md:col-span-2">
-          {p.text}
-        </p>
+      <section className={row}>
+        <div className="grid grid-cols-[1.65fr_1fr] items-stretch gap-2 md:gap-3">
+          <a className="relative" href={artwork(fair)}>
+            <img
+              className="absolute inset-0 h-full w-full object-cover"
+              src={artwork(fair)}
+              alt={fair.alt}
+              loading="lazy"
+            />
+          </a>
+          <video
+            className="w-full"
+            controls
+            playsInline
+            preload="none"
+            width="480"
+            height="854"
+            aria-label="The Bee driving through MakerCon"
+            poster={fair.poster}
+            src={fair.video}
+          >
+            <track
+              kind="captions"
+              srcLang="en"
+              label="English"
+              src={fair.captions}
+            />
+          </video>
+        </div>
+        <div>
+          <p className="eyebrow marker">Maker Faire</p>
+          <h2 className={heading}>MakerCon</h2>
+          <p className="lead">{fair.text}</p>
+          <p className="lead mt-4">
+            At our booth, we introduced families to{" "}
+            <a
+              className="accent underline underline-offset-4"
+              href="/projects/contour-atlas/"
+            >
+              Kenergy
+            </a>
+            , our one-pound competition robot, and the Bee, our outreach robot.
+            With its yellow stripes and pixelated wings, the Bee was easy to
+            spot as we drove it around the plaza.
+          </p>
+          <a
+            className="eyebrow accent mt-5 inline-block underline underline-offset-4"
+            href={fair.video}
+          >
+            View full-size Bee video (0:17)
+          </a>
+        </div>
       </section>
-      <PhotoGrid photos={p.photos} />
     </>
   );
 }
