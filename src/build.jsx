@@ -621,8 +621,8 @@ function CuriosityCrew({ project }) {
               Kenergy
             </a>
             , our one-pound competition robot, and the Bee, our outreach robot.
-            With its yellow stripes and pixelated wings, the Bee was easy to
-            spot as we drove it around the plaza.
+            We based the Bee on the Minecraft bee, right down to its blocky body
+            and pixelated wings.
           </p>
           <a
             className="eyebrow accent mt-5 inline-block underline underline-offset-4"
