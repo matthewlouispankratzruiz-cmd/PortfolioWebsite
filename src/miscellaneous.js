@@ -3,9 +3,9 @@ export const entries = [
     slug: "discovery-suit",
     title: "2001: A Space Odyssey — Discovery Suit",
     kind: "Costume",
-    image: "misc-costume.webp",
-    position: "center 6%",
-    alt: "My red Discovery suit with a wraparound visor and orange chest panel.",
+    image: "discovery-suit.webp",
+    position: "center 23%",
+    alt: "I’m wearing my red Discovery suit with a wraparound visor and orange chest panel in front of a glass display case.",
     intro:
       "Inspired by Stanley Kubrick’s 1968 film 2001: A Space Odyssey and the replica work of Adam Savage, I set out to create a screen-accurate, wearable replica of the red Discovery spacesuit.",
     steps: [
@@ -51,7 +51,10 @@ export const entries = [
     kind: "Controller project",
     image: "wii-remote.webp",
     position: "center 60%",
-    alt: "A white Wii Remote held up against the lights at night.",
+    alt: "I point my white Wii Remote at a shop window and the display lights up.",
+    video: "/videos/wii-remote.mp4",
+    poster: "wii-remote-demo.webp",
+    captions: "/videos/wii-remote.vtt",
     intro: "What if I could cast a spell with a Wii Remote?",
     notes: [
       "I started with a gesture that felt familiar from both Harry Potter and Wii games. I could point the remote at a target and flick my wrist just as I would with a wand.",

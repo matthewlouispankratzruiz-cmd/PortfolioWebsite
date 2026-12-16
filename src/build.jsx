@@ -419,7 +419,7 @@ function NotebookEntry({ project, entry, next }) {
               controls
               playsInline
               preload="metadata"
-              poster={artwork(entry)}
+              poster={entry.poster ? "/images/" + entry.poster : artwork(entry)}
               src={entry.video}
               aria-label={entry.alt}
             >
@@ -429,7 +429,7 @@ function NotebookEntry({ project, entry, next }) {
                 srcLang="en"
                 label="English"
               />
-              <a href={entry.video}>Watch the drive test</a>
+              <a href={entry.video}>Watch {entry.title}</a>
             </video>
           ) : (
             <a href={artwork(entry)}>

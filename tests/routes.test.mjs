@@ -49,7 +49,12 @@ test("Miscellaneous links each illustrated tile to its own project and back", as
     assert.ok(detail.includes(`href="/${indexPath}${next.slug}/"`));
     if (entry.video) {
       const player = detail.match(/<video\b[^>]*>/)[0];
-      assert.ok(player.includes(`poster="/images/${entry.image}"`));
+      const poster = entry.poster ?? entry.image;
+      assert.ok(player.includes(`poster="/images/${poster}"`));
+      assert.equal(
+        (await readFile("dist/images/" + poster)).toString("ascii", 8, 12),
+        "WEBP",
+      );
       assert.ok(player.includes(`src="${entry.video}"`));
       assert.ok(player.includes(entry.alt));
       assert.match(player, /controls=/);
